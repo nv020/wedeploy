@@ -8,7 +8,7 @@ export function HiringLinks({ exclude, regional = false }: { exclude?: string; r
 }
 
 export function SearchAgreements({ topic = 'Werving & selectie' }: { topic?: string }) {
-  return <Section tone="wash" id="kosten"><div className="hiring-agreements"><header><p className="eyebrow">Vooraf duidelijk</p><h2 className="section-title">Wat spreken we af?</h2><p>De vergoeding hangt af van de functie en de afgesproken aanpak. Je ontvangt vooraf een voorstel. We starten na jouw akkoord.</p><ActionLink href={vacancyContact(topic)}>Bespreek jouw vacature</ActionLink></header><dl>
+  return <Section tone="wash" id="kosten"><div className="hiring-agreements"><header><p className="eyebrow">Vooraf duidelijk</p><h2 className="section-title">Wat spreken we af?</h2><p>De vergoeding hangt af van de functie en de afgesproken aanpak. Je ontvangt vooraf een voorstel. We starten na jouw akkoord.</p><ActionLink href={vacancyContact(topic)}>Bespreek jouw vacature</ActionLink><a className="commercial-inline-link" href="/kosten-werving-selectie">Meer over kosten en afspraken</a></header><dl>
     <div><dt>Aanpak en planning</dt><dd>Welke ervaring we zoeken, hoe we kandidaten benaderen en wanneer we de voortgang bespreken.</dd></div>
     <div><dt>Vergoeding en betaling</dt><dd>De kosten, wat daaronder valt en op welk moment een vergoeding verschuldigd is.</dd></div>
     <div><dt>Samenwerking en voorwaarden</dt><dd>De afspraken over exclusiviteit, een eventuele garantieregeling en wijzigingen in de opdracht.</dd></div>

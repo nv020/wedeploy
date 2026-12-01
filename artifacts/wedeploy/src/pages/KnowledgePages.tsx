@@ -1,4 +1,4 @@
-import { PageLayout, Section, ClosingCTA, FAQ } from '@/components/PageLayout';
+import { PageLayout, Section, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
 import { knowledgeArticles, type KnowledgeSection } from '@/data/knowledge';
 import NotFound from '@/pages/not-found';
 
@@ -41,6 +41,6 @@ export function KnowledgeArticlePage({ slug }: { slug: string }) {
       </article>
     </div></Section>
     <Section tone="wash" className="knowledge-next"><div className="knowledge-related-heading"><h2>Verder lezen</h2><a className="action-arrow" href="/kennisbank">Naar de kennisbank</a></div><ul>{related.map(item => <li key={item.slug}><a className="action-arrow" href={`/kennisbank/${item.slug}`}>{item.title}</a></li>)}</ul></Section>
-    <FAQ items={article.faq} showMore={false} /><ClosingCTA {...article.cta} />
+    <RelatedLinks /><FAQ items={article.faq} showMore={false} /><ClosingCTA {...article.cta} />
   </PageLayout></div>;
 }

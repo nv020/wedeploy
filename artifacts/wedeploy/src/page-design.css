@@ -128,3 +128,20 @@
   .page-shell .role-directory > .directory-item { grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr) minmax(0, .65fr); }
   .page-shell .role-directory > .directory-item .directory-action { grid-column: auto; }
 }
+
+/* Shared employer reading compositions; deliberately scoped away from the homepage hero. */
+.page-shell .commercial-composition { display: grid; gap: 1.25rem; }
+.page-shell .commercial-composition h2 { max-width: 25ch; }
+.page-shell .commercial-copy { min-width: 0; max-width: 66ch; color: hsl(var(--muted-foreground)); }
+.page-shell .commercial-copy p + p { margin-top: 1rem; }
+.page-shell .commercial-copy ul { list-style: disc; padding-inline-start: 1.2rem; margin-top: 1.25rem; }
+.page-shell .commercial-copy li { padding-block: .4rem; }
+.page-shell .commercial-copy > .page-action { margin-top: 1.25rem; }
+.commercial-inline-link { display: block; width: fit-content; max-width: 100%; min-height: 44px; padding-block: .6rem; color: #1375b5; font-size: .95rem; font-weight: 600; line-height: 1.6; }
+.commercial-inline-link:hover { text-decoration: underline; text-underline-offset: .2em; }
+.next-reading-groups { align-items: start; }
+@media (min-width: 768px) {
+  .page-shell .commercial-composition { grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: var(--page-gap); }
+  .page-shell .next-reading-groups:has(> div:nth-child(3)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .page-shell .next-reading-groups:has(> div:nth-child(3)) > div:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--design-rule); padding-bottom: 1rem; }
+}

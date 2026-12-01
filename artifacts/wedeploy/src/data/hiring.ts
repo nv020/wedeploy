@@ -1,8 +1,9 @@
+import { searchCopy } from './search-copy';
 import type { PageImage } from './page-images';
 import type { SectorKey } from './publication';
 
 type HiringPage = {
-  slug: string; label: string; title: string; description: string; intro: string;
+  slug: string; label: string; heroTitle: string; intro: string;
   heading: string; paragraphs: string[]; image: PageImage;
   situations: [string, string][]; roles: { title: string; text: string; href: string }[];
   selectionTitle: string; selection: string[]; sector?: SectorKey;
@@ -12,10 +13,9 @@ type HiringPage = {
 
 export const hiringPages: HiringPage[] = [
   {
+    heroTitle: 'Werving & selectie voor Facility Management',
     slug: 'werving-selectie-facility-management', label: 'Werving & selectie Facility Management',
-    title: 'Werving & selectie Facility Management | Wedeploy',
-    description: 'Een facilitair manager, coördinator of workplace manager werven? Wedeploy zoekt vanuit ervaring in het vak. Bespreek jouw vacature en de aanpak.',
-    intro: 'Een nieuwe collega voor de facilitaire organisatie? We helpen bij het vinden van managers, coördinatoren en specialisten die dienstverlening, leveranciers en de werkomgeving begrijpen.',
+    intro: 'Een facilitair manager, coördinator of workplace manager werven? We zoeken een vaste collega die past bij jouw dienstverlening, locaties en team. Iedere kandidaat spreken we persoonlijk voordat we een introductie bespreken.',
     heading: 'Een functie met veel raakvlakken.',
     paragraphs: [
       'Facility Management raakt de hele organisatie. De ene functie draait om dagelijkse dienstverlening en het aansturen van een team. Een andere vraagt om leveranciersregie, contractmanagement of het ontwikkelen van de werkomgeving. De titel alleen vertelt dus niet wie je nodig hebt.',
@@ -44,9 +44,8 @@ export const hiringPages: HiringPage[] = [
     ]
   },
   {
+    heroTitle: 'Een projectmanager of PMO-professional werven',
     slug: 'werving-selectie-projectmanagement', label: 'Werving & selectie projectmanagement',
-    title: 'Werving & selectie projectmanagement & PMO | Wedeploy',
-    description: 'Een projectmanager, projectleider of PMO’er werven? Wedeploy zoekt naar ervaring die aansluit op jouw projecten. Bespreek de functie en de zoektocht.',
     intro: 'Een projectmanager, projectleider of PMO’er voor jouw organisatie? We zoeken naar mensen met de ervaring en manier van werken die bij jouw projecten passen.',
     heading: 'Welke ervaring vraagt het project?',
     paragraphs: [
@@ -76,9 +75,8 @@ export const hiringPages: HiringPage[] = [
     ]
   },
   {
+    heroTitle: 'Werving & selectie voor vastgoed',
     slug: 'werving-selectie-vastgoed', label: 'Werving & selectie vastgoed',
-    title: 'Werving & selectie vastgoed | Vind jouw collega | Wedeploy',
-    description: 'Een vastgoedmanager, property manager of huisvestingsmanager nodig? Wedeploy zoekt vanuit ervaring in vastgoedbeheer. Bespreek jouw vacature met ons.',
     intro: 'Een vaste collega voor vastgoedbeheer, property management of huisvesting? We zoeken professionals die aansluiten op jouw portefeuille, organisatie en gebruikers.',
     heading: 'Vastgoed vraagt om verschillende soorten ervaring.',
     paragraphs: [
@@ -108,9 +106,8 @@ export const hiringPages: HiringPage[] = [
     ]
   },
   {
+    heroTitle: 'Technische professionals werven',
     slug: 'werving-selectie-technisch-beheer', label: 'Werving & selectie technisch beheer',
-    title: 'Werving & selectie technisch beheer | Wedeploy',
-    description: 'Een technisch beheerder, coördinator of installatieverantwoordelijke nodig? Wedeploy helpt je zoeken naar een vaste collega voor gebouwgebonden techniek.',
     intro: 'Een vaste collega die grip houdt op onderhoud en installaties? We zoeken technisch beheerders en coördinatoren die weten wat er op locatie nodig is en goed afstemmen met gebruikers en onderhoudspartners.',
     heading: 'Wie houdt overzicht op locatie?',
     paragraphs: [
@@ -139,10 +136,9 @@ export const hiringPages: HiringPage[] = [
     ]
   },
   {
+    heroTitle: 'Werving & selectie in Amsterdam',
     slug: 'werving-selectie-amsterdam', label: 'Werving & selectie Amsterdam',
-    title: 'Werving & selectie Amsterdam | Bespreek je vacature | Wedeploy',
-    description: 'Een werving- en selectiebureau in Amsterdam zoeken? Wedeploy helpt bij projectmanagement, Facility Management en vastgoed. Bespreek jouw vacature.',
-    intro: 'Een nieuwe collega voor jouw organisatie in Amsterdam of de regio? Vanuit Amsterdam zoeken we professionals voor projectmanagement, Facility Management, vastgoed en aanverwante functies.',
+    intro: 'Een recruitmentbureau in Amsterdam zoeken voor een vaste collega? Vanuit IJburg helpen we bedrijven en organisaties met werving & selectie voor projectmanagement, Facility Management en vastgoed. Ook aanverwante functies kun je voorleggen.',
     heading: 'Een bureau in Amsterdam, met ervaring in de praktijk.',
     paragraphs: [
       'Wedeploy is gevestigd op IJburg. Onze achtergrond ligt in het aansturen van teams, vastgoedbeheer, facilitaire dienstverlening en projecten, ook binnen Amsterdam. Die ervaring helpt om de inhoud van een functie en de omgeving waarin iemand gaat werken te begrijpen.',
@@ -171,7 +167,12 @@ export const hiringPages: HiringPage[] = [
   }
 ];
 
-export const hiringSitePages = hiringPages.map(page => ({ path: '/' + page.slug, label: page.label, title: page.title, description: page.description }));
+export const hiringSitePages = hiringPages.map(page => {
+  const path = '/' + page.slug;
+  const copy = searchCopy[path];
+  if (!copy) throw new Error(`Missing search copy for ${path}`);
+  return { path, label: page.label, ...copy };
+});
 export function vacancyContact(topic: string) {
   return `/contact?type=opdrachtgever&onderwerp=${encodeURIComponent(topic)}#contact`;
 }

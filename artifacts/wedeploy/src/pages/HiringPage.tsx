@@ -1,18 +1,18 @@
 import { hiringPages, vacancyContact } from '@/data/hiring';
 import { diensten } from '@/data/diensten';
-import { PageLayout, Section, ActionLink, ClosingCTA, FAQ } from '@/components/PageLayout';
+import { PageLayout, Section, ActionLink, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
 import { SearchAgreements } from '@/components/HiringSections';
 import NotFound from './not-found';
 
 type HiringSpecialty = (typeof hiringPages)[number];
 const directions = {
-  facility: { theme: 'facility', heading: 'Wie houdt jouw werkplek draaiende?', label: 'Facility Management', roles: 'Van facilitaire regie tot hospitality' },
-  projecten: { theme: 'projects', heading: 'Breng je projecten vooruit.', label: 'Projectmanagement & PMO', roles: 'Van projectleiding tot projectbeheersing' },
-  vastgoed: { theme: 'property', heading: 'Wie neemt de regie over jouw vastgoed?', label: 'Vastgoed & huisvesting', roles: 'Van portefeuille tot dagelijks beheer' },
-  techniek: { theme: 'property', heading: 'Goed beheer begint bij de juiste vakkennis.', label: 'Technisch beheer', roles: 'De mensen achter goed technisch beheer' },
-  hr: { theme: 'facility', heading: 'Een vaste collega voor jouw team.', label: 'HR & recruitment', roles: 'Functies binnen dit vakgebied' },
-  cybersecurity: { theme: 'projects', heading: 'Een vaste collega voor jouw team.', label: 'Cybersecurity', roles: 'Functies binnen dit vakgebied' },
-  city: { theme: 'city', heading: 'Een nieuwe collega in Amsterdam?', label: 'Amsterdam', roles: 'Waar kunnen we bij helpen?' },
+  facility: { theme: 'facility', label: 'Facility Management', roles: 'Van facilitaire regie tot hospitality' },
+  projecten: { theme: 'projects', label: 'Projectmanagement & PMO', roles: 'Van projectleiding tot projectbeheersing' },
+  vastgoed: { theme: 'property', label: 'Vastgoed & huisvesting', roles: 'Van portefeuille tot dagelijks beheer' },
+  techniek: { theme: 'property', label: 'Technisch beheer', roles: 'De mensen achter goed technisch beheer' },
+  hr: { theme: 'facility', label: 'HR & recruitment', roles: 'Functies binnen dit vakgebied' },
+  cybersecurity: { theme: 'projects', label: 'Cybersecurity', roles: 'Functies binnen dit vakgebied' },
+  city: { theme: 'city', label: 'Amsterdam', roles: 'Waar kunnen we bij helpen?' },
 } as const;
 
 function RoleList({ page, heading }: { page: HiringSpecialty; heading: string }) {
@@ -57,24 +57,24 @@ export function HiringPage({ slug }: { slug: string }) {
   const selection = <Selection page={page} />;
   const situations = <Situations page={page} />;
 
-  return <PageLayout className={`hiring-page recruit-page recruit-${direction.theme}`} label={page.label} title={direction.heading} intro={page.intro} photo={page.image} cta="Bespreek jouw vacature" ctaHref={contact} secondary={{ label: 'Bekijk de functies', href: '#functies' }} breadcrumbs={[{ label: 'Werving & selectie', href: '/werving-selectie' }]}>
-    {direction.theme === 'facility' && <>{roles}{brief}{selection}</>}
+  return <PageLayout className={`hiring-page recruit-page recruit-${direction.theme}`} label={page.label} title={page.heroTitle} intro={page.intro} photo={page.image} cta="Bespreek jouw vacature" ctaHref={contact} secondary={{ label: 'Bekijk de functies', href: '#functies' }} breadcrumbs={[{ label: 'Werving & selectie', href: '/werving-selectie' }]}>
+    {direction.theme === 'facility' && <>{roles}{brief}{situations}{selection}</>}
     {direction.theme === 'projects' && <>{situations}{roles}{selection}{brief}</>}
-    {direction.theme === 'property' && <>{brief}{selection}{roles}</>}
+    {direction.theme === 'property' && <>{brief}{situations}{selection}{roles}</>}
     {direction.theme === 'city' && <>{roles}{brief}{situations}{selection}</>}
     <Section navy className="recruit-next">
       <div className="recruit-split"><header><p className="eyebrow">Samenwerken</p><h2>{page.contextTitle}</h2></header>
-        <div className="recruit-copy"><p>{page.context}</p><a className="action-arrow" href="/werving-selectie#kosten">Bekijk hoe we samenwerken en kosten afspreken</a>{page.areaPath && <a className="action-arrow" href={page.areaPath}>Bekijk het vakgebied en de inzetvormen</a>}</div>
+        <div className="recruit-copy"><p>{page.context}</p><a className="action-arrow" href="/kosten-werving-selectie">Lees over kosten en afspraken</a>{page.areaPath && <a className="action-arrow" href={page.areaPath}>Bekijk het vakgebied en de inzetvormen</a>}</div>
       </div>
     </Section>
-    <FAQ items={page.faq} />
+    <RelatedLinks /><FAQ items={page.faq} />
     <ClosingCTA title="Vertel ons wie je zoekt." text="Een korte omschrijving is genoeg. We denken mee over de rol en de zoektocht." label="Bespreek jouw vacature" href={contact} />
   </PageLayout>;
 }
 
 export function HiringLanding() {
   const page = diensten.werving;
-  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Een vaste collega die het werk begrijpt." intro="Werving & selectie voor projectmanagement, Facility Management en vastgoed. We kennen het werk van binnenuit en zoeken gericht naar iemand die bij de rol én het team past." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
+  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? Wedeploy helpt je de werving uit te besteden: van het zoekprofiel en het benaderen van kandidaten tot de persoonlijke intake en selectie. Onze kern ligt in projectmanagement, Facility Management en vastgoed." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
     <Section id="vakgebieden" tone="white" className="recruit-directory">
       <p className="eyebrow">Kies je vakgebied</p><h2>Voor wie zoek je versterking?</h2>
       <nav aria-label="Werving en selectie per vakgebied"><ul>
@@ -101,7 +101,7 @@ export function HiringLanding() {
     <SearchAgreements />
     <Section tone="wash" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Ons netwerk</p><h2>Al een profiel in gedachten?</h2><p>Bekijk wie we op dit moment begeleiden. We bespreken graag of een professional past bij jouw vacature.</p></div><ActionLink href="/professionals">Bekijk de professionals</ActionLink></div></Section>
     <Section id="voor-professionals" tone="white" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Voor professionals</p><h2>{page.candidateTitle}</h2><p>{page.candidate}</p></div><ActionLink href="/vacatures">Bekijk vacatures & opdrachten</ActionLink></div></Section>
-    <FAQ items={[...page.faq]} />
+    <RelatedLinks /><FAQ items={[...page.faq]} />
     <ClosingCTA title="Wie heeft jouw team nodig?" text="Vertel wat er speelt. Samen maken we scherp wie je zoekt en hoe we die persoon kunnen vinden." label="Bespreek jouw vacature" href={vacancyContact(page.label)} />
   </PageLayout>;
 }

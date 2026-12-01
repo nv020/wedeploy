@@ -2,10 +2,12 @@
  * Character counts are editorial guardrails, not Google's display limits.
  * Lead with the subject; use a next step suited to each page's search intent.
  */
+import { commercialSitePages } from "./commercial";
+
 type SearchCopy = { title: string; description: string };
 const entries: [string, string, string][] = [
-  ['/', 'Wedeploy | Recruitment & interim – Vind de juiste match', 'Een nieuwe collega, tijdelijke versterking of jouw volgende baan? Wedeploy verbindt organisaties en professionals. Bespreek jouw vraag of laat je cv achter.'],
-  ['/opdrachtgevers', 'Personeel gezocht? Werving, detachering & interim | Wedeploy', 'Een vaste collega of tijdelijke versterking nodig? Wedeploy zoekt vanuit ervaring aan opdrachtgeverszijde. Bespreek jouw vacature of bekijk ons netwerk.'],
+  ['/', 'Wedeploy | Werving & selectie, detachering en interim', 'Een vaste collega of tijdelijke versterking nodig? Wedeploy bemiddelt in projectmanagement, Facility Management en vastgoed. Vanuit Amsterdam, landelijk actief.'],
+  ['/opdrachtgevers', 'Personeel gezocht? Kies werving of tijdelijke inzet | Wedeploy', 'Een vaste collega aannemen of jouw team tijdelijk versterken? Bekijk hoe Wedeploy helpt met werving & selectie, detachering en interim. Bespreek jouw vraag.'],
   ['/professionals', 'Beschikbare professionals | Vraag een profiel op | Wedeploy', 'Bekijk professionals uit ons netwerk voor vaste functies en zzp-opdrachten. Ontdek hun ervaring en beschikbaarheid en vraag het volledige profiel bij ons op.'],
   ['/vacatures', 'Vacatures & opdrachten | Zet jouw volgende stap | Wedeploy', 'Op zoek naar een vaste baan of tijdelijke opdracht? Bekijk de mogelijkheden en laat je cv achter. We plannen een intake om jouw ervaring en wensen te bespreken.'],
   ['/expertise-diensten', 'Expertise & diensten | Vind passende versterking | Wedeploy', 'Van projectmanagement en Facility Management tot vastgoed en technisch beheer. Ontdek onze vakgebieden en bespreek een vaste functie of tijdelijke opdracht.'],
@@ -20,7 +22,7 @@ const entries: [string, string, string][] = [
   ['/werken-in-projectmanagement', 'Werken in projectmanagement & PMO | Deel jouw cv | Wedeploy', 'Toe aan een volgende stap in projectmanagement of PMO? Ontdek functies en mogelijkheden voor vast of tijdelijk werk. Deel jouw cv en plan een intake met ons.'],
   ['/werken-in-facility-management', 'Werken in Facility Management | Deel jouw cv | Wedeploy', 'Een volgende stap in Facility Management, workplace of hospitality? Ontdek vaste functies en tijdelijke opdrachten. Laat je cv achter voor een persoonlijke intake.'],
   ['/werken-in-vastgoed', 'Werken in vastgoed & huisvesting | Deel jouw cv | Wedeploy', 'Op zoek naar werk in vastgoedbeheer, property management of huisvesting? Ontdek de mogelijkheden en deel jouw cv. In een intake bespreken we wat bij jou past.'],
-  ['/werving-selectie', 'Werving & selectie | Bespreek jouw vacature | Wedeploy', 'Een vaste collega werven voor projectmanagement, Facility Management of vastgoed? Wedeploy zoekt en selecteert. Bespreek jouw vacature en ontvang een voorstel.'],
+  ['/werving-selectie', 'Werving & selectie bureau | Een vaste collega vinden | Wedeploy', 'Jouw werving uitbesteden? Wedeploy zoekt en spreekt kandidaten voor projectmanagement, Facility Management en vastgoed. Bespreek jouw vacature en de aanpak.'],
   ['/detachering', 'Detachering & detavast | Versterk jouw team | Wedeploy', 'Tijdelijk een professional inzetten of toewerken naar een vaste aanstelling? Ontdek detachering en detavast via Wedeploy en bespreek wat bij jouw vraag past.'],
   ['/interim-zzp', 'Interim & zzp | Vind expertise voor jouw opdracht | Wedeploy', 'Ervaring nodig voor een project, vervanging of verandering? Wedeploy bemiddelt interim professionals en zzp’ers. Bespreek jouw opdracht en gewenste start.'],
   ['/zzp-opdrachten', 'Zzp-opdrachten | Deel jouw expertise en beschikbaarheid', 'Een volgende zzp-opdracht in projectmanagement, Facility Management of vastgoed? Deel jouw expertise en beschikbaarheid met Wedeploy. We maken graag kennis.'],
@@ -31,6 +33,11 @@ const entries: [string, string, string][] = [
   ['/kennisbank/zzper-worden', 'Zzp’er worden? Bekijk de praktische checklist | Wedeploy', 'Wil je starten als zzp’er? Bekijk de checklist voor administratie, geldzaken, risico’s en opdrachten vinden. Lees de voordelen en aandachtspunten vóór je begint.'],
   ['/kennisbank/interim-professional-inhuren', 'Interim professional inhuren? Begin hier | Wedeploy', 'Hoe vind je een interim professional voor jouw organisatie? Lees wat je vastlegt over de opdracht, ervaring, uren en looptijd. Bereid jouw aanvraag gericht voor.'],
   ['/functies', 'Wat doet een professional? Ontdek 26 functies | Wedeploy', 'Van projectmanager en PMO’er tot facilitair manager en vastgoedbeheerder. Ontdek taken, ervaring en werkomgevingen. Verken jouw volgende stap of personeelsvraag.'],
+  ['/werving-selectie-amsterdam', 'Werving & selectie Amsterdam | Recruitmentbureau Wedeploy', 'Een recruitmentbureau in Amsterdam zoeken? Wedeploy werft vaste collega’s voor projectmanagement, Facility Management en vastgoed. Bespreek jouw vacature.'],
+  ['/werving-selectie-facility-management', 'Werving & selectie Facility Management | Wedeploy', 'Een facilitair manager, coördinator of workplace manager werven? Wedeploy zoekt en spreekt kandidaten vanuit ervaring in Facility Management. Bespreek de functie.'],
+  ['/werving-selectie-projectmanagement', 'Werving & selectie projectmanagement en PMO | Wedeploy', 'Een vaste projectmanager, projectleider of PMO-professional zoeken? Wedeploy helpt met gerichte werving en persoonlijke selectie. Bespreek jouw vacature.'],
+  ['/werving-selectie-vastgoed', 'Werving & selectie vastgoed | Vastgoedrecruitment | Wedeploy', 'Een vastgoedmanager, beheerder of huisvestingsprofessional werven? Wedeploy zoekt een vaste collega voor jouw organisatie. Bespreek de functie en aanpak.'],
+  ['/werving-selectie-technisch-beheer', 'Werving & selectie technisch beheer | Wedeploy', 'Een technisch beheerder, coördinator of installatieverantwoordelijke werven? Wedeploy zoekt naar ervaring met jouw gebouwen en installaties. Bespreek de vacature.'],
 ];
 
 const roles: [string, string, string][] = [
@@ -68,4 +75,6 @@ for (const [slug, name, topics] of roles) {
     `Wat doet een ${slug === 'pmo' ? 'PMO’er' : name.toLocaleLowerCase('nl-NL')}? Lees over ${topics}. Bekijk de taken en mogelijkheden voor werk of inhuur.`,
   ]);
 }
+for (const page of commercialSitePages) entries.push([page.path, page.title, page.description]);
+
 export const searchCopy: Record<string, SearchCopy> = Object.fromEntries(entries.map(([path, title, description]) => [path, { title, description }]));

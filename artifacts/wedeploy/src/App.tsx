@@ -14,6 +14,8 @@ import { KnowledgeIndex, KnowledgeArticlePage } from "@/pages/KnowledgePages";
 import { FunctionIndex, FunctionDetail } from "@/pages/FunctionPages";
 import { HiringPage } from "@/pages/HiringPage";
 import { hiringPages } from "@/data/hiring";
+import { commercialPages } from "@/data/commercial";
+import { CommercialPage } from "@/pages/CommercialPage";
 const queryClient = new QueryClient();
 function App({ ssrPath }: { ssrPath?: string }) {
   return <QueryClientProvider client={queryClient}><TooltipProvider><WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")} ssrPath={ssrPath}>
@@ -37,6 +39,7 @@ function App({ ssrPath }: { ssrPath?: string }) {
       <Route path="/interim-zzp">{() => <ServicePage serviceKey="interim" />}</Route>
       <Route path="/zzp-opdrachten">{() => <FlexibleWorkPage candidate />}</Route>
       <Route path="/over-ons" component={About} />
+      {commercialPages.map(page => <Route key={page.path} path={page.path}>{() => <CommercialPage path={page.path} />}</Route>)}
       <Route path="/contact" component={Contact} />
       <Route path="/privacy" component={Privacy} />
       <Route path="/veelgestelde-vragen" component={FAQPage} />

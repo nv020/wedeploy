@@ -11,3 +11,5 @@ export { knowledgeArticles } from "./data/knowledge";
 
 export { functionPages } from "./data/functions";
 export { hiringPages } from "./data/hiring";
+
+export { commercialPages } from "./data/commercial";

@@ -1,0 +1,46 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const root = fileURLToPath(new URL('./dist/public/', import.meta.url));
+const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
+const paths = [...sitemap.matchAll(/<loc>https:\/\/www\.wedeploy\.nl([^<]*)<\/loc>/g)].map(match => match[1]);
+const html = new Map(await Promise.all(paths.map(async route => [route, await readFile(path.join(root, route.slice(1), 'index.html'), 'utf8')])));
+const newPaths = ['/kosten-werving-selectie', '/interim-projectmanager', '/interim-facilitair-manager'];
+
+test('new commercial pages are rendered, linked, canonical and described in structured data', () => {
+  for (const route of newPaths) {
+    const page = html.get(route);
+    assert(page, `Missing page: ${route}`);
+    assert(page.includes(`rel="canonical" href="https://www.wedeploy.nl${route}"`));
+    const graph = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .flatMap(match => JSON.parse(match[1])['@graph'] ?? []);
+    assert(graph.some(item => item['@type'] === 'Service' && item.url === `https://www.wedeploy.nl${route}`));
+    assert(graph.some(item => item['@type'] === 'BreadcrumbList' && item.itemListElement.at(-1).item === `https://www.wedeploy.nl${route}`));
+    assert([...html.entries()].some(([from, body]) => from !== route && body.includes(`href="${route}"`)), `Orphan: ${route}`);
+    assert(page.includes('type=opdrachtgever'), `No employer CTA: ${route}`);
+    assert.equal((page.match(/class="next-reading-layout"/g) ?? []).length, 1);
+  }
+});
+
+test('all generated pages retain unique titles, descriptions, one heading and valid JSON-LD', () => {
+  const titles = new Set();
+  for (const [route, page] of html) {
+    const title = page.match(/<title>([^<]+)<\/title>/)?.[1];
+    assert(title && !titles.has(title), `Missing or duplicate title: ${route}`);
+    titles.add(title);
+    assert.match(page, /<meta name="description" content="[^"\n]+"/);
+    assert.equal((page.match(/<h1(?:\s|>)/g) ?? []).length, 1, route);
+    for (const match of page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) JSON.parse(match[1]);
+  }
+});
+
+test('function guides link to matching recruitment services and hiring pages render their situations', () => {
+  assert(html.get('/functies/facilitair-manager').includes('href="/werving-selectie-facility-management"'));
+  assert(html.get('/functies/projectmanager').includes('href="/interim-projectmanager"'));
+  assert(html.get('/werving-selectie-facility-management').includes('De facilitaire organisatie versterken'));
+  assert(html.get('/werving-selectie-vastgoed').includes('Wanneer we kunnen helpen'));
+  assert(html.get('/werving-selectie-amsterdam').includes('recruitmentbureau in Amsterdam'));
+});

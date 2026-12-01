@@ -10,15 +10,16 @@ const navLinks = [
   { label: "Kennisbank", href: "/kennisbank" },
 ];
 
-const functionLinks = [
-  { title: "Facilitair manager", href: "/functies/facilitair-manager" },
-  { title: "Projectmanager", href: "/functies/projectmanager" },
-  { title: "PMO’er", href: "/functies/pmo" },
-  { title: "Vastgoedbeheerder", href: "/functies/vastgoedbeheerder" },
-  { title: "Manager bedrijfsvoering", href: "/functies/manager-bedrijfsvoering" },
+const employerLinks = [
+  { label: "Werving & selectie", href: "/werving-selectie" },
+  { label: "Werving & selectie Amsterdam", href: "/werving-selectie-amsterdam" },
+  { label: "Kosten werving & selectie", href: "/kosten-werving-selectie" },
+  { label: "Detachering & detavast", href: "/detachering" },
+  { label: "Interim projectmanagement", href: "/interim-projectmanager" },
+  { label: "Interim facilitair management", href: "/interim-facilitair-manager" },
 ];
-function FunctionLinks() {
-  return <><ul className="footer-function-links">{functionLinks.map(link => <li key={link.href}><a href={link.href}>{link.title}</a></li>)}</ul><a className="action-arrow footer-all-functions" href="/functies">Bekijk alle functies</a></>;
+function EmployerLinks() {
+  return <ul className="footer-function-links">{employerLinks.map(link => <li key={link.href}><a href={link.href}>{link.label}</a></li>)}</ul>;
 }
 
 export function Footer() {
@@ -36,7 +37,7 @@ export function Footer() {
 
       <div className="container mx-auto px-4 md:px-6 relative z-10">
 
-        {/* Shared three-column footer; function links collapse on mobile. */}
+        {/* Shared employer navigation; compact disclosure on mobile. */}
         <div className="footer-top mb-6 pb-6 border-b border-white/10">
           <div>
             <BrandLogo className="mb-4" />
@@ -55,8 +56,8 @@ export function Footer() {
           </div>
 
           <div className="footer-functions">
-            <nav className="footer-functions-desktop" aria-label="Functies in de footer"><h2>Functies uitgelegd</h2><FunctionLinks /></nav>
-            <details className="footer-functions-mobile"><summary>Functies uitgelegd</summary><nav aria-label="Functies in de footer"><FunctionLinks /></nav></details>
+            <nav className="footer-functions-desktop" aria-label="Diensten voor opdrachtgevers"><h2>Samenwerken met Wedeploy</h2><EmployerLinks /></nav>
+            <details className="footer-functions-mobile"><summary>Samenwerken met Wedeploy</summary><nav aria-label="Diensten voor opdrachtgevers"><EmployerLinks /></nav></details>
           </div>
           <div className="footer-contact flex flex-col gap-1.5 md:text-left">
             <h2>Contact</h2>
