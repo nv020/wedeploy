@@ -52,7 +52,7 @@
     "title": "Vastgoedbeheerder",
     "intro": "Een vastgoedbeheerder organiseert het dagelijks beheer van gebouwen. Van onderhoud en meldingen tot de afstemming met leveranciers, huurders en gebruikers.",
     "definition": [
-      "Een vastgoedbeheerder zorgt dat vragen over gebouwen worden opgepakt en afspraken worden nagekomen. Wie voert het onderhoud uit, wat heeft prioriteit en welke informatie moet de eigenaar krijgen? De beheerder houdt de dagelijkse werkzaamheden en terugkoppeling bij elkaar.",
+      "Een vastgoedbeheerder organiseert het dagelijks beheer van gebouwen. De beheerder plant onderhoud, volgt meldingen op en informeert de eigenaar over werkzaamheden en kosten.",
       "De functie kan technisch, administratief of breed zijn. Ook property manager wordt als titel gebruikt. Bij verhuurd vastgoed zijn huurders en servicekosten vaak belangrijk. Bij eigen huisvesting ligt de nadruk eerder op gebruikers, onderhoud en de samenwerking met Facility Management."
     ],
     "tasks": [
@@ -87,7 +87,7 @@
     },
     "difference": {
       "title": "Technisch, administratief of breed vastgoedbeheer",
-      "text": "Vastgoedbeheer kan huuradministratie en servicekosten omvatten, maar ook onderhoud en leveranciersregie. Een technisch beheerder heeft een nadrukkelijker bouwkundige of installatietechnische focus. Een vastgoedmanager overziet vaak de portefeuille of het beheerteam. Het soort vastgoed en de taakverdeling bepalen de benodigde ervaring."
+      "text": "Vastgoedbeheer kan huuradministratie en servicekosten omvatten, maar ook onderhoud en het aansturen van leveranciers. Een technisch beheerder heeft een nadrukkelijker bouwkundige of installatietechnische focus. Een vastgoedmanager overziet vaak de portefeuille of het beheerteam. Het soort vastgoed en de taakverdeling bepalen de benodigde ervaring."
     },
     "selection": [
       "Ervaring met het vastgoedtype en het gevraagde technische of administratieve beheer.",
@@ -113,7 +113,7 @@
     "environment": "Assetmanagers werken bij vastgoedorganisaties, gemeenten en organisaties met grotere portefeuilles. De verhouding tussen financiën, techniek en gebruikers verschilt per werkgever. Binnen Wedeploy gaat het om vastgoed en huisvesting, niet om financieel vermogensbeheer van aandelen of fondsen.",
     "background": "Een opleiding in vastgoed, bouwkunde, bedrijfskunde of economie kan passen. Belangrijk zijn analytisch vermogen en ervaring met vastgoedbeslissingen. Je moet informatie over kosten, gebouwen en organisatiebehoeften kunnen combineren en je advies begrijpelijk kunnen onderbouwen.",
     "employer": "Moet je keuzes maken over gebruik, investeringen of de toekomst van vastgoed? We zoeken een assetmanager met passende portefeuille-ervaring en de analytische basis om die keuzes te onderbouwen.",
-    "candidate": "Je zoekt een rol waarin vastgoedinhoud en financiële afwegingen samenkomen. We bespreken het type portefeuille, de beslisruimte en de commerciële of maatschappelijke omgeving die bij je past.",
+    "candidate": "Je zoekt een rol waarin vastgoedinhoud en financiële afwegingen samenkomen. We bespreken het type portefeuille, de ruimte om zelf beslissingen te nemen en de commerciële of maatschappelijke omgeving die bij je past.",
     "faq": [
       {
         "question": "Met welke informatie werkt een assetmanager?",

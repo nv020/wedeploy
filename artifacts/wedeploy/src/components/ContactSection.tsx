@@ -180,7 +180,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
             <h2 className="text-[clamp(1.85rem,6vw,2.8rem)] font-extrabold text-primary tracking-tight leading-[1.06]">
               {heading ?? "Laten we kennismaken."}
             </h2>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{description ?? (role === "kandidaat" ? "Laat jouw cv achter. In een persoonlijke intake bespreken we jouw ervaring, wensen en volgende stap." : "Een vacature, tijdelijke versterking of een samenwerking bespreken? Vertel ons waar je naar zoekt.")}</p>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{description ?? (role === "kandidaat" ? "Laat jouw cv achter. In een persoonlijke kennismaking bespreken we jouw ervaring, wensen en volgende stap." : "Een vacature, tijdelijke versterking of een samenwerking bespreken? Vertel ons waar je naar zoekt.")}</p>
           </div>
 
         </motion.div>
@@ -233,7 +233,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   </div>
                   <h3 className="text-[20px] font-bold text-primary mb-2">Bericht ontvangen</h3>
                   <p className="text-muted-foreground text-[15px] max-w-xs mx-auto leading-relaxed">
-                    {role === "kandidaat" ? "Bedankt voor je reactie. We nemen contact met je op om een persoonlijke intake te plannen." : "Je bericht is ontvangen. We nemen contact met je op."}
+                    {role === "kandidaat" ? "Bedankt voor je reactie. We nemen contact met je op om een persoonlijke kennismaking te plannen." : "Je bericht is ontvangen. We nemen contact met je op."}
                   </p>
                 </motion.div>
               ) : (

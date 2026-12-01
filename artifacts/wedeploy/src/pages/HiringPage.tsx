@@ -34,7 +34,7 @@ function Selection({ page }: { page: HiringSpecialty }) {
 
 function Brief({ page }: { page: HiringSpecialty }) {
   return <Section className="recruit-brief">
-    <div className="recruit-split"><header><p className="eyebrow">De vraag achter de vacature</p><h2>{page.heading}</h2></header>
+    <div className="recruit-split"><header><p className="eyebrow">De functie en jouw organisatie</p><h2>{page.heading}</h2></header>
       <div className="recruit-copy">{page.paragraphs.map(text => <p key={text}>{text}</p>)}</div>
     </div>
   </Section>;
@@ -64,19 +64,19 @@ export function HiringPage({ slug }: { slug: string }) {
     {direction.theme === 'city' && <>{roles}{brief}{situations}{selection}</>}
     <Section navy className="recruit-next">
       <div className="recruit-split"><header><p className="eyebrow">Samenwerken</p><h2>{page.contextTitle}</h2></header>
-        <div className="recruit-copy"><p>{page.context}</p><a className="action-arrow" href="/kosten-werving-selectie">Lees over kosten en afspraken</a>{page.areaPath && <a className="action-arrow" href={page.areaPath}>Bekijk het vakgebied en de inzetvormen</a>}</div>
+        <div className="recruit-copy"><p>{page.context}</p><a className="action-arrow" href="/kosten-werving-selectie">Lees over kosten en afspraken</a>{page.areaPath && <a className="action-arrow" href={page.areaPath}>Meer over dit vakgebied</a>}</div>
       </div>
     </Section>
     <RelatedLinks /><FAQ items={page.faq} />
-    <ClosingCTA title="Vertel ons wie je zoekt." text="Een korte omschrijving is genoeg. We denken mee over de rol en de zoektocht." label="Bespreek jouw vacature" href={contact} />
+    <ClosingCTA title="Vertel ons wie je zoekt." text="Neem contact op over jouw vacature." label="Bespreek jouw vacature" href={contact} />
   </PageLayout>;
 }
 
 export function HiringLanding() {
   const page = diensten.werving;
-  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? Wedeploy helpt je de werving uit te besteden: van het zoekprofiel en het benaderen van kandidaten tot de persoonlijke intake en selectie. Onze kern ligt in projectmanagement, Facility Management en vastgoed." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
+  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? We zoeken, benaderen en spreken kandidaten en begeleiden de selectie tot aan de start. We zijn gespecialiseerd in projectmanagement, Facility Management en vastgoed." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
     <Section id="vakgebieden" tone="white" className="recruit-directory">
-      <p className="eyebrow">Kies je vakgebied</p><h2>Voor wie zoek je versterking?</h2>
+      <p className="eyebrow">Kies je vakgebied</p><h2>In welk vakgebied zoek je iemand?</h2>
       <nav aria-label="Werving en selectie per vakgebied"><ul>
         {hiringPages.map((item, index) => <li key={item.slug}>
           <a href={'/' + item.slug}>
@@ -89,7 +89,7 @@ export function HiringLanding() {
       </ul></nav>
     </Section>
     <Section className="recruit-brief">
-      <div className="recruit-split"><header><p className="eyebrow">De vraag achter de vacature</p><h2>{page.heading}</h2></header>
+      <div className="recruit-split"><header><p className="eyebrow">De functie en jouw organisatie</p><h2>{page.heading}</h2></header>
         <div className="recruit-copy">{page.paragraphs.map(text => <p key={text}>{text}</p>)}</div>
       </div>
     </Section>
@@ -102,6 +102,6 @@ export function HiringLanding() {
     <Section tone="wash" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Ons netwerk</p><h2>Al een profiel in gedachten?</h2><p>Bekijk wie we op dit moment begeleiden. We bespreken graag of een professional past bij jouw vacature.</p></div><ActionLink href="/professionals">Bekijk de professionals</ActionLink></div></Section>
     <Section id="voor-professionals" tone="white" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Voor professionals</p><h2>{page.candidateTitle}</h2><p>{page.candidate}</p></div><ActionLink href="/vacatures">Bekijk vacatures & opdrachten</ActionLink></div></Section>
     <RelatedLinks /><FAQ items={[...page.faq]} />
-    <ClosingCTA title="Wie heeft jouw team nodig?" text="Vertel wat er speelt. Samen maken we scherp wie je zoekt en hoe we die persoon kunnen vinden." label="Bespreek jouw vacature" href={vacancyContact(page.label)} />
+    <ClosingCTA title="Een vacature invullen?" text="Vertel wie je zoekt. We helpen je graag verder." label="Bespreek jouw vacature" href={vacancyContact(page.label)} />
   </PageLayout>;
 }

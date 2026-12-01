@@ -30,7 +30,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         'Detavast is geen afzonderlijke wettelijke contractvorm. De professional heeft eerst een arbeidsovereenkomst met het detacheringsbureau. Voor een overstap is vervolgens een arbeidsovereenkomst met de opdrachtgever nodig. De naam detavast geeft dus de bedoeling aan, geen garantie op een vaste baan.',
       ], links: [{ label: 'Meer over detachering via Wedeploy', href: '/detachering' }] },
       { id: 'verloop', title: 'Hoe verloopt een detavasttraject?', steps: [
-        { title: 'De functie en verwachtingen bespreken', text: 'We bespreken het werk, de ervaring die nodig is en de voorwaarden. Met de professional doen we een persoonlijke intake. Motivatie, wensen en aansluiting bij het team horen daar ook bij.' },
+        { title: 'De functie en verwachtingen bespreken', text: 'We bespreken het werk, de ervaring die nodig is en de voorwaarden. Met de professional doen we een persoonlijke kennismaking. Motivatie, wensen en aansluiting bij het team horen daar ook bij.' },
         { title: 'Kennismaken en afspraken maken', text: 'Opdrachtgever en professional spreken elkaar. Bij een passende match leggen we de afspraken voor de start en de beoogde overstap vast.' },
         { title: 'Aan het werk bij de opdrachtgever', text: 'De professional begint binnen het team. De werkervaring geeft beide kanten een concreet beeld van de functie en samenwerking.' },
         { title: 'Een mogelijke overstap bespreken', text: 'Voor het afgesproken moment bespreken de partijen het vervolg. Bij wederzijdse interesse maakt de opdrachtgever een aanbod en worden de overgang en arbeidsvoorwaarden afgestemd.' },
@@ -48,8 +48,8 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       ], note: { title: 'Uitzicht op vast is geen proeftijd', text: 'De eerste periode is een echt dienstverband met rechten en verplichtingen. Je kunt een traject niet zomaar beëindigen omdat het detavast heet. De overeenkomst, toepasselijke regels en gemaakte afspraken bepalen wat mogelijk is.' } },
       { id: 'wanneer', title: 'Wanneer past detavast?', paragraphs: [
         'Detavast past vooral bij een organisatie die structurele versterking zoekt en bij een professional die wil toewerken naar een baan bij die organisatie. Het doel moet voor alle partijen duidelijk zijn. Gaat het uitsluitend om een tijdelijke piek of een afgebakend project, dan kan gewone detachering beter aansluiten.',
-        'Weet je al dat je iemand direct zelf in dienst wilt nemen? Dan is werving & selectie een logische route. De keuze begint bij het werk en de gewenste samenwerking, niet bij de naam van de dienst.',
-      ], links: [{ label: 'Vergelijk de inzetvormen', href: '/kennisbank/detachering-interim-werving-selectie' }, { label: 'Bekijk vacatures en opdrachten', href: '/vacatures' }] },
+        'Wil je iemand direct zelf in dienst nemen? Dan past werving & selectie.',
+      ], links: [{ label: 'Vergelijk de mogelijkheden', href: '/kennisbank/detachering-interim-werving-selectie' }, { label: 'Bekijk vacatures en opdrachten', href: '/vacatures' }] },
     ],
     faq: [
       { question: 'Hoe lang duurt detavast?', answer: 'Er is geen vaste duur voor ieder traject. De beoogde periode en het moment om een overstap te bespreken worden vooraf afgesproken.' },
@@ -59,7 +59,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
     cta: { title: 'Past detavast bij jouw vraag?', text: 'Een nieuwe collega zoeken of zelf een volgende stap zetten? We bespreken graag de mogelijkheden.', label: 'Bespreek jouw vraag', href: '/contact?onderwerp=Detavast#contact' },
   },
   {
-    slug: 'detachering-interim-werving-selectie', label: 'Inzetvormen vergelijken', title: 'Detachering, interim of werving & selectie?',
+    slug: 'detachering-interim-werving-selectie', label: 'Vast of tijdelijk vergelijken', title: 'Detachering, interim of werving & selectie?',
     description: 'Een vaste collega of tijdelijke versterking? Vergelijk werving & selectie, detachering, interim en detavast en bepaal wat past bij jouw personeelsvraag.',
     intro: 'Je zoekt iemand voor jouw team of project. Maar welke samenwerking past daarbij? De belangrijkste verschillen, met voorbeelden uit de praktijk.',
     audience: 'Voor opdrachtgevers', image: photo('inzetvormen', 'Mensen in gesprek aan een tafel met een laptop'), updated: '2026-10-08',
@@ -76,7 +76,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       ], note: { title: 'Interim is niet hetzelfde als zzp', text: 'Een interim opdracht hoeft niet door een zelfstandige te worden uitgevoerd. Bepaal eerst welke inzet nodig is en bespreek daarna welke contractvorm bij het werk en de samenwerking past.' } },
       { id: 'voorbeelden', title: 'Welke route past bij jouw situatie?', steps: [
         { title: 'Je zoekt een vaste projectmanager', text: 'De functie blijft onderdeel van jouw organisatie. Werving & selectie ligt dan voor de hand. Bij detavast begint de professional eerst via detachering, met de bedoeling later over te stappen.' },
-        { title: 'Een collega valt tijdelijk uit', text: 'Je wilt het werk voor een bepaalde periode opvangen. Detachering kan dan aansluiten. Bespreek de taken, uren en verwachte duur zodat de professional weet wat de inzet vraagt.' },
+        { title: 'Een collega valt tijdelijk uit', text: 'Met detachering kun je het werk tijdelijk opvangen. Je spreekt vooraf de taken, uren en verwachte duur af.' },
         { title: 'Je wilt een verandering begeleiden', text: 'Bijvoorbeeld een nieuwe werkwijze, verhuizing of herinrichting van dienstverlening. Een interim professional kan hierbij passen. Omschrijf het resultaat en de ruimte die iemand krijgt om dat te bereiken.' },
       ] },
       { id: 'kosten', title: 'Vergelijk meer dan de prijs', paragraphs: [
@@ -89,11 +89,11 @@ export const knowledgeArticles: KnowledgeArticle[] = [
         'Het team, de leidinggevende en de ruimte om beslissingen te nemen.',
         'De uren, locatie, gewenste start en verwachte duur.',
         'De salarisruimte of het budget voor tijdelijke inzet.',
-      ], paragraphs: ['Wedeploy helpt om die vraag scherp te krijgen. We combineren praktijkkennis met een persoonlijke intake van de professional. Zo kijken we naar ervaring én naar de persoon die in jouw organisatie gaat werken.'], links: [{ label: 'Onze diensten', href: '/expertise-diensten' }, { label: 'Professionals uit ons netwerk', href: '/professionals' }] },
+      ], paragraphs: ['Wedeploy helpt om die vraag scherp te krijgen. We combineren praktijkkennis met een persoonlijke kennismaking met de professional. Zo kijken we naar ervaring én naar de persoon die in jouw organisatie gaat werken.'], links: [{ label: 'Onze diensten', href: '/expertise-diensten' }, { label: 'Professionals uit ons netwerk', href: '/professionals' }] },
     ],
     faq: [
       { question: 'Kan interim ook in loondienst?', answer: 'Ja. Interim betekent tijdelijk. De inzet kan worden ingevuld door een zelfstandige of door iemand in loondienst, bijvoorbeeld via detachering.' },
-      { question: 'Wat als ik de inzetvorm nog niet weet?', answer: 'Begin met een omschrijving van het werk, de gewenste duur en jouw verwachtingen. We bespreken welke samenwerking daarbij past.' },
+      { question: 'Hoe kies ik tussen vast en tijdelijk?', answer: 'Begin met een omschrijving van het werk, de gewenste duur en jouw verwachtingen. We bespreken welke samenwerking daarbij past.' },
     ], sources: [detacheringSource, workRelationSource], related: ['wat-is-detavast', 'interim-professional-inhuren'],
     cta: { title: 'Welke versterking zoek je?', text: 'Vertel wat er moet gebeuren. Samen bepalen we het profiel en een passende zoekaanpak.', label: 'Bespreek jouw personeelsvraag', href: '/contact?type=opdrachtgever&onderwerp=Inzetvorm%20bespreken#contact' },
   },
@@ -109,7 +109,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       ] },
       { id: 'opdracht', title: 'Kies een opdracht die bij jou past', paragraphs: [
         'De functietitel is een begin, maar zegt niet alles. Vraag welke taken je krijgt, hoe het team is georganiseerd en hoeveel ruimte je hebt om zelfstandig te werken. Bespreek ook waarom de organisatie iemand zoekt en wat er in de eerste maanden van je wordt verwacht.',
-        'Bij Wedeploy begint dat met een persoonlijke intake. We zijn benieuwd naar jouw ervaring, maar ook naar wat je energie geeft en welke stap je wilt maken. Voordat we je voorstellen, bespreken we de functie en organisatie met jou. We delen je cv alleen met jouw toestemming.',
+        'Bij Wedeploy begint dat met een persoonlijke kennismaking. We zijn benieuwd naar jouw ervaring, maar ook naar wat je energie geeft en welke stap je wilt maken. Voordat we je voorstellen, bespreken we de functie en organisatie met jou. We delen je cv alleen met jouw toestemming.',
       ], links: [{ label: 'Bekijk vacatures en opdrachten', href: '/vacatures' }] },
       { id: 'voorwaarden', title: 'Dit wil je vóór de start weten', list: [
         'Wie jouw werkgever is en welke overeenkomst je krijgt.',
@@ -132,9 +132,9 @@ export const knowledgeArticles: KnowledgeArticle[] = [
     faq: [
       { question: 'Ben ik bij detachering zzp’er?', answer: 'Nee, in deze vorm van detachering heb je een arbeidsovereenkomst met het bureau. Als zelfstandige werk je vanuit jouw eigen onderneming op basis van een opdracht.' },
       { question: 'Wat gebeurt er als mijn opdracht stopt?', answer: 'Dat hangt af van jouw arbeidsovereenkomst, de toepasselijke regels en de afspraken over de opdracht. Vraag vóór de start hoe dit is geregeld; een opdracht en een dienstverband zijn niet hetzelfde.' },
-      { question: 'Kan ik ook zonder vacature kennismaken?', answer: 'Ja. Laat jouw cv achter en vertel welk werk je zoekt. We nemen contact op om een persoonlijke intake te plannen.' },
+      { question: 'Kan ik ook zonder vacature kennismaken?', answer: 'Ja. Laat jouw cv achter en vertel welk werk je zoekt. We nemen contact op om een persoonlijke kennismaking te plannen.' },
     ], sources: [detacheringSource], related: ['wat-is-detavast', 'zzper-worden'],
-    cta: { title: 'Welk werk past bij jou?', text: 'Laat jouw cv achter. We nemen contact op om een persoonlijke intake te plannen en jouw wensen te bespreken.', label: 'Laat jouw cv achter', href: '/vacatures#inschrijven' },
+    cta: { title: 'Welk werk past bij jou?', text: 'Laat jouw cv achter. We nemen contact op om een persoonlijke kennismaking te plannen en jouw wensen te bespreken.', label: 'Laat jouw cv achter', href: '/vacatures#inschrijven' },
   },
   {
     slug: 'zzper-worden', label: 'Zzp’er worden', title: 'Zzp’er worden: wat moet je regelen?',
@@ -144,7 +144,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
     sections: [
       { id: 'keuze', title: 'Past zelfstandig werken bij jou?', paragraphs: [
         'Als zzp’er bied je jouw kennis en diensten aan vanuit een eigen onderneming. Je zoekt opdrachten, maakt afspraken en draagt ondernemersrisico. Je hebt meer invloed op welke opdrachten je aanneemt, maar ook verantwoordelijkheid voor zaken die een werkgever anders voor je regelt.',
-        'Bedenk welk probleem je voor een opdrachtgever oplost. “Ik ben projectmanager” is minder duidelijk dan uitleggen welke projecten je kunt begeleiden, in welke omgeving je ervaring hebt en wat jouw bijdrage is. Een herkenbaar aanbod helpt bij het vinden van passende opdrachten.',
+        'Bedenk welk probleem je voor een opdrachtgever oplost. “Ik ben projectmanager” is minder duidelijk dan uitleggen welke projecten je kunt begeleiden, in welke omgeving je ervaring hebt en wat jouw bijdrage is. Zo weten opdrachtgevers waarvoor ze je kunnen inschakelen.',
       ] },
       { id: 'voor-nadelen', title: 'De voordelen en de andere kant', comparison: [
         { title: 'Keuze in opdrachten', purpose: 'Je kiest welke opdrachten je aanneemt en welke richting je op wilt.', contract: 'Niet iedere gewenste opdracht is beschikbaar. Je moet ook tijd besteden aan contacten en het vinden van vervolgwerk.' },
@@ -164,11 +164,11 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       ], note: { title: 'Regel ook wat er gebeurt als je niet kunt werken', text: 'Denk aan ziekte, arbeidsongeschiktheid en inkomsten na je werkende leven. Welke voorziening passend is, hangt af van jouw situatie. Bespreek dit met een deskundige en neem de kosten mee in jouw begroting.' } },
       { id: 'zelfstandig', title: 'Niet elke tijdelijke functie is een zzp-opdracht', paragraphs: [
         'Opdrachtgever en zelfstandige moeten samen beoordelen of het werk echt als zelfstandige opdracht kan worden uitgevoerd. Daarbij tellen de afspraken én de manier waarop je in de praktijk samenwerkt. Alleen een KVK-inschrijving of de titel “interim” maakt iemand niet automatisch zelfstandig.',
-        'Past een dienstverband beter bij de werkzaamheden? Dan kan een baan rechtstreeks bij de organisatie of via detachering een andere route zijn. De inzetvorm moet aansluiten op de werkelijke samenwerking.',
+        'Past een dienstverband beter bij het werk? Dan kun je rechtstreeks bij de organisatie in dienst komen of via detachering werken.',
       ], links: [{ label: 'Werken via detachering', href: '/kennisbank/werken-via-detachering' }] },
       { id: 'opdrachten', title: 'Een opdracht vinden via Wedeploy', paragraphs: [
         'Onze ervaring ligt vooral in projectmanagement, Facility Management en vastgoed. We maken graag kennis met zelfstandigen binnen deze vakgebieden. In een intake bespreken we jouw expertise, voorkeuren en beschikbaarheid.',
-        'Dat is geen belofte van een opdracht. Het geeft ons wel een goed beeld van het werk dat bij je past. Bij een passende mogelijkheid bespreken we de opdracht eerst met jou.',
+        'Bij een passende mogelijkheid bespreken we de opdracht eerst met jou.',
       ], links: [{ label: 'Bekijk de mogelijkheden voor zzp-opdrachten', href: '/zzp-opdrachten' }] },
     ],
     faq: [
@@ -205,15 +205,14 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       ], links: [{ label: 'Onze expertise in Facility Management', href: '/facility-management' }, { label: 'Onze expertise in projectmanagement', href: '/projectmanagement' }] },
       { id: 'selectie', title: 'Kijk verder dan eerdere functietitels', paragraphs: [
         'Vraag naar voorbeelden van vergelijkbaar werk. Wat was de opgave, wat heeft iemand zelf gedaan en hoe verliep de samenwerking? Bespreek ook de werkomgeving: een grote organisatie met veel afstemming kan iets anders vragen dan een klein team met korte lijnen.',
-        'Wedeploy spreekt professionals in een persoonlijke intake. Naast kennis en ervaring bespreken we motivatie, aanpak en wensen. De kennismaking met jouw organisatie blijft belangrijk: beide kanten moeten een goed beeld hebben van de opdracht.',
+        'Wedeploy spreekt professionals in een persoonlijke kennismaking. Naast kennis en ervaring bespreken we motivatie, aanpak en wensen. De kennismaking met jouw organisatie blijft belangrijk: beide kanten moeten een goed beeld hebben van de opdracht.',
       ], links: [{ label: 'Bekijk professionals uit ons netwerk', href: '/professionals' }] },
-      { id: 'contract', title: 'Bespreek welke inzetvorm bij het werk past', paragraphs: [
+      { id: 'contract', title: 'Kies een passende manier van samenwerken', paragraphs: [
         'Interim betekent tijdelijke inzet. Dat hoeft niet altijd via een zzp’er. Afhankelijk van het werk en de samenwerking kan detachering passender zijn. Bij zelfstandige inzet moeten opdrachtgever en professional de arbeidsrelatie samen beoordelen.',
         'Leg vóór de start vast wie contracteert, wat de opdracht inhoudt en welke voorwaarden gelden. Maak ook duidelijk wie informatie, toegang en een goede start binnen het team organiseert. Dat voorkomt dat de professional de eerste weken moet uitzoeken wat eigenlijk wordt verwacht.',
-      ], links: [{ label: 'Meer over interim en zzp-bemiddeling', href: '/interim-zzp' }, { label: 'Vergelijk de inzetvormen', href: '/kennisbank/detachering-interim-werving-selectie' }] },
+      ], links: [{ label: 'Meer over interim en zzp-bemiddeling', href: '/interim-zzp' }, { label: 'Vergelijk de mogelijkheden', href: '/kennisbank/detachering-interim-werving-selectie' }] },
     ],
     faq: [
-      { question: 'Moet mijn opdracht al helemaal uitgewerkt zijn?', answer: 'Nee. Een eerste omschrijving van de aanleiding en het werk is genoeg om het gesprek te beginnen. We helpen om de benodigde ervaring en inzet scherp te krijgen.' },
       { question: 'Kunnen jullie ook zoeken buiten jullie netwerk?', answer: 'Ja. Naast ons netwerk kunnen we gericht professionals benaderen. We bespreken vooraf of de vraag aansluit bij onze expertise en welke aanpak passend is.' },
       { question: 'Is een interim professional altijd een zzp’er?', answer: 'Nee. Interim beschrijft tijdelijke inzet. De contractvorm hangt af van de opdracht en de werkelijke samenwerking.' },
     ], sources: [workRelationSource], related: ['detachering-interim-werving-selectie', 'wat-is-detavast'],

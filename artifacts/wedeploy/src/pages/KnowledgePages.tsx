@@ -5,8 +5,8 @@ import NotFound from '@/pages/not-found';
 const date = (value: string) => new Intl.DateTimeFormat('nl-NL', { dateStyle: 'long', timeZone: 'Europe/Amsterdam' }).format(new Date(value));
 
 export function KnowledgeIndex() {
-  return <div className="knowledge-shell"><PageLayout composition="directory" label="Kennisbank" title="Goed om te weten" intro="Heldere uitleg over werk, personeel en zelfstandig ondernemen. Voor jouw volgende stap als professional of een goede keuze voor jouw organisatie." photo={{ src: '/images/kennis-overzicht-v2.webp', alt: 'Samen informatie bekijken op een laptop', width: 1100, height: 800 }}>
-    <Section tone="white"><div className="knowledge-index-heading"><h2>Werk en samenwerking, uitgelegd.</h2><p>Van detavast tot zelfstandig werken. Kies de vraag die bij jouw situatie past.</p></div>
+  return <div className="knowledge-shell"><PageLayout composition="directory" label="Kennisbank" title="Goed om te weten" intro="Hoe werken detachering en detavast? Wat regel je als zzp’er? Hier vind je uitleg en praktische aandachtspunten." photo={{ src: '/images/kennis-overzicht-v2.webp', alt: 'Samen informatie bekijken op een laptop', width: 1100, height: 800 }}>
+    <Section tone="white"><div className="knowledge-index-heading"><h2>Onze artikelen</h2><p>Van detavast tot zelfstandig werken. Kies de vraag die bij jouw situatie past.</p></div>
       <div className="knowledge-index-list">{knowledgeArticles.map(article => <article key={article.slug}>
         <img src={article.image.src} alt="" width={1100} height={800} loading="lazy" decoding="async" />
         <div><p className="knowledge-audience">{article.audience}</p><h3>{article.title}</h3><p>{article.description}</p><a className="action-arrow" href={`/kennisbank/${article.slug}`}>Lees de uitleg<span className="sr-only">: {article.title}</span></a></div>
@@ -37,7 +37,7 @@ export function KnowledgeArticlePage({ slug }: { slug: string }) {
       <aside className="knowledge-contents"><details className="knowledge-contents-mobile"><summary>In dit artikel</summary><nav aria-label="Inhoud van dit artikel"><ol>{article.sections.map(section => <li key={section.id}><a href={`#${section.id}`}>{section.title}</a></li>)}</ol></nav></details><nav className="knowledge-contents-desktop" aria-label="Inhoud van dit artikel"><h2>In dit artikel</h2><ol>{article.sections.map(section => <li key={section.id}><a href={`#${section.id}`}>{section.title}</a></li>)}</ol></nav></aside>
       <article className="knowledge-reading"><div className="knowledge-meta"><span>{article.audience}</span><span>Bijgewerkt op <time dateTime={article.updated}>{date(article.updated)}</time></span></div>
         {article.sections.map(section => <ArticleSection key={section.id} section={section} />)}
-        <footer className="knowledge-sources"><h2>Meer informatie</h2><p>Voor de algemene uitleg gebruiken we onderstaande bronnen. De afspraken voor jouw situatie leggen we afzonderlijk vast.</p><ul>{article.sources.map(source => <li key={source.href}><a href={source.href}>{source.label}</a></li>)}</ul></footer>
+        <footer className="knowledge-sources"><h2>Meer informatie</h2><ul>{article.sources.map(source => <li key={source.href}><a href={source.href}>{source.label}</a></li>)}</ul></footer>
       </article>
     </div></Section>
     <Section tone="wash" className="knowledge-next"><div className="knowledge-related-heading"><h2>Verder lezen</h2><a className="action-arrow" href="/kennisbank">Naar de kennisbank</a></div><ul>{related.map(item => <li key={item.slug}><a className="action-arrow" href={`/kennisbank/${item.slug}`}>{item.title}</a></li>)}</ul></Section>

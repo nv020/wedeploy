@@ -20,6 +20,6 @@ export function CommercialPage({ path }: { path: string }) {
       </div>
     </Section>)}
     <RelatedLinks /><FAQ items={page.faq} />
-    <ClosingCTA title={page.cta} text="Vertel kort welke versterking je zoekt. We nemen contact op om de vraag en een passende aanpak te bespreken." label={page.cta} href={vacancyContact(page.context)} />
+    <ClosingCTA title={page.cta} text="Neem contact op voor een voorstel voor jouw vacature of opdracht." label={page.cta} href={vacancyContact(page.context)} />
   </PageLayout>;
 }

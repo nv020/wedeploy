@@ -100,8 +100,8 @@
     "title": "Projectcoördinator",
     "intro": "Een projectcoördinator organiseert de dagelijkse afstemming binnen een project. Planning, acties en informatie moeten op elkaar aansluiten, zodat het team verder kan.",
     "definition": [
-      "Een projectcoördinator zorgt dat de organisatie van een project loopt. De rol zit tussen het plan en de dagelijkse uitvoering: overleggen voorbereiden, afspraken opvolgen en informatie verzamelen. Daardoor kunnen projectleden verder zonder steeds zelf alles uit te zoeken.",
-      "De verantwoordelijkheid verschilt per organisatie. Soms ligt de nadruk op ondersteuning, soms coördineert iemand zelfstandig een deelproject. Een projectcoördinator is dus niet automatisch een junior projectmanager. De inhoud en beslisruimte bepalen het niveau."
+      "Een projectcoördinator organiseert de dagelijkse gang van zaken in een project. De coördinator bereidt overleggen voor, volgt afspraken op en verzamelt informatie voor het team.",
+      "De verantwoordelijkheid verschilt per organisatie. Soms ligt de nadruk op ondersteuning, soms coördineert iemand zelfstandig een deelproject. Een projectcoördinator is dus niet automatisch een junior projectmanager. De inhoud en ruimte om zelf beslissingen te nemen bepalen het niveau."
     ],
     "tasks": [
       "Activiteiten en afhankelijkheden in de planning bijhouden.",
@@ -135,7 +135,7 @@
     },
     "difference": {
       "title": "Een coördinator is niet automatisch een junior projectmanager",
-      "text": "Sommige projectcoördinatoren ondersteunen een team; anderen organiseren zelfstandig een werkpakket of deelproject. Een PMO’er legt vaak meer nadruk op informatie en beheersing. Een projectleider draagt doorgaans meer verantwoordelijkheid voor de inhoud en uitvoering. De beslisruimte bepaalt het niveau van de functie."
+      "text": "Sommige projectcoördinatoren ondersteunen een team; anderen organiseren zelfstandig een werkpakket of deelproject. Een PMO’er legt vaak meer nadruk op informatie en beheersing. Een projectleider draagt doorgaans meer verantwoordelijkheid voor de inhoud en uitvoering. De ruimte om zelf beslissingen te nemen bepaalt het niveau van de functie."
     },
     "selection": [
       "Planning, acties en onderlinge afhankelijkheden kunnen volgen.",
@@ -202,7 +202,7 @@
     "title": "Projectsecretaris",
     "intro": "Een projectsecretaris bereidt overleg en besluitvorming binnen een project voor. De functie verbindt inhoudelijke informatie met heldere besluiten, acties en opvolging.",
     "definition": [
-      "Een projectsecretaris ondersteunt de samenwerking binnen een project of programma. Niet alleen door een vergadering te plannen, maar ook door te zorgen dat stukken klaarstaan, besluiten helder zijn en verantwoordelijken weten wat er van hen wordt verwacht.",
+      "Een projectsecretaris bereidt overleggen voor, verzamelt stukken en legt besluiten vast. Ook houdt de secretaris bij wie welke acties moet uitvoeren.",
       "De rol vraagt gevoel voor de inhoud en de verhoudingen. Zeker in een bestuurlijke omgeving is het belangrijk wie een besluit neemt, welke informatie daarvoor nodig is en welke afspraken moeten worden vastgelegd. De projectsecretaris helpt die lijn te bewaken."
     ],
     "tasks": [
@@ -215,7 +215,7 @@
     "environment": "Projectsecretarissen werken onder meer bij overheden, onderwijsinstellingen en grotere projectorganisaties. De samenwerking is vaak met een projectmanager, programmamanager en inhoudelijke specialisten. Bij vastgoed- of huisvestingsprojecten spelen ook gebruikers en externe adviseurs een rol.",
     "background": "Sterk Nederlands, nauwkeurigheid en organisatietalent zijn belangrijke uitgangspunten. Een administratieve, secretariële of bedrijfskundige achtergrond kan passen. Het gevraagde niveau hangt af van de complexiteit van het project en de mate waarin je zelfstandig stukken opstelt en belangen herkent.",
     "employer": "Een projectsecretaris nodig die de inhoud en besluitvorming helpt organiseren? We zoeken iemand die zorgvuldig werkt en past bij de complexiteit en bestuurlijke omgeving van jouw project.",
-    "candidate": "Werk je graag op het snijvlak van inhoud en organisatie? We bespreken het soort projecten, overleggen en verantwoordelijkheden waarin jouw ervaring het beste tot zijn recht komt.",
+    "candidate": "Werk je graag met zowel de projectinhoud als de organisatie van het werk? We bespreken het soort projecten, overleggen en verantwoordelijkheden waarin jouw ervaring het beste tot zijn recht komt.",
     "faq": [
       {
         "question": "Moet een projectsecretaris ook adviseren?",
@@ -251,7 +251,7 @@
     "intro": "Een procesadviseur onderzoekt hoe werk is georganiseerd en helpt het te verbeteren. Van een onduidelijke overdracht tot een proces dat te veel tijd kost.",
     "definition": [
       "Een procesadviseur brengt in kaart hoe een proces werkelijk verloopt. Waar ontstaan vertragingen, dubbel werk of fouten? De adviseur spreekt betrokkenen, kijkt naar informatie en maakt duidelijk welke veranderingen kunnen helpen.",
-      "Een verbetering is pas bruikbaar als mensen ermee kunnen werken. Daarom hoort de invoering vaak bij de rol: nieuwe afspraken testen, verantwoordelijkheden verduidelijken en volgen of de aanpassing het gewenste effect heeft. Alleen een processchema maken is meestal niet genoeg."
+      "De procesadviseur helpt vaak ook bij het invoeren van verbeteringen: afspraken testen, taken verdelen en controleren of de aanpassing werkt."
     ],
     "tasks": [
       "Huidige werkprocessen onderzoeken en beschrijven.",

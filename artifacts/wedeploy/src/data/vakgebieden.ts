@@ -19,8 +19,8 @@ export const vakgebieden = {
       ["Projectcoördinator", "Verbindt de dagelijkse werkzaamheden van een projectteam. Houdt acties, overleggen en afspraken bij elkaar en ondersteunt de afstemming tussen verschillende disciplines."],
       ["PMO’er & projectsecretaris", "Ondersteunt het project met voortgangsrapportages, planning, financiële overzichten en documentbeheer. De rol kan administratief of meer gericht op projectbeheersing zijn; dat maken we vooraf concreet."]
     ],
-    searchHeading: "Van projectopgave naar zoekprofiel.",
-    searchText: "We vragen naar het resultaat, de projectfase en de verantwoordelijkheden. Vervolgens bespreken we welke projecten iemand al moet hebben gedaan, met wie de professional samenwerkt en wat de gewenste start en inzet zijn. Bij een introductie lichten we toe welke ervaring aansluit en welke punten nog besproken moeten worden.",
+    searchHeading: "Ervaring met vergelijkbare projecten",
+    searchText: "We zoeken mensen die vergelijkbare projecten hebben geleid of ondersteund. We letten op hun verantwoordelijkheid, aanpak en samenwerking met het team. Bij elk voorstel leggen we uit waarom de kandidaat bij jouw project past.",
     candidateIntro: "Wil je projecten leiden, coördineren of ondersteunen? Ontdek de rollen in projectmanagement en PMO en bespreek met ons welke vaste functie of tijdelijke opdracht bij jouw ervaring past.",
     candidateHeading: "Een projectrol die bij jouw ervaring past",
     candidateParagraphs: [
@@ -52,15 +52,15 @@ export const vakgebieden = {
       ["Contractmanager facilitaire diensten", "Bewaakt afspraken en prestaties van dienstverleners. Combineert inzicht in contracten met overleg, rapportage en het bespreken van verbeteringen in de dienstverlening."]
     ],
     searchHeading: "We vragen door over de praktijk.",
-    searchText: "Onze ervaring met facilitaire organisaties helpt om de vraag achter een vacature te begrijpen. We bespreken teamomvang, locaties, leveranciers en beslisruimte. Daarna zoeken en spreken we professionals over vergelijkbare verantwoordelijkheden, hun aanpak en de samenwerking met gebruikers en collega’s.",
+    searchText: "We bepalen welke diensten en locaties bij de functie horen. Daarna spreken we kandidaten over hun ervaring met teams, leveranciers en budgetten. Onze eigen ervaring in Facility Management helpt om daarover door te vragen.",
     candidateIntro: "Van facilitaire coördinatie tot workplace management en hospitality. Ontdek welke rollen bij jouw ervaring passen en bespreek een vaste functie of tijdelijke opdracht met Wedeploy.",
     candidateHeading: "Jouw volgende stap in Facility Management",
     candidateParagraphs: [
       "Van facilitaire coördinatie tot management, workplace en hospitality. We helpen professionals bij een volgende stap in Facility Management.",
-      "In een persoonlijke intake bespreken we jouw ervaring en wat je zoekt. Een nieuwe rol moet passen bij wat je kunt én bij waar je naartoe wilt."
+      "In een persoonlijke kennismaking bespreken we jouw ervaring en wat je zoekt. Een nieuwe rol moet passen bij wat je kunt én bij waar je naartoe wilt."
     ],
     candidateFit: "Vertel met welke diensten, locaties en leveranciers je hebt gewerkt en welke verantwoordelijkheid je had. Voor een managementfunctie horen we ook graag over teamleiding en budgetten. Voor coördinatie, hospitality en frontoffice zijn jouw dagelijkse werkzaamheden, servicegerichtheid en manier van organiseren een goed vertrekpunt.",
-    faq: [{ question: "Valt hospitality ook onder jullie aanbod?", answer: "Ja. We zoeken voor hospitality, frontoffice en ontvangst, naast facility en workplace management. De benodigde ervaring bepalen we aan de hand van de taken en de werkomgeving." }, { question: "Kunnen jullie tijdelijk een facility manager zoeken?", answer: "Ja. Bij vervanging, verandering of een afgebakende opdracht bespreken we tijdelijke inzet. We bepalen eerst de verantwoordelijkheden en daarna de passende inzetvorm." }]
+    faq: [{ question: "Valt hospitality ook onder jullie aanbod?", answer: "Ja. We zoeken voor hospitality, frontoffice en ontvangst, naast facility en workplace management. De benodigde ervaring bepalen we aan de hand van de taken en de werkomgeving." }, { question: "Kunnen jullie tijdelijk een facility manager zoeken?", answer: "Ja. Bij vervanging, verandering of een afgebakende opdracht bespreken we tijdelijke inzet. We bepalen eerst de verantwoordelijkheden en daarna de passende manier van samenwerken." }]
   },
   vastgoed: {
     path: "/vastgoed", candidatePath: "/werken-in-vastgoed", label: "Vastgoed & huisvesting",
@@ -72,9 +72,9 @@ export const vakgebieden = {
       "Van de dagelijkse organisatie van een portefeuille tot een renovatie of verhuizing: we verbinden de personeelsvraag met passende ervaring in vastgoed en huisvesting."
     ],
     situations: [
-      ["Continuïteit in het beheer", "Bij uitval, uitbreiding of een nieuwe portefeuille kan extra beheerervaring nodig zijn. We brengen de operationele, technische en organisatorische taken in kaart en bespreken wie welke verantwoordelijkheid draagt."],
+      ["Continuïteit in het beheer", "Een collega valt uit of er komen gebouwen bij. We zoeken iemand die het dagelijks beheer en de contacten met gebruikers en leveranciers kan overnemen."],
       ["Renovatie of nieuwe huisvesting", "Een project vraagt om afstemming tussen gebruikerswensen, planning, budget en uitvoering. We zoeken iemand met ervaring in de relevante fase, van voorbereiding tot ingebruikname."],
-      ["Meer grip op onderhoud en afspraken", "Wanneer onderhoud, leveranciers en gebruikersvragen door elkaar lopen, helpt een duidelijk belegd takenpakket. We bespreken of de vraag vooral beheer, coördinatie of projectleiding betreft."]
+      ["Meer grip op onderhoud en afspraken", "Je zoekt iemand die onderhoud plant, leveranciers aan afspraken houdt en vragen van gebruikers opvolgt."]
     ],
     roles: [
       ["Vastgoedbeheerder & property manager", "Houdt de portefeuille en dagelijkse afspraken bij elkaar. De precieze rol kan technisch, operationeel of commercieel zijn; we maken vooraf duidelijk welke onderdelen erbij horen."],
@@ -83,7 +83,7 @@ export const vakgebieden = {
       ["Technisch vastgoedbeheerder", "Richt zich op onderhoud, gebouwkwaliteit en installaties. Houdt zicht op werkzaamheden, leveranciers en de opvolging van technische vragen binnen de portefeuille."]
     ],
     searchHeading: "Gericht zoeken voor jouw portefeuille",
-    searchText: "We bespreken wat er nu ligt en wat iemand na de eerste periode zelfstandig moet kunnen dragen. Vervolgens kijken we naar vergelijkbare gebouwen, projecten en verantwoordelijkheden. Bij een voorstel geven we een toelichting op de relevante ervaring, motivatie en praktische afspraken over inzet en locatie.",
+    searchText: "We zoeken naar ervaring met vergelijkbare gebouwen, onderhoudsvragen en projecten. Je ontvangt het cv met een toelichting op de relevante ervaring, motivatie en beschikbaarheid.",
     candidateIntro: "Zoek je werk in vastgoedbeheer, property management of huisvesting? We bemiddelen voor vaste functies en tijdelijke opdrachten. Bespreek met ons welke rol en organisatie bij jouw ervaring passen.",
     candidateHeading: "Verder in vastgoed en huisvesting",
     candidateParagraphs: [
@@ -100,7 +100,7 @@ export const vakgebieden = {
     heading: "Vakkennis die aansluit op jouw gebouwen",
     paragraphs: [
       "Gebouwen vragen om betrouwbaar onderhoud en goed technisch beheer. We zoeken beheerders, coördinatoren en monteurs voor gebouwgebonden installaties.",
-      "Onze focus ligt op de samenhang tussen techniek, vastgoed en Facility Management. Denk aan onderhoud, storingen, leveranciersregie en technische projecten."
+      "Onze focus ligt op de samenhang tussen techniek, vastgoed en Facility Management. Denk aan onderhoud, storingen, het aansturen van leveranciers en technische projecten."
     ],
     situations: [
       ["Onderhoud en storingen", "Je zoekt iemand voor preventief onderhoud, het onderzoeken van storingen en het opvolgen van reparaties. We bespreken de installaties, werklocaties en de mate van zelfstandigheid."],
@@ -114,7 +114,7 @@ export const vakgebieden = {
       ["Projectleider installaties", "Organiseert technische werkzaamheden binnen een project. Bewaakt planning, kwaliteit en afstemming tussen de betrokken disciplines en uitvoerende partijen."]
     ],
     searchHeading: "Technische ervaring die aansluit",
-    searchText: "We maken de technische eisen concreet en bespreken hoe het werk op locatie is georganiseerd. Daarna zoeken we naar relevante installatie- en onderhoudservaring. Bij een introductie bespreken we ook zelfstandigheid, samenwerking en praktische afspraken, zodat de verwachtingen over het werk helder zijn.",
+    searchText: "We zoeken kandidaten met de benodigde installatie- en onderhoudservaring. In de gesprekken toetsen we hun vakkennis en vragen we naar vergelijkbaar werk. Ook certificaten, werktijden en eventuele storingsdiensten nemen we mee.",
     candidateIntro: "Werk je in technisch beheer, onderhoud of gebouwgebonden installaties? Deel jouw ervaring en bespreek welke functie of opdracht bij je past.",
     candidateHeading: "Jouw technische ervaring in de praktijk.", candidateParagraphs: [], candidateFit: "",
     faq: [{ question: "Welke technische functies bemiddelen jullie?", answer: "Onze focus ligt op gebouwgebonden installaties, technisch beheer, coördinatie en projecten. We bespreken de discipline en het takenpakket voordat we een aanvraag aannemen." }, { question: "Kunnen jullie ook voor een vaste functie zoeken?", answer: "Ja. Naast tijdelijke inzet bespreken we werving & selectie en detavast. De gewenste samenwerking bepaalt welke route we verder uitwerken." }]
