@@ -6,31 +6,36 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/recruitment-gesprek-20261202.webp",
     "alt": "Twee professionals bespreken een functie aan een bureau in een lichte kantoorruimte",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 35%"
   },
   "recruitment-advies": {
     "src": "/images/editorial/recruitment-advies-20261202.webp",
     "alt": "Twee professionals bespreken documenten aan een tafel bij grote ramen",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 35%"
   },
   "persoonlijk-gesprek": {
     "src": "/images/editorial/persoonlijk-gesprek-20261202.webp",
     "alt": "Een adviseur luistert naar een gesprekspartner aan een bureau met een laptop",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 30%"
   },
   "kandidaten-kennismaken": {
     "src": "/images/editorial/kandidaten-kennismaken-20261202.webp",
     "alt": "Twee professionals maken kennis in een moderne kantoorruimte",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 30%"
   },
   "teamoverleg": {
     "src": "/images/editorial/teamoverleg-20261202.webp",
     "alt": "Een team overlegt met laptops en documenten aan een vergadertafel",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 40%"
   },
   "projectplanning": {
     "src": "/images/editorial/projectplanning-20261202.webp",
@@ -48,7 +53,8 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/projectcoordinatie-20261202.webp",
     "alt": "Collega’s bespreken de voortgang van het werk rond een laptop",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 35%"
   },
   "projectbewaking": {
     "src": "/images/editorial/projectbewaking-20261202.webp",
@@ -66,13 +72,15 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/veranderleiding-20261202.webp",
     "alt": "Een leidinggevende bespreekt plannen met collega’s in een lichte vergaderruimte",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 30%"
   },
   "facilitair-management": {
     "src": "/images/editorial/facilitair-management-20261202.webp",
     "alt": "Twee professionals bespreken de werkzaamheden in een moderne kantooromgeving",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 35%"
   },
   "werkplekken": {
     "src": "/images/editorial/werkplekken-20261202.webp",
@@ -138,7 +146,8 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/administratie-20261202.webp",
     "alt": "Een medewerker verwerkt informatie achter een laptop op kantoor",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 40%"
   },
   "managementondersteuning": {
     "src": "/images/editorial/managementondersteuning-20261202.webp",
@@ -150,7 +159,8 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/officebeheer-20261202.webp",
     "alt": "Medewerkers werken aan hun bureaus in een kleinschalige kantoorruimte",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 40%"
   },
   "financiele-administratie": {
     "src": "/images/editorial/financiele-administratie-20261202.webp",
@@ -180,7 +190,8 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/zelfstandig-werken-20261202.webp",
     "alt": "Een professional werkt aan een laptop en voert een telefoongesprek",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 35%"
   },
   "vacature-werkplek": {
     "src": "/images/editorial/vacature-werkplek-20261202.webp",
