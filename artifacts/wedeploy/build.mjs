@@ -31,7 +31,7 @@ for (const page of pages) {
   if (page.path === '/veelgestelde-vragen') graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faqItems.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });
   if (article) {
     graph.push({ '@type': 'Article', '@id': url + '#article', headline: article.title, description: article.description, image: [siteUrl + article.image.src], datePublished: article.updated + 'T09:00:00+02:00', dateModified: article.updated + 'T09:00:00+02:00', inLanguage: 'nl-NL', author: { '@type': 'Organization', name: 'Wedeploy', url: siteUrl + '/over-ons' }, publisher: { '@id': siteUrl + '/#organization' }, mainEntityOfPage: { '@id': url + '#webpage' } });
-    graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: article.faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });
+    if (article.faq.length) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: article.faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });
     html = html.replace('property="og:type" content="website"', 'property="og:type" content="article"');
   }
   if (page.path === '/kennisbank') graph.push({ '@type': 'CollectionPage', '@id': url + '#collection', name: 'Kennisbank Wedeploy', mainEntity: { '@type': 'ItemList', itemListElement: knowledgeArticles.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.title, url: siteUrl + '/kennisbank/' + item.slug })) } });

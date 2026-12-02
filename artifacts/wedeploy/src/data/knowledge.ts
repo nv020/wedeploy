@@ -1,3 +1,4 @@
+import { recruitmentArticles } from './knowledge-recruitment';
 import type { PageImage } from './page-images';
 
 export type KnowledgeLink = { label: string; href: string };
@@ -19,6 +20,7 @@ const workRelationSource = { label: 'Belastingdienst: wanneer is sprake van loon
 const photo = (name: string, alt: string): PageImage => ({ src: `/images/kennis-${name}-v2.webp`, alt, width: 1100, height: 800 });
 
 export const knowledgeArticles: KnowledgeArticle[] = [
+  ...recruitmentArticles,
   {
     slug: 'wat-is-detavast', label: 'Wat is detavast?', title: 'Wat is detavast?',
     description: 'Detavast uitgelegd: eerst werken via detachering, met uitzicht op een baan bij de opdrachtgever. Lees hoe de start, afspraken en overstap werken.',
@@ -226,16 +228,22 @@ export const knowledgePages = [
 ];
 
 export const knowledgeLinksByPath: Record<string, string[]> = {
-  '/opdrachtgevers': ['detachering-interim-werving-selectie', 'interim-professional-inhuren'],
+  '/opdrachtgevers': ['werving-selectie-uitbesteden', 'werving-en-selectiebureau-kiezen'],
+  '/werving-selectie-facility-management': ['facilitair-manager-werven', 'werving-en-selectiebureau-kiezen'],
+  '/werving-selectie-projectmanagement': ['vacature-blijft-openstaan', 'werving-en-selectiebureau-kiezen'],
+  '/werving-selectie-vastgoed': ['vacature-blijft-openstaan', 'werving-en-selectiebureau-kiezen'],
+  '/werving-selectie-technisch-beheer': ['vacature-blijft-openstaan', 'werving-selectie-uitbesteden'],
+  '/werving-selectie-amsterdam': ['werving-en-selectiebureau-kiezen', 'werving-selectie-uitbesteden'],
+  '/kosten-werving-selectie': ['werving-en-selectiebureau-kiezen', 'werving-selectie-uitbesteden'],
   '/professionals': ['interim-professional-inhuren', 'detachering-interim-werving-selectie'],
   '/vacatures': ['werken-via-detachering', 'wat-is-detavast'],
   '/expertise-diensten': ['detachering-interim-werving-selectie', 'wat-is-detavast'],
-  '/werving-selectie': ['detachering-interim-werving-selectie', 'wat-is-detavast'],
+  '/werving-selectie': ['werving-en-selectiebureau-kiezen', 'werving-selectie-uitbesteden'],
   '/detachering': ['wat-is-detavast', 'werken-via-detachering'],
   '/interim-zzp': ['interim-professional-inhuren', 'zzper-worden'],
   '/zzp-opdrachten': ['zzper-worden', 'werken-via-detachering'],
   '/projectmanagement': ['interim-professional-inhuren', 'detachering-interim-werving-selectie'],
-  '/facility-management': ['interim-professional-inhuren', 'detachering-interim-werving-selectie'],
+  '/facility-management': ['facilitair-manager-werven', 'vacature-blijft-openstaan'],
   '/vastgoed': ['interim-professional-inhuren', 'wat-is-detavast'],
   '/technisch-beheer': ['interim-professional-inhuren', 'werken-via-detachering'],
   '/werken-in-projectmanagement': ['werken-via-detachering', 'zzper-worden'],
