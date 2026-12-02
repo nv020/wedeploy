@@ -2,9 +2,9 @@
   "vacancies": [],
   "professionals": [
     {
-      "approvedForPublication": true,
+      "approvedForPublication": false,
       "reference": "WD-P006",
-      "status": "soon",
+      "status": "unavailable",
       "title": "Civiel ingenieur | Kostenramingen & aanbestedingen",
       "sector": "techniek",
       "contract": "Vaste functie",
