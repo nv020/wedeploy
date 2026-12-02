@@ -1,3 +1,4 @@
+import { sitePhotography } from '@/data/editorial-images';
 import { PageLayout, Section, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
 import { knowledgeArticles, type KnowledgeSection } from '@/data/knowledge';
 import NotFound from '@/pages/not-found';
@@ -5,7 +6,7 @@ import NotFound from '@/pages/not-found';
 const date = (value: string) => new Intl.DateTimeFormat('nl-NL', { dateStyle: 'long', timeZone: 'Europe/Amsterdam' }).format(new Date(value));
 
 export function KnowledgeIndex() {
-  return <div className="knowledge-shell"><PageLayout composition="directory" label="Kennisbank" title="Goed om te weten" intro="Een bureau kiezen, een lastige vacature invullen of een facilitair manager werven. Lees onze artikelen voor opdrachtgevers. Ook vind je hier uitleg over detachering en zelfstandig werken." photo={{ src: '/images/kennis-overzicht-v2.webp', alt: 'Samen informatie bekijken op een laptop', width: 1100, height: 800 }}>
+  return <div className="knowledge-shell"><PageLayout composition="directory" label="Kennisbank" title="Goed om te weten" intro="Een bureau kiezen, een lastige vacature invullen of een facilitair manager werven. Lees onze artikelen voor opdrachtgevers. Ook vind je hier uitleg over detachering en zelfstandig werken." photo={sitePhotography.kennisbank}>
     <Section tone="white"><div className="knowledge-index-heading"><h2>Onze artikelen</h2><p>Over werving, selectie en werken via Wedeploy.</p></div>
       <div className="knowledge-index-list">{knowledgeArticles.map(article => <article key={article.slug}>
         <img src={article.image.src} alt="" width={1100} height={800} loading="lazy" decoding="async" />

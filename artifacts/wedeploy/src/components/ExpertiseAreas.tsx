@@ -1,9 +1,10 @@
+import { sitePhotography } from '@/data/editorial-images';
 import { motion } from "framer-motion";
 
-const imgPM = "/images/project-overleg.webp";
-import imgFM from "@assets/expertise-facility.webp";
-import imgVastgoed from "@assets/expertise-vastgoed.webp";
-const imgTechniek = "/images/context-technisch-beheer-v2.webp";
+const imgPM = sitePhotography.projectplanning.src;
+const imgFM = sitePhotography.werkomgeving.src;
+const imgVastgoed = sitePhotography.vastgoedportefeuille.src;
+const imgTechniek = sitePhotography.gebouwinstallaties.src;
 
 const areas = [
   {
@@ -12,10 +13,10 @@ const areas = [
     title: "Projectmanagement",
     sentence: "Projectmanagers, projectleiders en PMO’ers voor regie en ondersteuning.",
     img: imgPM,
-    alt: "Overleg aan de hand van bouwtekeningen",
+    alt: sitePhotography.projectplanning.alt,
     span: "lg:col-span-2",
     height: "h-[360px] lg:h-[440px]",
-    imgW: 1100, imgH: 619,
+    imgW: 1400, imgH: 1000,
     gradient: "linear-gradient(135deg, hsl(220 50% 10% / 0.95) 0%, hsl(220 50% 14% / 0.40) 55%, transparent 100%)",
     accent: "#22A4E8",
   },
@@ -25,10 +26,10 @@ const areas = [
     title: "Facility Management",
     sentence: "Professionals voor facilitaire regie, workplace management en hospitality.",
     img: imgFM,
-    alt: "Een lichte kantooromgeving",
+    alt: sitePhotography.werkomgeving.alt,
     span: "lg:col-span-1",
     height: "h-[360px] lg:h-[440px]",
-    imgW: 700, imgH: 467,
+    imgW: 1400, imgH: 1000,
     gradient: "linear-gradient(to top, hsl(220 50% 8% / 0.96) 0%, hsl(220 50% 12% / 0.55) 50%, transparent 100%)",
     accent: "#22A4E8",
   },
@@ -38,10 +39,10 @@ const areas = [
     title: "Vastgoed & Real Estate",
     sentence: "Asset-, property- en vastgoedmanagers voor commercieel en institutioneel vastgoed.",
     img: imgVastgoed,
-    alt: "Kantoorgebouwen",
+    alt: sitePhotography.vastgoedportefeuille.alt,
     span: "lg:col-span-1",
     height: "h-[300px] lg:h-[360px]",
-    imgW: 700, imgH: 467,
+    imgW: 1400, imgH: 1000,
     gradient: "linear-gradient(to top, hsl(220 50% 8% / 0.96) 0%, hsl(220 50% 12% / 0.55) 50%, transparent 100%)",
     accent: "#22A4E8",
   },
@@ -51,10 +52,10 @@ const areas = [
     title: "Gebouwgebonden techniek",
     sentence: "Technische coördinatoren, projectleiders en engineers voor E&W installaties.",
     img: imgTechniek,
-    alt: "Een technicus bekijkt een tablet bij een luchtbehandelingsinstallatie",
+    alt: sitePhotography.gebouwinstallaties.alt,
     span: "lg:col-span-2",
     height: "h-[300px] lg:h-[360px]",
-    imgW: 1100, imgH: 800,
+    imgW: 1400, imgH: 1000,
     gradient: "linear-gradient(to right, hsl(220 50% 8% / 0.96) 0%, hsl(220 50% 12% / 0.50) 45%, transparent 100%)",
     accent: "#22A4E8",
   },

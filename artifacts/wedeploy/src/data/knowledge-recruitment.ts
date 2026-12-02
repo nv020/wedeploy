@@ -1,3 +1,4 @@
+import { sitePhotography } from './editorial-images';
 import type { KnowledgeArticle } from './knowledge';
 
 export const recruitmentArticles: KnowledgeArticle[] = [
@@ -8,12 +9,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
     "description": "Een werving-en-selectiebureau zoeken? Lees welke vragen je stelt over kandidaten, aanpak, kosten en afspraken voordat je een bureau kiest voor jouw vacature.",
     "intro": "Je wilt een nieuwe collega aannemen en zoekt een bureau dat de werving overneemt. Hoe beoordeel je of het bureau jouw functie begrijpt en geschikt is om de zoektocht uit te voeren?",
     "audience": "Voor opdrachtgevers",
-    "image": {
-      "src": "/images/kennis-interim-inhuren-v2.webp",
-      "alt": "Twee mensen bespreken een vacature aan tafel",
-      "width": 1100,
-      "height": 800
-    },
+    "image": sitePhotography["recruitment-gesprek"],
     "updated": "2026-12-02",
     "sections": [
       {
@@ -109,12 +105,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
     "description": "Zelf een nieuwe collega zoeken of werving en selectie uitbesteden? Bekijk wanneer een bureau helpt, welke taken je overdraagt en wat je zelf blijft doen.",
     "intro": "Zelf werven lukt soms prima. Je kent het werk, krijgt geschikte reacties en kunt tijd vrijmaken voor gesprekken. Een bureau wordt interessant als de zoektocht meer vraagt dan je intern kunt doen. Hoe maak je die afweging?",
     "audience": "Voor opdrachtgevers",
-    "image": {
-      "src": "/images/kennis-inzetvormen-v2.webp",
-      "alt": "Collega’s bespreken de verdeling van werkzaamheden",
-      "width": 1100,
-      "height": 800
-    },
+    "image": sitePhotography["recruitment-advies"],
     "updated": "2026-12-02",
     "sections": [
       {
@@ -227,12 +218,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
     "description": "Je vacature blijft openstaan of levert weinig geschikte reacties op. Lees hoe je ontdekt waar kandidaten afhaken en wat je aan de werving kunt veranderen.",
     "intro": "De vacature staat al weken online. Er komen nauwelijks reacties, of je spreekt mensen die het werk niet aankunnen. Voordat je opnieuw publiceert, is het zinvol te kijken waar de zoektocht vastloopt.",
     "audience": "Voor opdrachtgevers",
-    "image": {
-      "src": "/images/kennis-werken-detachering-v2.webp",
-      "alt": "Een team bespreekt de voortgang van het werk",
-      "width": 1100,
-      "height": 800
-    },
+    "image": sitePhotography["vacature-werkplek"],
     "updated": "2026-12-02",
     "sections": [
       {
@@ -329,12 +315,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
     "description": "Een facilitair manager werven? Lees hoe je het takenpakket bepaalt en kandidaten beoordeelt op teamleiding, leveranciers, budgetten en relevante ervaring.",
     "intro": "Je zoekt een facilitair manager. Iemand die het team aanstuurt, leveranciers aan afspraken houdt en zorgt dat de dienstverlening doorgaat. Hoe bepaal je welk profiel je nodig hebt en wat vraag je daarover in een gesprek?",
     "audience": "Voor opdrachtgevers",
-    "image": {
-      "src": "/images/context-facilitair-manager-v2.webp",
-      "alt": "Twee professionals bespreken de facilitaire organisatie",
-      "width": 1100,
-      "height": 800
-    },
+    "image": sitePhotography["werkplekken"],
     "updated": "2026-12-02",
     "sections": [
       {

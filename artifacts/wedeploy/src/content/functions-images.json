@@ -1,143 +1,143 @@
 [
   {
     "slug": "projectmanager",
-    "src": "/images/functie-projectmanager.webp",
-    "alt": "Team bespreekt een project aan een vergadertafel",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/projectplanning-20261202.webp",
+    "alt": "Twee projectprofessionals bekijken plannen aan een ruime werktafel",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "projectleider",
-    "src": "/images/functie-projectleider.webp",
-    "alt": "Presentatie en projectoverleg in een lichte vergaderruimte",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/projectuitvoering-20261202.webp",
+    "alt": "Twee professionals bespreken technische tekeningen voor een project",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "projectcoordinator",
-    "src": "/images/functie-projectcoordinator.webp",
-    "alt": "Collega’s stemmen werkzaamheden af aan een gezamenlijke werktafel",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/projectcoordinatie-20261202.webp",
+    "alt": "Collega’s bespreken de voortgang van het werk rond een laptop",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "pmo",
-    "src": "/images/functie-pmo.webp",
-    "alt": "Laptop met een overzicht van cijfers en grafieken",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/projectbewaking-20261202.webp",
+    "alt": "Een medewerker werkt met een planning en procesoverzicht op een bord",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "projectsecretaris",
-    "src": "/images/functie-projectsecretaris.webp",
-    "alt": "Medewerker maakt aantekeningen naast een laptop",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/managementondersteuning-20261202.webp",
+    "alt": "Een medewerker werkt aan een laptop op een licht bureau",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "procesadviseur",
-    "src": "/images/functie-procesadviseur.webp",
-    "alt": "Team brengt een proces in kaart met notities op een wand",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/procesanalyse-20261202.webp",
+    "alt": "Twee mensen werken een proces uit op een whiteboard",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "verandermanager",
-    "src": "/images/context-verandermanager-v2.webp",
-    "alt": "Een ervaren manager leidt een overleg met afdelingshoofden",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/veranderleiding-20261202.webp",
+    "alt": "Een leidinggevende bespreekt plannen met collega’s in een lichte vergaderruimte",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "facilitair-manager",
-    "src": "/images/context-facilitair-manager-v2.webp",
-    "alt": "Twee managers bespreken een plan voor facilitaire dienstverlening",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/facilitair-management-20261202.webp",
+    "alt": "Twee professionals bespreken de werkzaamheden in een moderne kantooromgeving",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "facilitair-coordinator",
-    "src": "/images/context-facilitair-coordinator-v2.webp",
-    "alt": "Een coördinator bespreekt de planning met technische en facilitaire medewerkers",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/facilitaire-dienstverlening-20261202.webp",
+    "alt": "Een centrale hal met glaswanden, trappen en overlegplekken in een modern kantoor",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "workplace-manager",
-    "src": "/images/context-workplace-manager-v2.webp",
-    "alt": "Twee collega’s bekijken met een tablet de inrichting van een kantoor",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/werkplekken-20261202.webp",
+    "alt": "Professionals werken aan gedeelde werkplekken in een lichte kantoorruimte",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "hospitality-manager",
     "src": "/images/context-hospitality-manager-v2.webp",
-    "alt": "Een manager overlegt met een medewerker bij een kantoorontvangst",
+    "alt": "Een hospitality manager overlegt met een medewerker bij een moderne kantoorontvangst",
     "width": 1100,
     "height": 800
   },
   {
     "slug": "hospitality-medewerker",
-    "src": "/images/context-hospitality-medewerker-v2.webp",
-    "alt": "Een receptioniste verwelkomt een bezoeker bij een kantoorbalie",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/ontvangst-20261202.webp",
+    "alt": "Een ontvangstbalie met planten en een computer in een lichte entree",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "contractmanager",
-    "src": "/images/context-contractmanager-v2.webp",
-    "alt": "Twee professionals bespreken documenten en leveranciersafspraken",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/contractafspraken-20261202.webp",
+    "alt": "Twee professionals nemen samen een overeenkomst door aan een bureau",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "vastgoedmanager",
-    "src": "/images/functie-vastgoedmanager.webp",
-    "alt": "Moderne glazen kantoorgebouwen",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/vastgoedportefeuille-20261202.webp",
+    "alt": "Een modern stedelijk gebouw met grote ramen en verschillende bouwlagen",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "vastgoedbeheerder",
-    "src": "/images/functie-vastgoedbeheerder.webp",
-    "alt": "Gevels van zakelijke kantoorgebouwen",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/gebouwbeheer-20261202.webp",
+    "alt": "Moderne glazen kantoorgevel aan het Oosterdok in Amsterdam",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "assetmanager-vastgoed",
-    "src": "/images/functie-assetmanager-vastgoed.webp",
-    "alt": "Moderne gebouwen met gebogen gevels",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/vastgoedstrategie-20261202.webp",
+    "alt": "De moderne torens van De Rotterdam tegen een heldere lucht",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "huisvestingsmanager",
-    "src": "/images/functie-huisvestingsmanager.webp",
-    "alt": "Lichte kantoorverdieping met glazen scheidingswanden",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/kantoorlocaties-20261202.webp",
+    "alt": "Lichte kantoorruimte met grote ramen, werkplekken en een glazen scheidingswand",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "technisch-beheerder",
-    "src": "/images/functie-technisch-beheerder.webp",
-    "alt": "Netwerkkast met patchpanelen en aangesloten kabels",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/gebouwinstallaties-20261202.webp",
+    "alt": "Een technicus inspecteert de gebouwinstallaties op een dak",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "technisch-coordinator",
-    "src": "/images/functie-technisch-coordinator.webp",
-    "alt": "Medewerker werkt aan technische tekeningen op een werktafel",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/technische-controle-20261202.webp",
+    "alt": "Een technicus controleert een bedieningspaneel van een gebouwinstallatie",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "installatieverantwoordelijke",
-    "src": "/images/functie-installatieverantwoordelijke.webp",
-    "alt": "Moderne elektrische verdeelkast met automaten en bekabeling",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/elektrische-installaties-20261202.webp",
+    "alt": "Een elektrische verdeelinrichting met automaten en bekabeling",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "monteur-elektrotechniek",
@@ -148,44 +148,44 @@
   },
   {
     "slug": "managementassistent",
-    "src": "/images/functie-managementassistent.webp",
-    "alt": "Medewerker maakt aantekeningen tijdens een bijeenkomst",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/agendabeheer-20261202.webp",
+    "alt": "Een medewerker neemt documenten door bij een moderne ontvangst- en werkplek",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "office-manager",
-    "src": "/images/context-office-manager-v2.webp",
-    "alt": "Een medewerker bekijkt documenten en organiseert de kantooradministratie",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/officebeheer-20261202.webp",
+    "alt": "Medewerkers werken aan hun bureaus in een kleinschalige kantoorruimte",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "administratief-medewerker",
-    "src": "/images/functie-administratief-medewerker.webp",
-    "alt": "Medewerker verwerkt informatie op een laptop",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/administratie-20261202.webp",
+    "alt": "Een medewerker verwerkt informatie achter een laptop op kantoor",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "financieel-medewerker",
-    "src": "/images/functie-financieel-medewerker.webp",
-    "alt": "Rekenmachine en pen op een rustige werktafel",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/financiele-administratie-20261202.webp",
+    "alt": "Een medewerker controleert financiële overzichten naast een rekenmachine",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "manager-bedrijfsvoering",
-    "src": "/images/context-manager-bedrijfsvoering-v2.webp",
-    "alt": "Een manager bespreekt de bedrijfsvoering met afdelingshoofden",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/teamoverleg-20261202.webp",
+    "alt": "Een team overlegt met laptops en documenten aan een vergadertafel",
+    "width": 1400,
+    "height": 1000
   },
   {
     "slug": "overzicht",
-    "src": "/images/functie-overzicht.webp",
-    "alt": "Een persoon werkt met twee laptops aan een bureau",
-    "width": 1100,
-    "height": 800
+    "src": "/images/editorial/kandidaten-kennismaken-20261202.webp",
+    "alt": "Twee professionals maken kennis in een moderne kantoorruimte",
+    "width": 1400,
+    "height": 1000
   }
 ]

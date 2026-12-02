@@ -1,3 +1,4 @@
+import sharp from 'sharp';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
@@ -24,13 +25,15 @@ test('all roles have substantive unique content, valid references and their own 
   }
 });
 
-test('all 27 photo files are distinct and available locally', () => {
+test('all 27 photo files are distinct, available locally and declare their actual dimensions', async () => {
   assert.equal(photos.length, 27);
-  const hashes = photos.map(photo => {
-    assert.equal(photo.width, 1100); assert.equal(photo.height, 800);
+  const hashes = await Promise.all(photos.map(async photo => {
+    const metadata = await sharp(new URL(`./public${photo.src}`, import.meta.url).pathname).metadata();
+    assert.equal(photo.width, metadata.width); assert.equal(photo.height, metadata.height);
+    assert.ok(photo.width >= 1100 && photo.height >= 800);
     assert.ok(photo.alt.trim());
     return createHash('sha256').update(readFileSync(new URL(`./public${photo.src}`, import.meta.url))).digest('hex');
-  });
+  }));
   assert.equal(new Set(hashes).size, 27);
 });
 

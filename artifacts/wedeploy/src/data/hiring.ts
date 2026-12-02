@@ -1,3 +1,4 @@
+import { sitePhotography } from './editorial-images';
 import { searchCopy } from './search-copy';
 import type { PageImage } from './page-images';
 import type { SectorKey } from './publication';
@@ -21,7 +22,7 @@ export const hiringPages: HiringPage[] = [
       'Een team aansturen, leveranciers aan afspraken houden of de werkomgeving verbeteren: facilitaire functies verschillen per organisatie. We kijken naar de taken, het team en de diensten waarvoor de nieuwe collega verantwoordelijk wordt.',
       'We hebben zelf facilitaire teams en leveranciers aangestuurd. Die ervaring helpt ons om de functie te begrijpen en kandidaten te beoordelen op het werk dat ze bij jou gaan doen.'
     ],
-    image: { src: '/images/context-workplace-manager-v2.webp', alt: 'Twee professionals tijdens een rondgang op kantoor', width: 1100, height: 800 },
+    image: sitePhotography["werkomgeving"],
     situations: [
       ['De facilitaire organisatie versterken', 'Een manager of coördinator vertrekt, het aantal locaties groeit of het team krijgt een ander takenpakket. We bespreken welke verantwoordelijkheid de nieuwe collega overneemt en wat diegene moet kunnen organiseren.'],
       ['Meer regie op dienstverlening', 'Je wilt de samenwerking met leveranciers verbeteren, afspraken beter bewaken of workplace en hospitality verder ontwikkelen. We zoeken naar ervaring met de diensten en de omgeving waarin iemand gaat werken.']
@@ -52,7 +53,7 @@ export const hiringPages: HiringPage[] = [
       'Een projectmanager voor een verhuizing heeft andere ervaring nodig dan iemand die een organisatieverandering begeleidt. Ook binnen PMO lopen functies uiteen: van praktische ondersteuning tot planning, rapportage en projectbeheersing.',
       'We zoeken mensen die vergelijkbare projecten hebben uitgevoerd. Daarbij letten we op hun verantwoordelijkheid voor planning en budget en de manier waarop ze samenwerken met het team en andere betrokkenen.'
     ],
-    image: { src: '/images/functie-projectleider.webp', alt: 'Een projectteam bespreekt plannen rond een vergadertafel', width: 1100, height: 800 },
+    image: sitePhotography["projectplanning"],
     situations: [
       ['Een eigen projectorganisatie opbouwen', 'Er komen meer projecten of je wilt minder afhankelijk zijn van tijdelijke inzet. We zoeken een vaste collega die past bij de opgaven en de manier waarop jouw organisatie projecten uitvoert.'],
       ['Meer overzicht en voortgang', 'Het projectteam heeft hulp nodig bij planning, rapportages en het opvolgen van afspraken. We zoeken een PMO’er of projectcoördinator die dat werk oppakt.']
@@ -82,7 +83,7 @@ export const hiringPages: HiringPage[] = [
       'Een vastgoedbeheerder organiseert onderhoud en houdt contact met huurders en leveranciers. Een vastgoedmanager is daarnaast verantwoordelijk voor de plannen en budgetten voor meerdere gebouwen. We zoeken de ervaring die bij jouw vastgoed en organisatie past.',
       'Onze achtergrond ligt in vastgoedbeheer en huisvesting. We kennen de samenwerking met eigenaren, gebruikers en onderhoudspartijen en nemen die ervaring mee in de selectie.'
     ],
-    image: { src: '/images/functie-vastgoedmanager.webp', alt: 'Gevels van moderne kantoorgebouwen vanaf straatniveau', width: 1100, height: 800 },
+    image: sitePhotography["vastgoedportefeuille"],
     situations: [
       ['Versterking voor vastgoedbeheer', 'Meer locaties, een andere verdeling van taken of het vertrek van een collega. We bespreken hoeveel verantwoordelijkheid bij de functie hoort en hoe technisch, commercieel en administratief beheer samenkomen.'],
       ['Huisvesting en beheer beter verbinden', 'Verbouwingen, verhuizingen of onderhoudsplannen raken ook de dagelijkse bedrijfsvoering. We zoeken naar ervaring met de gebouwen én de afstemming met gebruikers en betrokken afdelingen.']
@@ -112,7 +113,7 @@ export const hiringPages: HiringPage[] = [
       'We zoeken technisch beheerders en coördinatoren voor onderhoud, storingen en het aansturen van onderhoudspartijen. Daarbij kijken we naar de gebouwen en installaties waarmee de kandidaat heeft gewerkt.',
       'Benodigde vakkennis, certificaten en verantwoordelijkheid voor veiligheid nemen we mee in de selectie.'
     ],
-    image: { src: '/images/context-technisch-beheer-v2.webp', alt: 'Technicus bekijkt een tablet bij een luchtbehandelingsinstallatie', width: 1100, height: 800 },
+    image: sitePhotography["gebouwinstallaties"],
     situations: [
       ['Onderhoud beter organiseren', 'Je zoekt een collega die meldingen, onderhoudsplanning en de voortgang van leveranciers bij elkaar houdt.'],
       ['Veilig werken organiseren', 'Je zoekt een collega die inspecties en veilig werken organiseert. We bespreken vooraf welke bevoegdheden en aanwijzingen de functie vraagt.']
@@ -141,7 +142,7 @@ export const hiringPages: HiringPage[] = [
       'We hebben zelf teams aangestuurd, vastgoed beheerd en projecten begeleid. Daardoor weten we welke vragen belangrijk zijn bij het aannemen van een nieuwe collega.',
       'We nemen de zoektocht en selectie uit handen: van het bepalen van het profiel tot gesprekken met kandidaten en het begeleiden van de start. De nieuwe collega komt rechtstreeks bij jouw organisatie in dienst.'
     ],
-    image: { src: '/images/context-facilitair-manager-v2.webp', alt: 'Twee professionals bespreken documenten in een lichte vergaderruimte', width: 1100, height: 800 },
+    image: sitePhotography["gebouwbeheer"],
     situations: [
       ['Een vacature blijft openstaan', 'Er komen weinig passende reacties of de zoektocht kost intern veel tijd. We bespreken het profiel, de voorwaarden en de werving tot nu toe. Daarna bepalen we hoe we gericht mensen kunnen benaderen.'],
       ['Een gerichte of vertrouwelijke zoektocht', 'Je wilt een sleutelrol invullen of kandidaten persoonlijk laten benaderen. Vooraf spreken we af welke informatie gedeeld kan worden, wie de contacten begeleidt en hoe de selectie verloopt.']

@@ -88,3 +88,8 @@ The article and index templates now use these six distinct, subject-specific sto
 - `functie-financieel-medewerker.webp`: https://images.unsplash.com/photo-1768839720849-fef976b3ffff?w=1100&h=800&fit=crop&q=80 — Rekenmachine en pen op een rustige werktafel.
 - `functie-manager-bedrijfsvoering.webp`: https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1100&h=800&fit=crop&q=80 — Collega’s bespreken werkzaamheden aan een tafel.
 - `functie-overzicht.webp`: https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1100&h=800&fit=crop&q=80 — Collega’s bespreken werkzaamheden aan een tafel met laptops.
+
+
+## Site-wide editorial photo review — 2 December 2026
+
+Current reviewed images are in `editorial/`. Each source, photographer and licence is recorded in `src/content/editorial-photo-sources.json`. These photographs illustrate the page subject; they are not portraits of Wedeploy staff or photographs of its premises or clients. The homepage hero and the real founder portrait are unchanged. Earlier inventory sections describe the legacy selection. Old files are retained for history; the source manifest records the current selection and deliberately retained images.

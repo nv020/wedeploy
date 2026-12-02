@@ -1,3 +1,4 @@
+import { sitePhotography } from './editorial-images';
 import type { PageImage } from './page-images';
 
 export type CommercialLink = { href: string; label: string };
@@ -17,7 +18,7 @@ export const commercialPages: CommercialPage[] = [
     description: 'Wat kost het om een vacature via een bureau in te vullen? Lees hoe Wedeploy de vergoeding, werkzaamheden en betaling vooraf met je afspreekt.',
     heading: 'Wat kost werving & selectie?',
     intro: 'Voor werving & selectie betaal je Wedeploy een vergoeding voor het vinden van een nieuwe collega. De kandidaat komt rechtstreeks bij jouw organisatie in dienst. Je ontvangt vooraf een voorstel met de kosten en voorwaarden.',
-    image: { src: '/images/context-contractmanager-v2.webp', alt: 'Professionals bespreken documenten en afspraken aan tafel', width: 1100, height: 800 },
+    image: sitePhotography["wervingskosten"],
     parent: { href: '/werving-selectie', label: 'Werving & selectie' },
     cta: 'Bespreek jouw vacature', context: 'Voorstel werving & selectie',
     sections: [
@@ -32,7 +33,7 @@ export const commercialPages: CommercialPage[] = [
     description: 'Tijdelijk een projectmanager, projectleider of PMO-professional nodig? Wedeploy zoekt ervaring voor jouw project. Bespreek de opdracht en gewenste start.',
     heading: 'Een interim projectmanager nodig?',
     intro: 'Een project starten, een projectmanager vervangen of een vastgelopen project verder helpen? We zoeken iemand die de leiding tijdelijk overneemt.',
-    image: { src: '/images/functie-projectleider.webp', alt: 'Projectteam bespreekt plannen rond een vergadertafel', width: 1100, height: 800 },
+    image: sitePhotography["projectuitvoering"],
     parent: { href: '/projectmanagement', label: 'Projectmanagement & PMO' },
     cta: 'Bespreek jouw project', context: 'Interim projectmanager inhuren',
     sections: [
@@ -51,7 +52,7 @@ export const commercialPages: CommercialPage[] = [
     description: 'Een interim facility manager nodig voor vervanging, leiding of facilitaire regie? Wedeploy zoekt passende ervaring. Bespreek jouw tijdelijke personeelsvraag.',
     heading: 'Een interim facilitair manager nodig?',
     intro: 'Tijdelijke leiding voor de facilitaire organisatie, vervanging of extra ervaring bij een verandering. We zoeken een facility manager die past bij de dienstverlening, locaties en mensen.',
-    image: { src: '/images/context-workplace-manager-v2.webp', alt: 'Professionals bespreken de werkomgeving tijdens een rondgang op kantoor', width: 1100, height: 800 },
+    image: sitePhotography["facilitair-management"],
     parent: { href: '/facility-management', label: 'Facility Management' },
     cta: 'Bespreek jouw opdracht', context: 'Interim facilitair manager',
     sections: [
