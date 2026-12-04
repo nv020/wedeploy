@@ -3,13 +3,13 @@ import type { PageImage } from './page-images';
 // Reviewed editorial stock photos; illustrative, not Wedeploy employees or premises.
 export const sitePhotography: Record<string, PageImage> = {
   "recruitment-gesprek": {
-    "src": "/images/editorial/recruitment-gesprek-20261204.webp",
-    "alt": "Twee professionals bespreken een functie aan een lichte vergadertafel",
-    "width": 1400,
+    "src": "/images/editorial/recruitment-gesprek-20261204-v2.webp",
+    "alt": "Twee professionals bespreken hun samenwerking in een moderne kantoorruimte",
+    "width": 1600,
     "height": 1000,
     "position": "50% 40%",
-    "mobilePosition": "50% 32%",
-    "srcSet": "/images/editorial/recruitment-gesprek-20261204-800.webp 800w, /images/editorial/recruitment-gesprek-20261204.webp 1400w"
+    "mobilePosition": "50% 30%",
+    "srcSet": "/images/editorial/recruitment-gesprek-20261204-v2-800.webp 800w, /images/editorial/recruitment-gesprek-20261204-v2.webp 1600w"
   },
   "recruitment-advies": {
     "src": "/images/editorial/recruitment-advies-20261204.webp",
@@ -81,13 +81,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "srcSet": "/images/editorial/procesanalyse-20261204-800.webp 800w, /images/editorial/procesanalyse-20261204.webp 1400w"
   },
   "veranderleiding": {
-    "src": "/images/editorial/veranderleiding-20261204.webp",
-    "alt": "Een collega bespreekt het werk met twee teamleden bij hun laptops",
-    "width": 1400,
+    "src": "/images/editorial/veranderleiding-20261204-v2.webp",
+    "alt": "Collega’s bespreken samen de voortgang van een project in een moderne werkruimte",
+    "width": 1600,
     "height": 1000,
-    "position": "50% 40%",
-    "mobilePosition": "50% 30%",
-    "srcSet": "/images/editorial/veranderleiding-20261204-800.webp 800w, /images/editorial/veranderleiding-20261204.webp 1400w"
+    "position": "50% 35%",
+    "mobilePosition": "50% 20%",
+    "srcSet": "/images/editorial/veranderleiding-20261204-v2-800.webp 800w, /images/editorial/veranderleiding-20261204-v2.webp 1600w"
   },
   "facilitair-management": {
     "src": "/images/editorial/facilitair-management-20261204.webp",
