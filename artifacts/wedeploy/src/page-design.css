@@ -83,6 +83,7 @@
   .page-shell .intro-breadcrumb { margin-bottom: 1.15rem; }
   .page-shell:not(.recruit-page) .intro-editorial-grid { gap: 1.3rem; }
   .page-shell:not(.recruit-page) .hero-media { aspect-ratio: 1.95; max-height: 16rem; }
+  .page-shell.about-page.composition-feature .hero-media { width: min(100%, 180px); aspect-ratio: 4 / 3; max-height: none; border-radius: .5rem; }
   .page-shell .faq-composition { gap: .9rem; }
   .page-shell .next-reading-groups > div + div { border-top: 1px solid var(--design-rule); padding-top: .9rem; }
 }
