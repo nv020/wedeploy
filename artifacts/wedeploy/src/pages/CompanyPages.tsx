@@ -1,3 +1,4 @@
+import { networkMessage } from "@/data/network-message";
 import { serviceDetails } from "@/data/service-details";
 import { vakgebieden, candidateSectorPages } from "@/data/vakgebieden";
 import { AvailableProfessionals } from "@/components/AvailableProfessionals";
@@ -28,7 +29,7 @@ export function Employers() {
     </Section>
     <EditorialSection eyebrow="Onze achtergrond" title="We hebben zelf mensen aangenomen en teams geleid"><p>Onze ervaring ligt in het aansturen van facilitaire teams, vastgoedbeheer en projecten. We weten hoe belangrijk het is om iemand te vinden die het werk aankan en goed samenwerkt met het team.</p><p>We zoeken ook voor management, techniek en ondersteuning. Iedere kandidaat spreken we persoonlijk voordat we die aan je voorstellen.</p><a href="/over-ons" className="action-arrow text-accent font-semibold">Leer Wedeploy kennen</a><a href="/expertise-diensten" className="action-arrow text-accent font-semibold">Bekijk onze expertise</a></EditorialSection>
     <HiringLinks />
-    <Section navy><div className="search-partnership"><div><p className="eyebrow">Samen gericht zoeken</p><h2 className="section-title">De werving uit handen geven</h2></div><div><p>Weinig passende reacties of geen tijd om zelf te zoeken? We benaderen kandidaten en begeleiden de selectie. Ook mensen die niet actief solliciteren kunnen we zo bereiken.</p><p>Je ontvangt vooraf een voorstel met de werkzaamheden en kosten.</p><ActionLink href="/werving-selectie">Bekijk onze aanpak</ActionLink></div></div></Section>
+    <Section navy><div className="search-partnership"><div><h2 className="section-title">{networkMessage.title}</h2></div><div>{networkMessage.paragraphs.map(text => <p key={text}>{text}</p>)}<ActionLink href="/contact?type=opdrachtgever&onderwerp=Vacature%20bespreken#contact">Bespreek wie je zoekt</ActionLink><a className="inline-action block mt-4" href={networkMessage.articleHref}>{networkMessage.articleLabel}</a></div></div></Section>
     <NumberedSection eyebrow="In drie stappen" title="Van vraag naar kennismaking" layout="rows" tone="white" items={[
       { title: "De vraag begrijpen", body: <p>Vertel welke versterking nodig is. Samen bepalen we of het om een vaste vacature of een tijdelijke opdracht gaat.</p> },
       { title: "Zoeken en persoonlijk spreken", body: <p>We benaderen kandidaten en spreken hen over hun ervaring, motivatie en beschikbaarheid.</p> },

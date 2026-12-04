@@ -12,6 +12,137 @@ export type CommercialPage = {
 };
 
 export const commercialPages: CommercialPage[] = [
+{
+    "path": "/interim-pmo",
+    "label": "Interim PMO inhuren",
+    "title": "Interim PMO inhuren | Projectondersteuning | Wedeploy",
+    "description": "Tijdelijk een PMO’er nodig voor planning, rapportages en opvolging van acties? Wedeploy zoekt passende projectondersteuning. Bespreek jouw opdracht.",
+    "heading": "Een interim PMO’er nodig?",
+    "intro": "Loopt de planning achter, ontbreekt het overzicht of valt de projectondersteuning tijdelijk weg? We zoeken een PMO-professional die jouw projectteam ondersteunt en afspraken opvolgt.",
+    "image": sitePhotography["projectbewaking"],
+    "parent": {
+      "href": "/projectmanagement",
+      "label": "Projectmanagement & PMO"
+    },
+    "cta": "Bespreek jouw PMO-opdracht",
+    "context": "Interim PMO inhuren",
+    "sections": [
+      {
+        "title": "Het overzicht terugbrengen in jouw projectteam",
+        "paragraphs": [
+          "Bij meerdere projecten lopen planningen, acties en besluiten gemakkelijk door elkaar. Een interim PMO’er helpt om die informatie bij te houden en zichtbaar te maken wat aandacht vraagt. Het projectteam weet dan welke afspraken openstaan en waar een besluit nodig is.",
+          "We bespreken wat er nu ontbreekt. Zoek je iemand die een bestaande werkwijze overneemt of iemand die eerst structuur aanbrengt? Dat vraagt andere ervaring en bepaalt hoeveel zelfstandigheid nodig is."
+        ]
+      },
+      {
+        "title": "Welke ondersteuning is nodig?",
+        "paragraphs": [
+          "PMO kan administratief, coördinerend of adviserend werk omvatten. Benoem daarom de taken waarvoor je iemand zoekt en wie verantwoordelijk blijft voor de projectbesluiten."
+        ],
+        "points": [
+          "Planning en mijlpalen bijhouden en afwijkingen bespreken.",
+          "Overleggen voorbereiden en acties en besluiten vastleggen.",
+          "Voortgangsrapportages verzamelen en controleren.",
+          "Informatie voor het projectteam en de opdrachtgever organiseren.",
+          "Samenhang tussen projecten of werkstromen zichtbaar maken."
+        ]
+      },
+      {
+        "title": "Een PMO’er is niet automatisch een projectmanager",
+        "paragraphs": [
+          "Een projectmanager draagt de verantwoordelijkheid voor het project. Een PMO’er ondersteunt die regie. Een ervaren PMO-professional kan zelfstandig coördineren en knelpunten signaleren, maar neemt daarmee niet vanzelf het budget of de projectleiding over.",
+          "We kijken bij kandidaten naar vergelijkbare projecten, nauwkeurigheid en het opvolgen van afspraken. Ook vragen we hoe iemand handelt als informatie ontbreekt of collega’s niet reageren. Kennis van planningssoftware helpt; in het dagelijkse werk is ook nodig dat iemand vragen stelt en afspraken bewaakt."
+        ]
+      },
+      {
+        "title": "Van opdracht naar tijdelijke versterking",
+        "paragraphs": [
+          "Vertel voor welke projecten je ondersteuning zoekt, welke taken blijven liggen en wanneer iemand nodig is. We bespreken de uren, duur, locatie, beschikbare systemen en het budget. Daarna zoeken en spreken we professionals en lichten we toe welke ervaring aansluit.",
+          "Je maakt zelf kennis met de voorgestelde professional. Voor de start leggen we de opdracht, het tarief en de voorwaarden vast. Tijdelijke inzet kan via detachering of met een zelfstandige, afhankelijk van het werk en de manier van samenwerken."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan een interim PMO’er meerdere projecten ondersteunen?",
+        "answer": "Ja, als de taken en de beschikbare uren dat toelaten. Bespreek het aantal projecten, de overleggen en rapportages en de hoeveelheid afstemming. Dat bepaalt hoeveel ondersteuning nodig is."
+      },
+      {
+        "question": "Zoeken jullie ook projectsecretarissen of projectcoördinatoren?",
+        "answer": "Ja. We bespreken wat het projectteam nodig heeft en zoeken naar de passende ervaring. De functietitel volgt uit de verantwoordelijkheid en werkzaamheden."
+      },
+      {
+        "question": "Wat kost interim PMO?",
+        "answer": "Het tarief hangt af van de ervaring, taken en de afgesproken inzet. Je ontvangt vooraf een voorstel met het tarief, de voorwaarden en wat is inbegrepen."
+      }
+    ]
+  },
+  {
+    "path": "/interim-vastgoedmanager",
+    "label": "Interim vastgoedmanager inhuren",
+    "title": "Interim vastgoedmanager inhuren | Vastgoed | Wedeploy",
+    "description": "Tijdelijk een vastgoedmanager nodig voor jouw portefeuille, team of verandering? Wedeploy zoekt passende ervaring. Bespreek de opgave en gewenste start.",
+    "heading": "Een interim vastgoedmanager nodig?",
+    "intro": "Een vastgoedmanager vervangen, het team tijdelijk aansturen of overzicht krijgen in een portefeuille? We zoeken iemand met de ervaring die jouw organisatie en gebouwen vragen.",
+    "image": sitePhotography["vastgoedstrategie"],
+    "parent": {
+      "href": "/vastgoed",
+      "label": "Vastgoed & huisvesting"
+    },
+    "cta": "Bespreek jouw vastgoedopdracht",
+    "context": "Interim vastgoedmanager inhuren",
+    "sections": [
+      {
+        "title": "Wat vraagt de portefeuille op dit moment?",
+        "paragraphs": [
+          "Een interim vastgoedmanager kan tijdelijk de leiding overnemen of een afgebakende verbetering begeleiden. Bijvoorbeeld als een vaste manager vertrekt, onderhoudsafspraken moeten worden herzien of er onvoldoende overzicht is in kosten en lopende projecten.",
+          "Het soort vastgoed en het gebruik van de gebouwen maken verschil. We bespreken de locaties, gebruikers, leveranciers en de mensen die al voor het beheer en onderhoud verantwoordelijk zijn. Zo wordt duidelijk waar de tijdelijke manager moet bijsturen en welke ondersteuning beschikbaar is."
+        ]
+      },
+      {
+        "title": "Leiding, beheer of een huisvestingsproject?",
+        "paragraphs": [
+          "De vraag kan gaan over de hele vastgoedorganisatie, maar ook over één onderdeel. We maken onderscheid tussen management, dagelijks beheer en een project. Voor een verhuizing of renovatie kan een projectmanager passen; voor onderhoud en leveranciersafspraken kan een vastgoedbeheerder of technisch beheerder nodig zijn."
+        ],
+        "points": [
+          "Het vastgoedteam tijdelijk aansturen en prioriteiten bepalen.",
+          "Overzicht aanbrengen in onderhoud, budgetten en leveranciersafspraken.",
+          "De samenwerking tussen vastgoed, facilitair en gebruikers verbeteren.",
+          "Besluiten voorbereiden over gebruik en inrichting van gebouwen.",
+          "De overdracht aan een nieuwe vaste manager organiseren."
+        ]
+      },
+      {
+        "title": "Ervaring met een vergelijkbare verantwoordelijkheid",
+        "paragraphs": [
+          "We hebben zelf vastgoed beheerd, teams aangestuurd en huisvestingsprojecten begeleid. Bij de selectie kijken we daarom naar het werk dat iemand daadwerkelijk heeft gedaan: welke portefeuille, welke beslissingen en welk resultaat?",
+          "Een kandidaat kan ervaring hebben met grote gebouwen zonder zelf verantwoordelijk te zijn geweest voor het team of budget. We vragen daarop door en lichten toe welke ervaring aansluit. Met jouw organisatie bespreekt de professional vervolgens de aanpak en verwachtingen."
+        ]
+      },
+      {
+        "title": "Duidelijke afspraken voor de start",
+        "paragraphs": [
+          "Vertel wat er moet gebeuren en welke zaken direct aandacht vragen. We bespreken het gewenste resultaat, de bevoegdheden, uren, duur, locaties en het budget. Je ontvangt een voorstel met ervaring, beschikbaarheid, tarief en voorwaarden.",
+          "We leggen ook vast hoe de voortgang en overdracht worden besproken. Tijdelijke inzet kan via detachering of met een zelfstandig professional worden geregeld, afhankelijk van de werkzaamheden en de samenwerking. Zoek je daarnaast een vaste opvolger, dan bespreken we die werving apart."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Kan de interim manager helpen bij de overdracht aan een vaste opvolger?",
+        "answer": "Ja. Neem het vastleggen van lopende dossiers, besluiten en contactpersonen op in de opdracht. Stem ook de verwachte overlap met de vaste opvolger af."
+      },
+      {
+        "question": "Zoeken jullie ook tijdelijk versterking voor vastgoedbeheer?",
+        "answer": "Ja. Als het vooral om dagelijks beheer, onderhoud of leveranciers gaat, kan een vastgoedbeheerder of technisch beheerder beter passen. We bepalen het profiel aan de hand van de werkzaamheden."
+      },
+      {
+        "question": "Moet de vastgoedmanager ervaring hebben met hetzelfde type gebouwen?",
+        "answer": "Dat hangt af van de opdracht. We bespreken welke kennis vanaf de start nodig is en vergelijken de verantwoordelijkheid, gebruikers, omvang en opgaven van eerdere portefeuilles."
+      }
+    ]
+  },
+
   {
     path: '/kosten-werving-selectie', label: 'Kosten werving & selectie',
     title: 'Kosten werving & selectie | Aanpak en afspraken | Wedeploy',
@@ -79,16 +210,18 @@ export const commercialLinksByPath: Record<string, CommercialLink[]> = {
   '/werving-selectie': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/werving-selectie-amsterdam', label: 'Werving & selectie Amsterdam' }],
   '/werving-selectie-amsterdam': [{ href: '/werving-selectie-projectmanagement', label: 'Werving projectmanagement & PMO' }, { href: '/werving-selectie-facility-management', label: 'Werving Facility Management' }, { href: '/werving-selectie-vastgoed', label: 'Werving vastgoed' }, { href: '/kosten-werving-selectie', label: 'Kosten en afspraken' }],
   '/werving-selectie-facility-management': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/interim-facilitair-manager', label: 'Tijdelijk een facilitair manager inzetten' }],
-  '/werving-selectie-projectmanagement': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/interim-projectmanager', label: 'Een interim projectmanager inhuren' }],
+  '/werving-selectie-projectmanagement': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/interim-projectmanager', label: 'Een interim projectmanager inhuren' }, { href: '/interim-pmo', label: 'Tijdelijke PMO-ondersteuning' }],
   '/werving-selectie-vastgoed': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/vastgoed', label: 'Tijdelijke versterking in vastgoed' }],
   '/werving-selectie-technisch-beheer': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/technisch-beheer', label: 'Technisch beheer en tijdelijke inzet' }],
-  '/projectmanagement': [{ href: '/werving-selectie-projectmanagement', label: 'Een projectmanager of PMO’er werven' }, { href: '/interim-projectmanager', label: 'Interim projectmanagement' }],
+  '/projectmanagement': [{ href: '/werving-selectie-projectmanagement', label: 'Een projectmanager of PMO’er werven' }, { href: '/interim-projectmanager', label: 'Interim projectmanagement' }, { href: '/interim-pmo', label: 'Interim PMO inhuren' }],
   '/facility-management': [{ href: '/werving-selectie-facility-management', label: 'Werving & selectie Facility Management' }, { href: '/interim-facilitair-manager', label: 'Een interim facilitair manager inzetten' }],
-  '/vastgoed': [{ href: '/werving-selectie-vastgoed', label: 'Werving & selectie vastgoed' }, { href: '/interim-zzp', label: 'Interim professionals' }],
+  '/vastgoed': [{ href: '/werving-selectie-vastgoed', label: 'Werving & selectie vastgoed' }, { href: '/interim-vastgoedmanager', label: 'Een interim vastgoedmanager inhuren' }],
   '/technisch-beheer': [{ href: '/werving-selectie-technisch-beheer', label: 'Technische professionals werven' }, { href: '/detachering', label: 'Detachering en detavast' }],
-  '/interim-zzp': [{ href: '/interim-projectmanager', label: 'Interim projectmanager inhuren' }, { href: '/interim-facilitair-manager', label: 'Interim facilitair manager' }],
+  '/interim-zzp': [{ href: '/interim-projectmanager', label: 'Interim projectmanager inhuren' }, { href: '/interim-facilitair-manager', label: 'Interim facilitair manager' }, { href: '/interim-pmo', label: 'Interim PMO inhuren' }, { href: '/interim-vastgoedmanager', label: 'Interim vastgoedmanager inhuren' }],
   '/kosten-werving-selectie': [{ href: '/werving-selectie', label: 'Onze aanpak bij werving & selectie' }, { href: '/detachering', label: 'Detachering en detavast' }],
   '/interim-projectmanager': [{ href: '/werving-selectie-projectmanagement', label: 'Een vaste projectmanager werven' }, { href: '/projectmanagement', label: 'Projectmanagement & PMO' }, { href: '/kennisbank/interim-professional-inhuren', label: 'Een interim opdracht voorbereiden' }],
+  '/interim-pmo': [{ href: '/interim-projectmanager', label: 'Tijdelijke projectleiding nodig?' }, { href: '/werving-selectie-projectmanagement', label: 'Een vaste PMO’er werven' }],
+  '/interim-vastgoedmanager': [{ href: '/werving-selectie-vastgoed', label: 'Een vaste vastgoedprofessional werven' }, { href: '/vastgoed', label: 'Vastgoed & huisvesting' }],
   '/interim-facilitair-manager': [{ href: '/werving-selectie-facility-management', label: 'Een vaste facilitair manager werven' }, { href: '/facility-management', label: 'Facility Management' }, { href: '/kennisbank/detachering-interim-werving-selectie', label: 'Welke inzetvorm past?' }],
   '/professionals': [{ href: '/werving-selectie', label: 'Een gerichte zoekopdracht bespreken' }],
 };

@@ -134,13 +134,14 @@ export const hiringPages: HiringPage[] = [
     ]
   },
   {
-    heroTitle: 'Werving & selectie in Amsterdam',
+    heroTitle: 'Recruitmentbureau voor werving & selectie in Amsterdam',
     slug: 'werving-selectie-amsterdam', label: 'Werving & selectie Amsterdam',
     intro: 'Wedeploy is een recruitmentbureau op IJburg. We helpen organisaties in Amsterdam en daarbuiten aan vaste collega’s in projectmanagement, Facility Management en vastgoed.',
-    heading: 'Een bureau in Amsterdam, met ervaring in de praktijk.',
+    heading: 'Een bureau in Amsterdam, met ervaring in de praktijk',
     paragraphs: [
       'We hebben zelf teams aangestuurd, vastgoed beheerd en projecten begeleid. Daardoor weten we welke vragen belangrijk zijn bij het aannemen van een nieuwe collega.',
-      'We nemen de zoektocht en selectie uit handen: van het bepalen van het profiel tot gesprekken met kandidaten en het begeleiden van de start. De nieuwe collega komt rechtstreeks bij jouw organisatie in dienst.'
+      'We nemen de zoektocht en selectie uit handen: van het bepalen van het profiel tot gesprekken met kandidaten en het begeleiden van de start. De nieuwe collega komt rechtstreeks bij jouw organisatie in dienst.',
+      'We onderhouden ook contact met professionals die niet actief solliciteren. Voor jouw vacature bespreken we met hen of het werk, het team en de voorwaarden aanleiding zijn om kennis te maken.'
     ],
     image: sitePhotography["gebouwbeheer"],
     situations: [

@@ -106,7 +106,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
     "intro": "Zelf werven lukt soms prima. Je kent het werk, krijgt geschikte reacties en kunt tijd vrijmaken voor gesprekken. Een bureau wordt interessant als de zoektocht meer vraagt dan je intern kunt doen. Hoe maak je die afweging?",
     "audience": "Voor opdrachtgevers",
     "image": sitePhotography["recruitment-advies"],
-    "updated": "2026-12-02",
+    "updated": "2026-12-04",
     "sections": [
       {
         "id": "zelf-werven",
@@ -183,6 +183,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
         "title": "De werving uitbesteden aan Wedeploy",
         "paragraphs": [
           "We helpen organisaties aan vaste collega’s in projectmanagement, Facility Management en vastgoed. We zoeken en benaderen kandidaten, voeren persoonlijke gesprekken en begeleiden de selectie tot aan de start.",
+          "We onderhouden ook contact met professionals die niet actief solliciteren. Voor jouw vacature bespreken we of zij belangstelling hebben in het werk en de organisatie. Zo zoeken we ook buiten de reacties op een vacature.",
           "Bij een eerste gesprek bespreken we ook wat je zelf al hebt gedaan en welk werk je wilt overdragen. Daarna ontvang je een voorstel met de aanpak en vergoeding."
         ],
         "links": [
@@ -219,7 +220,7 @@ export const recruitmentArticles: KnowledgeArticle[] = [
     "intro": "De vacature staat al weken online. Er komen nauwelijks reacties, of je spreekt mensen die het werk niet aankunnen. Voordat je opnieuw publiceert, is het zinvol te kijken waar de zoektocht vastloopt.",
     "audience": "Voor opdrachtgevers",
     "image": sitePhotography["vacature-werkplek"],
-    "updated": "2026-12-02",
+    "updated": "2026-12-04",
     "sections": [
       {
         "id": "waar-vast",
@@ -262,8 +263,8 @@ export const recruitmentArticles: KnowledgeArticle[] = [
         ],
         "links": [
           {
-            "label": "Wanneer is werving en selectie uitbesteden zinvol?",
-            "href": "/kennisbank/werving-selectie-uitbesteden"
+            "label": "Hoe bereik je kandidaten die niet actief solliciteren?",
+            "href": "/kennisbank/kandidaten-bereiken-die-niet-solliciteren"
           }
         ]
       },
