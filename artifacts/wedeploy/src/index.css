@@ -943,7 +943,7 @@ main a, main button { text-wrap: balance; }
 .route-caption { color: hsl(var(--muted-foreground)); font-size: .8rem; margin-bottom: .65rem; }
 .audience-routes h3 { color: hsl(var(--primary)); font-size: clamp(1.15rem, 4.7vw, 1.45rem); font-weight: 650; letter-spacing: -.025em; line-height: 1.35; text-wrap: balance; }
 .audience-routes h3 + p { color: hsl(var(--muted-foreground)); max-width: 48ch; line-height: 1.75; margin-top: .75rem; font-size: .95rem; }
-.audience-routes a { display: inline-flex; align-items: center; min-height: 44px; color: hsl(var(--accent)); font-size: .9rem; font-weight: 600; margin-top: .65rem; }
+.audience-routes article > a { display: inline-flex; align-items: center; min-height: 44px; color: hsl(var(--accent)); font-size: .9rem; font-weight: 600; margin-top: .65rem; }
 .employer-section-heading { max-width: 44rem; margin-bottom: 2rem; }
 .employer-section-heading > p:last-child { color: hsl(var(--muted-foreground)); line-height: 1.8; margin-top: 1rem; }
 .employer-needs { border-top: 1px solid hsl(var(--primary) / .15); }
