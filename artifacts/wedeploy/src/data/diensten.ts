@@ -4,7 +4,7 @@ export const diensten = {
     intro: 'Een vaste collega vinden voor jouw organisatie? Wedeploy werft en selecteert vanuit ervaring in projectmanagement, Facility Management en vastgoed. We maken de functie concreet en benaderen passende professionals.',
     heading: 'We kennen het werk waarvoor we werven',
     paragraphs: [
-      'We hebben zelf teams aangestuurd, vastgoed beheerd en projecten begeleid. Die ervaring helpt ons te begrijpen wat de nieuwe collega moet kunnen en wie bij jouw team past.',
+      'We hebben zelf facilitaire teams aangestuurd, vastgoed beheerd en projecten begeleid. Die ervaring helpt ons te begrijpen wat de nieuwe collega moet kunnen en wie bij jouw team past.',
       'We zoeken en benaderen kandidaten, ook mensen die niet actief solliciteren. We spreken hen persoonlijk over hun ervaring en wat ze zoeken in een volgende baan. Geschikte kandidaten stellen we aan je voor.'
     ],
     steps: [
@@ -17,12 +17,12 @@ export const diensten = {
     agreements: 'We leggen vooraf de periode, werkzaamheden en vergoeding vast. Wil je zonder exclusiviteit samenwerken? Ook dat is bespreekbaar.',
     candidateTitle: 'Een vaste baan via Wedeploy.',
     candidate: 'Bij werving & selectie ga je rechtstreeks bij de opdrachtgever in dienst. Wij bespreken de functie, de organisatie en jouw wensen met je. Je beslist zelf of je interesse hebt en of we je mogen introduceren. Je kunt ook je cv achterlaten zonder op een concrete vacature te reageren.',
-    faq: [{ question: 'Voor welke functies zoeken jullie?', answer: 'Onze kern ligt in projectmanagement en PMO, Facility Management en vastgoed. We zoeken onder meer managers, projectleiders, coördinatoren en ondersteunende professionals. Een andere functie bespreken we graag.' }, { question: 'Wat kost werving en selectie?', answer: 'De vergoeding hangt af van de functie en de afgesproken aanpak. Vooraf ontvang je een voorstel met de kosten, betaalmomenten en voorwaarden. We starten na jouw akkoord.' }, { question: 'Moet ik exclusief met Wedeploy werken?', answer: 'Nee. We maken vooraf afspraken over de samenwerking. Exclusiviteit is een mogelijkheid, geen verplichting.' }, { question: 'Hoe lang duurt een zoektocht?', answer: 'Dat hangt af van de functie, arbeidsvoorwaarden en beschikbaarheid van kandidaten. Bij de start bespreken we een planning. Tijdens de zoektocht bespreken we de reacties en de voortgang, zodat je weet waar we staan.' }]
+    faq: [{ question: 'Voor welke functies zoeken jullie?', answer: 'Onze ervaring ligt onder meer in projectmanagement en PMO, facilitair management en vastgoed. We zoeken onder meer managers, projectleiders, coördinatoren en ondersteunende professionals. Een andere functie bespreken we graag.' }, { question: 'Wat kost werving en selectie?', answer: 'De vergoeding hangt af van de functie en de afgesproken aanpak. Vooraf ontvang je een voorstel met de kosten, betaalmomenten en voorwaarden. We starten na jouw akkoord.' }, { question: 'Moet ik exclusief met Wedeploy werken?', answer: 'Nee. We maken vooraf afspraken over de samenwerking. Exclusiviteit is een mogelijkheid, geen verplichting.' }, { question: 'Hoe lang duurt een zoektocht?', answer: 'Dat hangt af van de functie, arbeidsvoorwaarden en beschikbaarheid van kandidaten. Bij de start bespreken we een planning. Tijdens de zoektocht bespreken we de reacties en de voortgang, zodat je weet waar we staan.' }]
   },
   detachering: {
     path: '/detachering', label: 'Detachering', title: 'Detachering & detavast',
     intro: 'Extra capaciteit, tijdelijke vervanging of een collega die eerst via Wedeploy start. Bij detachering werkt de professional binnen jouw organisatie en is diegene in dienst bij Wedeploy.',
-    heading: 'Versterking wanneer het nodig is',
+    heading: 'Het werk wacht niet tot je team weer compleet is',
     paragraphs: [
       'Een medewerker vervangen, extra capaciteit inzetten of een team uitbreiden. Met detachering krijgt een organisatie tijdelijke versterking; de professional is in dienst bij Wedeploy.',
       'Is een vaste baan het doel? Met detavast begint de professional via Wedeploy en kan die later overstappen naar de opdrachtgever.'
@@ -41,8 +41,8 @@ export const diensten = {
   },
   interim: {
     path: '/interim-zzp', label: 'Interim & zzp-bemiddeling', title: 'Een zzp’er of interim professional inhuren',
-    intro: 'Tijdelijke ervaring nodig voor een project, vervanging of verandering? Wedeploy zoekt en spreekt interim professionals en zzp’ers voor projectmanagement, Facility Management en vastgoed. Vertel wat er moet gebeuren en wanneer je wilt starten.',
-    heading: 'Ervaring voor een tijdelijke opdracht',
+    intro: 'Tijdelijke ervaring nodig voor een project, vervanging of verandering? Wedeploy zoekt en spreekt interim professionals en zzp’ers voor projectmanagement, facilitair management en vastgoed. Vertel wat er moet gebeuren en wanneer je wilt starten.',
+    heading: 'Je zoekt ervaring die meteen van pas komt',
     paragraphs: [
       'Een project leiden, tijdelijk een team aansturen of specialistische kennis inzetten. We verbinden organisaties met interim professionals die de nodige ervaring meebrengen.',
       'Bij een verhuizing kan het gaan om iemand die de uitvoering coördineert. Bij een verandering in de facilitaire dienstverlening om iemand die leveranciersafspraken en de organisatie van het werk verbetert. We bespreken de opgave voordat we kandidaten zoeken.',

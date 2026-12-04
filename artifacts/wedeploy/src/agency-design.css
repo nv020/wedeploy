@@ -112,7 +112,7 @@
 }
 @media (max-width: 767px) {
   .home-shell .practice-intro { gap: 1.75rem; }
-  .practice-photo { max-height: 13rem; }
+  .practice-photo { width: 100%; margin-inline: 0; max-height: 15rem; }
   .home-shell .audience-routes article { padding: 1.4rem; }
   .home-shell .audience-routes article > a { margin-top: .5rem; }
   .home-shell .home-profile-track .role-directory.available-directory { grid-auto-columns: min(86%, 22rem); gap: .85rem; }

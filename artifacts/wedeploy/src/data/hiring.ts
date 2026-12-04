@@ -39,7 +39,7 @@ export const hiringPages: HiringPage[] = [
     contextTitle: 'Ook workplace en hospitality.',
     context: 'Een hospitality manager, teamleider of andere facilitaire functie invullen? We bespreken de rol binnen jouw organisatie. Gaat het om tijdelijke vervanging of een verbeteropdracht, dan kijken we ook naar detachering en interim.',
     faq: [
-      { question: 'Werven jullie ook voor workplace en hospitality?', answer: 'Ja. Deze functies vallen binnen onze expertise in Facility Management. We bespreken of de nadruk ligt op ontvangst en service, het aansturen van een team of het organiseren van de werkomgeving.' },
+      { question: 'Werven jullie ook voor workplace en hospitality?', answer: 'Ja. Deze functies vallen binnen onze expertise in facilitair management. We bespreken of de nadruk ligt op ontvangst en service, het aansturen van een team of het organiseren van de werkomgeving.' },
       { question: 'Komt de kandidaat bij ons in dienst?', answer: 'Ja. Bij werving & selectie sluit de kandidaat rechtstreeks een arbeidsovereenkomst met jouw organisatie. Voor tijdelijke inzet bespreken we apart detachering of interim.' },
       { question: 'Wat kost de zoektocht?', answer: 'De vergoeding stemmen we af op de functie en de afgesproken aanpak. Je ontvangt vooraf een voorstel met kosten, betaalmomenten en voorwaarden. We starten na jouw akkoord.' }
     ]
@@ -48,7 +48,7 @@ export const hiringPages: HiringPage[] = [
     heroTitle: 'Een projectmanager of PMO-professional werven',
     slug: 'werving-selectie-projectmanagement', label: 'Werving & selectie projectmanagement',
     intro: 'Een projectmanager, projectleider of PMO’er voor jouw organisatie? We zoeken naar mensen met de ervaring en manier van werken die bij jouw projecten passen.',
-    heading: 'Welke ervaring vraagt het project?',
+    heading: 'Dezelfde functietitel kan heel ander werk betekenen',
     paragraphs: [
       'Een projectmanager voor een verhuizing heeft andere ervaring nodig dan iemand die een organisatieverandering begeleidt. Ook binnen PMO lopen functies uiteen: van praktische ondersteuning tot planning, rapportage en projectbeheersing.',
       'We zoeken mensen die vergelijkbare projecten hebben uitgevoerd. Daarbij letten we op hun verantwoordelijkheid voor planning en budget en de manier waarop ze samenwerken met het team en andere betrokkenen.'
@@ -136,7 +136,7 @@ export const hiringPages: HiringPage[] = [
   {
     heroTitle: 'Recruitmentbureau voor werving & selectie in Amsterdam',
     slug: 'werving-selectie-amsterdam', label: 'Werving & selectie Amsterdam',
-    intro: 'Wedeploy is een recruitmentbureau op IJburg. We helpen organisaties in Amsterdam en daarbuiten aan vaste collega’s in projectmanagement, Facility Management en vastgoed.',
+    intro: 'Wedeploy is een recruitmentbureau op IJburg. We helpen organisaties in Amsterdam en daarbuiten aan vaste collega’s in projectmanagement, facilitair management en vastgoed.',
     heading: 'Een bureau in Amsterdam, met ervaring in de praktijk',
     paragraphs: [
       'We hebben zelf teams aangestuurd, vastgoed beheerd en projecten begeleid. Daardoor weten we welke vragen belangrijk zijn bij het aannemen van een nieuwe collega.',

@@ -36,7 +36,7 @@ export function ProfessionalPreview() {
     <div className="container mx-auto px-4 md:px-6">
       <div className="network-preview-heading mb-8">
         <p className="eyebrow">Ons netwerk</p>
-        <h2 className="section-title">Maak kennis met onze professionals.</h2>
+        <h2 className="section-title">{networkMessage.title}</h2>
         <div className="text-muted-foreground mt-4 max-w-xl leading-relaxed">
           <p><ActionText text="Bekijk profielen van professionals die we begeleiden en functies waarvoor we op aanvraag zoeken." /></p>
           <p className="mt-3">We spreken ook professionals die niet actief solliciteren. Voor jouw vacature vragen we wie openstaat voor een kennismaking. <a className="inline-action" href={networkMessage.articleHref}>{networkMessage.articleLabel}</a>.</p>

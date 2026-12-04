@@ -9,8 +9,8 @@ export function WaaromWedeploy() {
       </div>
       <div className="practice-copy">
         <p>Met <a className="inline-action" href="/werving-selectie">werving & selectie</a> zoeken we een nieuwe collega die bij jouw organisatie in dienst komt. Heb je tijdelijk iemand nodig? Dan helpen we je met <a className="inline-action" href="/detachering">detachering</a> of een <a className="inline-action" href="/interim-zzp">interim professional</a>.</p>
-        <p>Onze ervaring ligt in projectmanagement, Facility Management en vastgoed. We bespreken wat het werk vraagt en wie bij jouw team past.</p>
-        <details className="practice-background"><summary>Recruitment vanuit de praktijk</summary><p>We hebben zelf teams aangestuurd, vastgoed beheerd en projecten begeleid. Daardoor begrijpen we wat het werk vraagt en kunnen we gericht doorvragen bij kandidaten.</p></details>
+        <p>Onze ervaring omvat facilitair management, vastgoed en projectmanagement. We zoeken ook voor andere functies en bespreken samen wie jouw team nodig heeft.</p>
+        <details className="practice-background"><summary>Recruitment vanuit de praktijk</summary><p>We hebben zelf facilitaire teams aangestuurd, vastgoed beheerd en projecten begeleid. Daardoor begrijpen we wat het werk vraagt en kunnen we gericht doorvragen bij kandidaten.</p></details>
         <a href="/contact?type=opdrachtgever#contact" className="action-arrow practice-service-link">Bespreek wie je zoekt</a>
       </div>
     </div>

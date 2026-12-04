@@ -19,7 +19,7 @@ export const vakgebieden = {
       ["Projectcoördinator", "Verbindt de dagelijkse werkzaamheden van een projectteam. Houdt acties, overleggen en afspraken bij elkaar en ondersteunt de afstemming tussen verschillende disciplines."],
       ["PMO’er & projectsecretaris", "Ondersteunt het project met voortgangsrapportages, planning, financiële overzichten en documentbeheer. De rol kan administratief of meer gericht op projectbeheersing zijn; dat maken we vooraf concreet."]
     ],
-    searchHeading: "Ervaring met vergelijkbare projecten",
+    searchHeading: "Niet ieder project vraagt om dezelfde projectmanager",
     searchText: "We zoeken mensen die vergelijkbare projecten hebben geleid of ondersteund. We letten op hun verantwoordelijkheid, aanpak en samenwerking met het team. Bij elk voorstel leggen we uit waarom de kandidaat bij jouw project past.",
     candidateIntro: "Wil je projecten leiden, coördineren of ondersteunen? Ontdek de rollen in projectmanagement en PMO en bespreek met ons welke vaste functie of tijdelijke opdracht bij jouw ervaring past.",
     candidateHeading: "Een projectrol die bij jouw ervaring past",
@@ -34,9 +34,9 @@ export const vakgebieden = {
     path: "/facility-management", candidatePath: "/werken-in-facility-management", label: "Facility Management",
     description: "Werving, detachering en interim voor Facility Management, workplace en hospitality. Van facilitaire regie en contractmanagement tot coördinatie en dienstverlening.",
     intro: "Een facilitair team versterken, leveranciers beter aansturen of de dienstverlening opnieuw organiseren. We zoeken professionals voor Facility Management, workplace en hospitality. Voor vast werk en tijdelijke inzet.",
-    heading: "Mensen die jouw dienstverlening versterken",
+    heading: "Goed facilitair management merk je aan de werkdag",
     paragraphs: [
-      "Facility Management draait om een werkomgeving waarin mensen prettig kunnen werken. Daarvoor zoeken we professionals die dienstverlening organiseren, leveranciers aansturen en teams versterken.",
+      "Facilitair management draait om een werkomgeving waarin mensen prettig kunnen werken. Daarvoor zoeken we professionals die dienstverlening organiseren, leveranciers aansturen en teams versterken.",
       "Ons netwerk omvat onder meer facility managers, coördinatoren en contractmanagers. Ook workplace management en hospitality horen bij dit vakgebied."
     ],
     situations: [
@@ -52,11 +52,11 @@ export const vakgebieden = {
       ["Contractmanager facilitaire diensten", "Bewaakt afspraken en prestaties van dienstverleners. Combineert inzicht in contracten met overleg, rapportage en het bespreken van verbeteringen in de dienstverlening."]
     ],
     searchHeading: "We vragen door over de praktijk.",
-    searchText: "We bepalen welke diensten en locaties bij de functie horen. Daarna spreken we kandidaten over hun ervaring met teams, leveranciers en budgetten. Onze eigen ervaring in Facility Management helpt om daarover door te vragen.",
+    searchText: "We bepalen welke diensten en locaties bij de functie horen. Daarna spreken we kandidaten over hun ervaring met teams, leveranciers en budgetten. Onze eigen ervaring in facilitair management helpt om daarover door te vragen.",
     candidateIntro: "Van facilitaire coördinatie tot workplace management en hospitality. Ontdek welke rollen bij jouw ervaring passen en bespreek een vaste functie of tijdelijke opdracht met Wedeploy.",
     candidateHeading: "Jouw volgende stap in Facility Management",
     candidateParagraphs: [
-      "Van facilitaire coördinatie tot management, workplace en hospitality. We helpen professionals bij een volgende stap in Facility Management.",
+      "Van facilitaire coördinatie tot management, workplace en hospitality. We helpen professionals bij een volgende stap in facilitair management.",
       "In een persoonlijke kennismaking bespreken we jouw ervaring en wat je zoekt. Een nieuwe rol moet passen bij wat je kunt én bij waar je naartoe wilt."
     ],
     candidateFit: "Vertel met welke diensten, locaties en leveranciers je hebt gewerkt en welke verantwoordelijkheid je had. Voor een managementfunctie horen we ook graag over teamleiding en budgetten. Voor coördinatie, hospitality en frontoffice zijn jouw dagelijkse werkzaamheden, servicegerichtheid en manier van organiseren een goed vertrekpunt.",
@@ -66,7 +66,7 @@ export const vakgebieden = {
     path: "/vastgoed", candidatePath: "/werken-in-vastgoed", label: "Vastgoed & huisvesting",
     description: "Professionals voor vastgoedbeheer, property management en huisvestingsprojecten. Wedeploy helpt met werving & selectie, detachering en interim.",
     intro: "Van het dagelijks beheren van gebouwen tot een renovatie, verhuizing of vastgoedproject. We zoeken mensen die passen bij jouw portefeuille, gebruikers en opgave. Voor vaste functies en tijdelijke opdrachten.",
-    heading: "De juiste ervaring voor jouw portefeuille",
+    heading: "Je zoekt iemand die jouw gebouwen én de gebruikers begrijpt",
     paragraphs: [
       "Gebouwen beheren, onderhoud organiseren of een huisvestingsproject begeleiden. We zoeken professionals voor vastgoedbeheer, property management en projecten.",
       "Van de dagelijkse organisatie van een portefeuille tot een renovatie of verhuizing: we verbinden de personeelsvraag met passende ervaring in vastgoed en huisvesting."
@@ -97,10 +97,10 @@ export const vakgebieden = {
     path: "/technisch-beheer", candidatePath: "/vacatures", label: "Gebouwgebonden techniek & technisch beheer",
     description: "Technisch beheerders, coördinatoren en monteurs voor gebouwen en installaties. Wedeploy zoekt voor onderhoud, beheer en technische projecten.",
     intro: "Voor onderhoud, storingen en technische projecten aan gebouwen zoek je mensen met passende vakkennis. We bemiddelen voor technisch beheer, coördinatie en gebouwgebonden installaties.",
-    heading: "Vakkennis die aansluit op jouw gebouwen",
+    heading: "Een storing wacht niet tot je team compleet is",
     paragraphs: [
       "Gebouwen vragen om betrouwbaar onderhoud en goed technisch beheer. We zoeken beheerders, coördinatoren en monteurs voor gebouwgebonden installaties.",
-      "Onze focus ligt op de samenhang tussen techniek, vastgoed en Facility Management. Denk aan onderhoud, storingen, het aansturen van leveranciers en technische projecten."
+      "Onze focus ligt op de samenhang tussen techniek, vastgoed en facilitair management. Denk aan onderhoud, storingen, het aansturen van leveranciers en technische projecten."
     ],
     situations: [
       ["Onderhoud en storingen", "Je zoekt iemand voor preventief onderhoud, het onderzoeken van storingen en het opvolgen van reparaties. We bespreken de installaties, werklocaties en de mate van zelfstandigheid."],
