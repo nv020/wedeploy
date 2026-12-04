@@ -1,3 +1,4 @@
+import { ActionText } from "./ActionText";
 import { useEffect, useRef, useState } from "react";
 import { AvailableProfessionals } from "./AvailableProfessionals";
 import { professionalProfiles } from "@/data/site";
@@ -35,7 +36,7 @@ export function ProfessionalPreview() {
       <div className="mb-8">
         <p className="eyebrow">Ons netwerk</p>
         <h2 className="section-title">Maak kennis met onze professionals.</h2>
-        <p className="text-muted-foreground mt-4 max-w-xl leading-relaxed">Bekijk profielen van professionals die we begeleiden en functies waarvoor we op aanvraag zoeken.</p>
+        <p className="text-muted-foreground mt-4 max-w-xl leading-relaxed"><ActionText text="Bekijk profielen van professionals die we begeleiden en functies waarvoor we op aanvraag zoeken." /></p>
       </div>
       <div id="home-profile-track" ref={track} className="home-profile-track" role="region" aria-label="Professionals en zoekprofielen" tabIndex={0}>
         <AvailableProfessionals limit={6} searchRoles={searchRoles} />

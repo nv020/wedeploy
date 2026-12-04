@@ -1,3 +1,4 @@
+import { ActionText } from "@/components/ActionText";
 import { hiringPages, vacancyContact } from '@/data/hiring';
 import { diensten } from '@/data/diensten';
 import { PageLayout, Section, ActionLink, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
@@ -98,7 +99,7 @@ export function HiringLanding() {
       <details><summary>{page.decisionTitle}</summary><p>{page.decision}</p><p>{page.agreements}</p></details>
     </Section>
     <SearchAgreements />
-    <Section tone="wash" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Ons netwerk</p><h2>Bekijk ons netwerk</h2><p>Bekijk wie we op dit moment begeleiden. We bespreken graag of een professional past bij jouw vacature.</p></div><ActionLink href="/professionals">Bekijk de professionals</ActionLink></div></Section>
+    <Section tone="wash" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Ons netwerk</p><h2>Bekijk ons netwerk</h2><p><ActionText text="Bekijk wie we op dit moment begeleiden. We bespreken graag of een professional past bij jouw vacature." /></p></div><ActionLink href="/professionals">Bekijk de professionals</ActionLink></div></Section>
     <Section id="voor-professionals" tone="white" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Voor professionals</p><h2>{page.candidateTitle}</h2><p>{page.candidate}</p></div><ActionLink href="/vacatures">Bekijk vacatures & opdrachten</ActionLink></div></Section>
     <RelatedLinks /><FAQ items={[...page.faq]} />
     <ClosingCTA title="Een vacature invullen?" text="Vertel wie je zoekt. We helpen je graag verder." label="Bespreek jouw vacature" href={vacancyContact(page.label)} />
