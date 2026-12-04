@@ -18,8 +18,8 @@ const directions = {
 function RoleList({ page, heading }: { page: HiringSpecialty; heading: string }) {
   return <Section id="functies" tone="white" className="recruit-roles">
     <header><p className="eyebrow">Vaste functies</p><h2>{heading}</h2></header>
-    <ul>{page.roles.map((role, index) => <li key={role.title}>
-      <a href={role.href}><span className="recruit-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><span><strong>{role.title}</strong><span>{role.text}</span></span><svg className="recruit-arrow" aria-hidden="true" viewBox="0 0 20 16"><path d="M2 8h15M11 2l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
+    <ul>{page.roles.map((role) => <li key={role.title}>
+      <a href={role.href}><span><strong>{role.title}</strong><span>{role.text}</span></span><svg className="recruit-arrow" aria-hidden="true" viewBox="0 0 20 16"><path d="M2 8h15M11 2l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></a>
     </li>)}</ul>
   </Section>;
 }
@@ -43,7 +43,7 @@ function Brief({ page }: { page: HiringSpecialty }) {
 function Situations({ page }: { page: HiringSpecialty }) {
   return <Section tone="white" className="recruit-situations">
     <h2>Wanneer we kunnen helpen</h2>
-    <div>{page.situations.map(([title, text], i) => <article key={title}><span className="recruit-number" aria-hidden="true">0{i + 1}</span><h3>{title}</h3><p>{text}</p></article>)}</div>
+    <div>{page.situations.map(([title, text]) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
   </Section>;
 }
 
@@ -68,7 +68,7 @@ export function HiringPage({ slug }: { slug: string }) {
       </div>
     </Section>
     <RelatedLinks /><FAQ items={page.faq} />
-    <ClosingCTA title="Vertel ons wie je zoekt." text="Neem contact op over jouw vacature." label="Bespreek jouw vacature" href={contact} />
+    <ClosingCTA title="Vertel ons wie je zoekt" text="Neem contact op over jouw vacature." label="Bespreek jouw vacature" href={contact} />
   </PageLayout>;
 }
 
@@ -76,11 +76,10 @@ export function HiringLanding() {
   const page = diensten.werving;
   return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? We zoeken, benaderen en spreken kandidaten en begeleiden de selectie tot aan de start. We zijn gespecialiseerd in projectmanagement, Facility Management en vastgoed." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
     <Section id="vakgebieden" tone="white" className="recruit-directory">
-      <p className="eyebrow">Kies je vakgebied</p><h2>In welk vakgebied zoek je iemand?</h2>
+      <h2>In welk vakgebied zoek je iemand?</h2>
       <nav aria-label="Werving en selectie per vakgebied"><ul>
-        {hiringPages.map((item, index) => <li key={item.slug}>
+        {hiringPages.map((item) => <li key={item.slug}>
           <a href={'/' + item.slug}>
-            <span className="recruit-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
             <strong>{directions[item.sector ?? 'city'].label}</strong>
             <span>{directions[item.sector ?? 'city'].roles}</span>
             <svg className="recruit-arrow" aria-hidden="true" viewBox="0 0 20 16"><path d="M2 8h15M11 2l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg>
@@ -94,12 +93,12 @@ export function HiringLanding() {
       </div>
     </Section>
     <Section navy className="recruit-process">
-      <p className="eyebrow">Van eerste gesprek tot start</p><h2>Zo pakken we de zoektocht aan.</h2>
+      <p className="eyebrow">Van eerste gesprek tot start</p><h2>Zo pakken we de zoektocht aan</h2>
       <ol>{page.steps.map(([title, body], i) => <li key={title}><span className="recruit-number" aria-hidden="true">0{i + 1}</span><h3>{title}</h3><p>{body}</p></li>)}</ol>
       <details><summary>{page.decisionTitle}</summary><p>{page.decision}</p><p>{page.agreements}</p></details>
     </Section>
     <SearchAgreements />
-    <Section tone="wash" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Ons netwerk</p><h2>Al een profiel in gedachten?</h2><p>Bekijk wie we op dit moment begeleiden. We bespreken graag of een professional past bij jouw vacature.</p></div><ActionLink href="/professionals">Bekijk de professionals</ActionLink></div></Section>
+    <Section tone="wash" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Ons netwerk</p><h2>Bekijk ons netwerk</h2><p>Bekijk wie we op dit moment begeleiden. We bespreken graag of een professional past bij jouw vacature.</p></div><ActionLink href="/professionals">Bekijk de professionals</ActionLink></div></Section>
     <Section id="voor-professionals" tone="white" className="recruit-candidate"><div className="recruit-split"><div><p className="eyebrow">Voor professionals</p><h2>{page.candidateTitle}</h2><p>{page.candidate}</p></div><ActionLink href="/vacatures">Bekijk vacatures & opdrachten</ActionLink></div></Section>
     <RelatedLinks /><FAQ items={[...page.faq]} />
     <ClosingCTA title="Een vacature invullen?" text="Vertel wie je zoekt. We helpen je graag verder." label="Bespreek jouw vacature" href={vacancyContact(page.label)} />

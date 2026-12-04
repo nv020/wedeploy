@@ -1,145 +1,23 @@
 import { sitePhotography } from '@/data/editorial-images';
-import { motion } from "framer-motion";
-
-const imgPM = sitePhotography.projectplanning.src;
-const imgFM = sitePhotography.werkomgeving.src;
-const imgVastgoed = sitePhotography.vastgoedportefeuille.src;
-const imgTechniek = sitePhotography.gebouwinstallaties.src;
 
 const areas = [
-  {
-    id: "pm",
-    num: "01",
-    title: "Projectmanagement",
-    sentence: "Projectmanagers, projectleiders en PMO’ers voor regie en ondersteuning.",
-    img: imgPM,
-    alt: sitePhotography.projectplanning.alt,
-    span: "lg:col-span-2",
-    height: "h-[360px] lg:h-[440px]",
-    imgW: 1400, imgH: 1000,
-    gradient: "linear-gradient(135deg, hsl(220 50% 10% / 0.95) 0%, hsl(220 50% 14% / 0.40) 55%, transparent 100%)",
-    accent: "#22A4E8",
-  },
-  {
-    id: "fm",
-    num: "02",
-    title: "Facility Management",
-    sentence: "Professionals voor facilitaire regie, workplace management en hospitality.",
-    img: imgFM,
-    alt: sitePhotography.werkomgeving.alt,
-    span: "lg:col-span-1",
-    height: "h-[360px] lg:h-[440px]",
-    imgW: 1400, imgH: 1000,
-    gradient: "linear-gradient(to top, hsl(220 50% 8% / 0.96) 0%, hsl(220 50% 12% / 0.55) 50%, transparent 100%)",
-    accent: "#22A4E8",
-  },
-  {
-    id: "vastgoed",
-    num: "03",
-    title: "Vastgoed & Real Estate",
-    sentence: "Asset-, property- en vastgoedmanagers voor commercieel en institutioneel vastgoed.",
-    img: imgVastgoed,
-    alt: sitePhotography.vastgoedportefeuille.alt,
-    span: "lg:col-span-1",
-    height: "h-[300px] lg:h-[360px]",
-    imgW: 1400, imgH: 1000,
-    gradient: "linear-gradient(to top, hsl(220 50% 8% / 0.96) 0%, hsl(220 50% 12% / 0.55) 50%, transparent 100%)",
-    accent: "#22A4E8",
-  },
-  {
-    id: "tech",
-    num: "04",
-    title: "Gebouwgebonden techniek",
-    sentence: "Technische coördinatoren, projectleiders en engineers voor E&W installaties.",
-    img: imgTechniek,
-    alt: sitePhotography.gebouwinstallaties.alt,
-    span: "lg:col-span-2",
-    height: "h-[300px] lg:h-[360px]",
-    imgW: 1400, imgH: 1000,
-    gradient: "linear-gradient(to right, hsl(220 50% 8% / 0.96) 0%, hsl(220 50% 12% / 0.50) 45%, transparent 100%)",
-    accent: "#22A4E8",
-  },
+  { title: 'Projectmanagement', text: 'Projectmanagers, projectleiders en PMO’ers die projecten leiden of ondersteunen.', href: '/projectmanagement', photo: sitePhotography.projectplanning },
+  { title: 'Facility Management', text: 'Mensen die facilitaire teams, leveranciers en de dagelijkse dienstverlening aansturen.', href: '/facility-management', photo: sitePhotography.werkomgeving },
+  { title: 'Vastgoed & huisvesting', text: 'Professionals voor het beheren, onderhouden en verbeteren van gebouwen.', href: '/vastgoed', photo: sitePhotography.vastgoedportefeuille },
+  { title: 'Technisch beheer', text: 'Technische coördinatoren en projectleiders voor onderhoud en gebouwinstallaties.', href: '/technisch-beheer', photo: sitePhotography.gebouwinstallaties },
 ];
 
-const cardVariant = {
-  hidden: { opacity: 0, y: 28 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.25, 0.1, 0.25, 1] as const } },
-};
-
-const stagger = {
-  hidden: {},
-  visible: { transition: { staggerChildren: 0.09 } },
-};
-
 export function ExpertiseAreas() {
-  return (
-    <section id="diensten-expertise" className="py-14 md:py-24 bg-primary">
-      <div className="container mx-auto px-4 md:px-6">
-
-        {/* Section header */}
-        <div className="expertise-heading mb-14 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
-          <div>
-            <p className="eyebrow">Expertisegebieden</p>
-            <h2 className="text-4xl md:text-5xl font-bold text-white tracking-tight leading-[1.08]">
-              Onze vakgebieden
-            </h2>
-          </div>
-          <p className="text-[15px] leading-relaxed max-w-xs" style={{ color: "rgba(255,255,255,0.50)" }}>
-            Van projectmanagement en vastgoed tot management en administratieve ondersteuning. We kijken naar het werk én de mensen.
-          </p>
-        </div>
-
-        {/* Editorial bento grid */}
-        <motion.div
-          variants={stagger}
-          initial={false}
-          whileInView="visible"
-          viewport={{ once: true, margin: "-60px" }}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"
-        >
-          {areas.map((area) => (
-            <motion.a
-              href={({ pm: "/projectmanagement", fm: "/facility-management", vastgoed: "/vastgoed", tech: "/technisch-beheer" } as Record<string, string>)[area.id]}
-              key={area.id}
-              variants={cardVariant}
-              className={`expertise-card rounded-2xl group relative overflow-hidden cursor-pointer ${area.span} ${area.height}`}
-            >
-              {/* Photo */}
-              <img
-                src={area.img}
-                alt={area.alt}
-                width={area.imgW}
-                height={area.imgH}
-                className="absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
-                loading="lazy"
-              />
-
-              {/* Gradient overlay — directional per card */}
-              <div className="absolute inset-0" style={{ background: area.gradient }} />
-
-              {/* Text — bottom */}
-              <div className="absolute bottom-0 left-0 right-0 p-6 z-10">
-                <h3 className="text-white text-[19px] font-bold leading-tight mb-2 tracking-tight">
-                  {area.title}
-                </h3>
-                <p
-                  className="text-[15px] leading-relaxed max-w-[340px] transition-all duration-300"
-                  style={{ color: "rgba(255,255,255,0.65)" }}
-                >
-                  {area.sentence}
-                </p>
-              </div>
-
-              {/* Bottom accent line — grows on hover */}
-              <div
-                className="absolute bottom-0 left-0 h-[3px] w-0 group-hover:w-full transition-all duration-500 ease-out z-20"
-                style={{ background: area.accent }}
-              />
-            </motion.a>
-          ))}
-        </motion.div>
-
-      </div>
-    </section>
-  );
+  return <section id="diensten-expertise" className="home-expertise">
+    <div className="container mx-auto px-4 md:px-6">
+      <header className="home-expertise-heading">
+        <h2>Onze vakgebieden</h2>
+        <p>We zoeken professionals voor vaste functies en tijdelijke opdrachten binnen deze vakgebieden.</p>
+      </header>
+      <div className="home-expertise-grid">{areas.map(area => <a className="home-expertise-link" href={area.href} key={area.href}>
+        <div className="home-expertise-photo"><img src={area.photo.src} alt={area.photo.alt} width={area.photo.width} height={area.photo.height} loading="lazy" decoding="async" style={area.photo.position ? { objectPosition: area.photo.position } : undefined} /></div>
+        <div className="home-expertise-copy"><h3>{area.title}</h3><p>{area.text}</p><span className="action-arrow">Bekijk het vakgebied</span></div>
+      </a>)}</div>
+    </div>
+  </section>;
 }
