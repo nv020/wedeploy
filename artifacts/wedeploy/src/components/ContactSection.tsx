@@ -89,15 +89,16 @@ function CandidatePreferences() {
           <input name="candidateHours" type="number" min="1" max="80" step="0.5" placeholder="Bijv. 32" className={inputCls} />
         </label>
       </div>
-      <label className="block min-w-0">
-        <span className={caption}>Hoe wil je werken?</span>
-        <select name="candidateWorkplace" className={selectCls} defaultValue="">
-          <option value="">Maak een keuze</option>
-          <option value="onsite">Op locatie</option>
-          <option value="hybrid">Hybride</option>
-          <option value="remote">Volledig remote</option>
-        </select>
-      </label>
+      <fieldset className="min-w-0">
+        <legend className={caption}>Hoe wil je werken?</legend>
+        <p className="text-xs text-muted-foreground mb-2">Je kunt meerdere mogelijkheden kiezen. Laat leeg als je dit nog wilt bespreken.</p>
+        <div className="flex flex-wrap gap-x-6 gap-y-1">
+          {[["onsite", "Op locatie"], ["hybrid", "Hybride"], ["remote", "Volledig remote"]].map(([value, label]) => <label key={value} className="inline-flex min-h-11 items-center gap-2 text-sm text-primary">
+            <input type="checkbox" name="candidateWorkplace" value={value} className="size-4 shrink-0 accent-primary" />
+            {label}
+          </label>)}
+        </div>
+      </fieldset>
       {(engagement === "permanent" || engagement === "both") && <CompensationPreference key="salary" />}
       {(engagement === "freelance" || engagement === "both") && <CompensationPreference key="rate" freelance />}
     </fieldset>

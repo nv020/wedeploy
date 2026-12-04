@@ -40,12 +40,10 @@ function candidatePreferenceLines(fields: Record<string, string[] | undefined>) 
   }
   const hours = numeric("candidateHours", 80, 0.5);
   if (hours !== null) lines.push(`Gewenste uren per week: ${hours}`);
-  const selected = fields.candidateWorkplace ?? [];
-  const workplace = selected.length === 1
-    ? ([["onsite", "Op locatie"], ["hybrid", "Hybride"], ["remote", "Volledig remote"]] as const)
-      .find(([key]) => key === get("candidateWorkplace"))?.[1]
-    : null;
-  if (workplace) lines.push(`Werkvorm: ${workplace}`);
+  const selected = new Set((fields.candidateWorkplace ?? []).map(value => value.trim()));
+  const workplaces = ([["onsite", "Op locatie"], ["hybrid", "Hybride"], ["remote", "Volledig remote"]] as const)
+    .filter(([key]) => selected.has(key)).map(([, label]) => label);
+  if (workplaces.length) lines.push(`Werkvorm: ${workplaces.join(", ")}`);
   if (engagement === "permanent" || engagement === "both") {
     const salary = numeric("candidateSalary", 999999, 1);
     const salaryHours = numeric("candidateSalaryHours", 80, 0.5);

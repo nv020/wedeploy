@@ -40,24 +40,25 @@ export const diensten = {
     faq: [{ question: 'Wat is het verschil met werving & selectie?', answer: 'Bij werving & selectie komt de professional rechtstreeks bij de opdrachtgever in dienst. Bij detachering is Wedeploy de werkgever en werkt de professional bij de opdrachtgever. Bij detavast is een latere overstap het doel.' }, { question: 'Voor welke periode kan ik iemand inzetten?', answer: 'We bespreken de periode aan de hand van het werk, beschikbaarheid en de gewenste samenwerking. Uren, looptijd en voorwaarden leggen we vóór de start vast.' }]
   },
   interim: {
-    path: '/interim-zzp', label: 'Interim & zzp-bemiddeling', title: 'Interim & zzp-bemiddeling',
-    intro: 'Tijdelijke leiding, projectervaring of specialistische kennis nodig? We zoeken een professional die past bij de opgave. Bij zelfstandige inzet bespreken we de opdracht en voorwaarden met opdrachtgever en zzp’er.',
+    path: '/interim-zzp', label: 'Interim & zzp-bemiddeling', title: 'Een zzp’er of interim professional inhuren',
+    intro: 'Tijdelijke ervaring nodig voor een project, vervanging of verandering? Wedeploy zoekt en spreekt interim professionals en zzp’ers voor projectmanagement, Facility Management en vastgoed. Vertel wat er moet gebeuren en wanneer je wilt starten.',
     heading: 'Ervaring voor een tijdelijke opdracht',
     paragraphs: [
       'Een project leiden, tijdelijk een team aansturen of specialistische kennis inzetten. We verbinden organisaties met interim professionals die de nodige ervaring meebrengen.',
-      'Ons netwerk omvat zzp’ers en professionals voor tijdelijke inzet. We zoeken een passende combinatie van expertise, beschikbaarheid en de opdracht.'
+      'Bij een verhuizing kan het gaan om iemand die de uitvoering coördineert. Bij een verandering in de facilitaire dienstverlening om iemand die leveranciersafspraken en de organisatie van het werk verbetert. We bespreken de opgave voordat we kandidaten zoeken.',
+      'Iedere professional die we voorstellen spreken we over vergelijkbare opdrachten, beschikbaarheid en tarief. Je ontvangt een toelichting op die ervaring. Daarna maak je zelf kennis en bespreek je hoe de opdracht wordt uitgevoerd.'
     ],
     steps: [
       ['De opdracht afbakenen', 'We bepalen wat de professional moet doen en welke ervaring daarvoor nodig is. Ook startdatum, duur, uren, locatie en budget leggen we vast.'],
       ['Ervaring en beschikbaarheid', 'We zoeken professionals met ervaring in vergelijkbare opdrachten. Je ontvangt een toelichting op hun ervaring, aanpak en beschikbaarheid.'],
       ['De samenwerking vastleggen', 'Voor de start stemmen we de opdracht, vergoeding, inzet en verantwoordelijkheden af. Tijdens de samenwerking houden we contact over de voortgang en eventuele wijzigingen.']
     ],
-    decisionTitle: 'Gericht zoeken naar passende ervaring',
-    decision: 'Een interim projectmanager voor een huisvestingsproject heeft andere ervaring nodig dan een facility manager die de samenwerking met leveranciers verbetert. We zoeken naar de ervaring die voor jouw opgave relevant is. Onze focus ligt op projectmanagement en PMO, Facility Management, vastgoed en de gebouwde omgeving.',
+    decisionTitle: 'Een tijdelijke opdracht is niet altijd een zzp-opdracht',
+    decision: 'Interim zegt iets over de tijdelijke inzet, niet over de contractvorm. We bespreken het werk, het resultaat en hoe de samenwerking in de praktijk zal verlopen. Als zelfstandige inzet niet past, kijken we naar detachering. Bij detachering is de professional in loondienst.',
     agreements: 'Je ontvangt vooraf een voorstel met het tarief en de voorwaarden. Ook bij samenwerking met een ander bureau leggen we vast wie waarvoor verantwoordelijk is.',
     candidateTitle: 'Een volgende opdracht als zelfstandige',
     candidate: 'Vertel welke opdrachten je hebt uitgevoerd, welk werk je wilt oppakken en wanneer je beschikbaar bent. Een kennismaking kan ook als jouw huidige opdracht nog loopt. We bespreken een concrete mogelijkheid en de voorwaarden eerst met jou. Een openbaar profiel met beschikbaarheid plaatsen we alleen na jouw akkoord.',
-    faq: [{ question: 'Is iedere tijdelijke rol geschikt voor zzp?', answer: 'Nee. Dat hangt af van de werkzaamheden en hoe de samenwerking wordt ingericht. We bespreken de opdracht en kijken ook naar detachering als die manier van samenwerken beter past.' }, { question: 'Kan ik iemand uit jullie netwerk aanvragen?', answer: 'Ja. Vermeld de rol of de profielreferentie. We bevestigen de actuele beschikbaarheid en bespreken de opdracht met de professional voordat we een introductie voorstellen.' }]
+    faq: [{ question: 'Wat kost het om een zzp’er via Wedeploy in te huren?', answer: 'Het tarief hangt af van de ervaring, de opdracht en de afgesproken inzet. Je ontvangt vooraf een voorstel met het tarief, de bemiddelingsvergoeding en wat is inbegrepen. Ook eventuele reis- en andere kosten spreken we af.' }, { question: 'Wat hebben jullie nodig om iemand te zoeken?', answer: 'De werkzaamheden, het gewenste resultaat, de startdatum, uren, duur, locatie en het budget. We bespreken ook welke kennis vanaf de start nodig is en hoeveel zelfstandigheid de professional krijgt.' }, { question: 'Hoe snel kan een professional beginnen?', answer: 'Dat hangt af van de ervaring die je nodig hebt en de beschikbaarheid van kandidaten. Geef aan wanneer iemand moet beginnen; we laten weten welke mogelijkheden we zien. Een startdatum bevestigen we pas na afstemming met de professional.' }, { question: 'Is iedere tijdelijke rol geschikt voor zzp?', answer: 'Nee. Dat hangt af van de werkzaamheden en hoe de samenwerking wordt ingericht. We bespreken de opdracht en kijken ook naar detachering als die manier van samenwerken beter past.' }, { question: 'Kan ik iemand uit jullie netwerk aanvragen?', answer: 'Ja. Vermeld de rol of de profielreferentie. We bevestigen de actuele beschikbaarheid en bespreken de opdracht met de professional voordat we een introductie voorstellen.' }]
   }
 } as const;
 export type DienstKey = keyof typeof diensten;

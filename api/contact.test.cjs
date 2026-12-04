@@ -226,3 +226,20 @@ test('previously displayed version retains its own exact wording in consent evid
   assert.notEqual(record.consentText, TALENTPOOL_CONSENT_TEXT);
   assert.equal(talentpoolPolicy('__proto__'), undefined);
 });
+
+
+test('all selected work arrangements reach the application email, with no duplicates or unknown values', async () => {
+  const body = form();
+  for (const value of ['remote', 'hybrid', 'onsite', 'hybrid', 'unknown']) body.append('candidateWorkplace', value);
+  assert.equal((await submit(body)).status, 200);
+  assert.match(delivered.at(-1).text, /Werkvorm: Op locatie, Hybride, Volledig remote/);
+  assert.doesNotMatch(delivered.at(-1).text, /unknown|Hybride, Hybride/);
+});
+test('older single-choice forms and omitted work preferences still work', async () => {
+  const single = form();
+  single.set('candidateWorkplace', 'remote');
+  assert.equal((await submit(single)).status, 200);
+  assert.match(delivered.at(-1).text, /Werkvorm: Volledig remote/);
+  assert.equal((await submit(form())).status, 200);
+  assert.doesNotMatch(delivered.at(-1).text, /Werkvorm:/);
+});

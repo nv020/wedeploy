@@ -15,6 +15,7 @@ const employerLinks = [
   { label: "Werving & selectie Amsterdam", href: "/werving-selectie-amsterdam" },
   { label: "Kosten werving & selectie", href: "/kosten-werving-selectie" },
   { label: "Detachering & detavast", href: "/detachering" },
+  { label: "Zzp’er of interim professional inhuren", href: "/interim-zzp" },
   { label: "Interim projectmanagement", href: "/interim-projectmanager" },
   { label: "Interim facilitair management", href: "/interim-facilitair-manager" },
 ];

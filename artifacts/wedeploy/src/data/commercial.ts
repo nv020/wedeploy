@@ -24,6 +24,9 @@ export const commercialPages: CommercialPage[] = [
     sections: [
       { title: 'Hoe bepalen we de vergoeding?', paragraphs: ['De kosten hangen af van de functie en de werkzaamheden die we voor je uitvoeren. Je ontvangt vooraf een voorstel met de prijs en het moment waarop je betaalt. De zoektocht start na jouw akkoord.'] },
       { title: 'Wat doen we voor je?', paragraphs: ['We zoeken en benaderen kandidaten, voeren gesprekken en stellen geschikte mensen aan je voor. Je ontvangt hun cv met een toelichting op ervaring en motivatie. We organiseren de kennismakingen en begeleiden de selectie tot aan de start.', 'In het voorstel staat welke werkzaamheden zijn inbegrepen. Ook eventuele exclusiviteit en garantie leggen we daarin vast.'] },
+      { title: 'Wat maakt de ene zoektocht anders dan de andere?', paragraphs: ['Voor een nieuwe functie moeten we soms eerst samen bepalen welke ervaring nodig is. Ook het aantal geschikte kandidaten, de salarisruimte en de werklocatie beïnvloeden hoe we kunnen zoeken. Een vacaturetekst plaatsen is dan vaak slechts een deel van het werk.', 'Vertel welke werving al is gedaan en wat die heeft opgeleverd. Dan kunnen we bespreken wat we toevoegen, welke taken je zelf blijft doen en hoe we eigen sollicitanten behandelen.'] },
+      { title: 'Welke afspraken wil je naast de prijs weten?', paragraphs: ['Vraag wanneer je betaalt en wat er gebeurt als de zoektocht wordt aangepast of stopgezet. Bespreek ook hoe lang het bureau zoekt, hoe je op de hoogte blijft en wie het contact met kandidaten verzorgt.'], points: ['Is de vergoeding een vast bedrag of een percentage, en waarover wordt dat percentage berekend?', 'Zijn er afzonderlijke kosten voor advertenties of andere werkzaamheden?', 'Welke afspraken gelden als een kandidaat niet begint of kort na de start vertrekt?', 'Hoe worden eigen sollicitanten en kandidaten van andere bureaus behandeld?'] },
+
     ],
     faq: [],
   },
@@ -72,7 +75,7 @@ export const commercialSitePages = commercialPages.map(({ path, label, title, de
 // Each page links to the next useful commercial step, not to every service.
 export const commercialLinksByPath: Record<string, CommercialLink[]> = {
   '/': [{ href: '/werving-selectie', label: 'Werving & selectie' }, { href: '/werving-selectie-amsterdam', label: 'Een recruitmentbureau in Amsterdam' }],
-  '/opdrachtgevers': [{ href: '/werving-selectie', label: 'Een vaste collega werven' }, { href: '/kosten-werving-selectie', label: 'Kosten en afspraken' }],
+  '/opdrachtgevers': [{ href: '/werving-selectie', label: 'Een vaste collega werven' }, { href: '/kosten-werving-selectie', label: 'Kosten en afspraken' }, { href: '/interim-zzp', label: 'Een zzp’er of interim professional inhuren' }],
   '/werving-selectie': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/werving-selectie-amsterdam', label: 'Werving & selectie Amsterdam' }],
   '/werving-selectie-amsterdam': [{ href: '/werving-selectie-projectmanagement', label: 'Werving projectmanagement & PMO' }, { href: '/werving-selectie-facility-management', label: 'Werving Facility Management' }, { href: '/werving-selectie-vastgoed', label: 'Werving vastgoed' }, { href: '/kosten-werving-selectie', label: 'Kosten en afspraken' }],
   '/werving-selectie-facility-management': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/interim-facilitair-manager', label: 'Tijdelijk een facilitair manager inzetten' }],
