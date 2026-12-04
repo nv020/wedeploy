@@ -61,9 +61,9 @@ export function AvailableProfessionals({ limit, sectorFilter, engagementFilter, 
           <div className="profile-details-body">
             <p>{profile.summary}</p>
             <ul>{profile.experience.map(item => <li key={item}>{item}</li>)}</ul>
-            <a className="action-arrow profile-request" href={`/contact?type=opdrachtgever&profiel=${encodeURIComponent(`${profile.reference} — ${profile.title}`)}#contact`}>{profile.language === 'en' ? 'Request the full profile' : 'Vraag het volledige profiel op'}<span className="sr-only">: {profile.title}</span></a>
           </div>
         </details>
+        <a className="action-arrow profile-request" href={`/contact?type=opdrachtgever&profiel=${encodeURIComponent(`${profile.reference} — ${profile.title}`)}#contact`}>{profile.language === 'en' ? 'Request the full profile' : 'Vraag het volledige profiel op'}<span className="sr-only">: {profile.title}</span></a>
       </article>;
       })}
       {examples.map(role => <article key={role.id} className="available-profile profile-search-role">

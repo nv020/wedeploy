@@ -6,7 +6,7 @@ export function WaaromWedeploy() {
     </div>
     <nav className="audience-routes" aria-label="Kies jouw volgende stap">
       <article><p className="route-caption">Voor organisaties</p><h3>Ik zoek versterking</h3><p>Een vaste collega of tijdelijke versterking voor jouw team.</p><a href="/opdrachtgevers" className="action-arrow">Bekijk hoe we helpen</a></article>
-      <article><p className="route-caption">Voor professionals</p><h3>Ik zoek een volgende stap</h3><p>Op zoek naar een vaste baan of nieuwe opdracht? Bekijk de mogelijkheden of stuur je cv.</p><a href="/vacatures" className="action-arrow">Bekijk vacatures en opdrachten</a></article>
+      <article><p className="route-caption">Voor professionals</p><h3>Ik zoek een volgende stap</h3><p>Op zoek naar een vaste baan of nieuwe opdracht? <a className="inline-action" href="/vacatures">Bekijk de mogelijkheden</a> of <a className="inline-action" href="/vacatures#inschrijven">stuur je cv</a>.</p><a href="/vacatures" className="action-arrow">Bekijk vacatures en opdrachten</a></article>
     </nav>
   </div></section>;
 }

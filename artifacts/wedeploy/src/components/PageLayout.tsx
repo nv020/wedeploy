@@ -1,3 +1,4 @@
+import { ActionText } from "./ActionText";
 import type { ReactNode } from "react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
@@ -19,7 +20,7 @@ export function PageLayout({ label, title, intro, children, cta, ctaHref = "/con
       <div className="container mx-auto px-4 md:px-6">
         <nav aria-label="Broodkruimel" className="intro-breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>{breadcrumbs.map(crumb => <span key={crumb.href}><a href={crumb.href}>{crumb.label}</a><span aria-hidden="true">/</span></span>)}<span aria-current="page">{label}</span></nav>
         <div className="intro-editorial-grid">
-          <div className="intro-content"><h1 className="page-title">{title}</h1><p className="intro-description">{intro}</p>{cta && <div className="intro-actions"><ActionLink href={ctaHref}>{cta}</ActionLink>{secondary && <ActionLink href={secondary.href} secondary>{secondary.label}</ActionLink>}</div>}</div>
+          <div className="intro-content"><h1 className="page-title">{title}</h1><p className="intro-description"><ActionText text={intro} contactHref={ctaHref} /></p>{cta && <div className="intro-actions"><ActionLink href={ctaHref}>{cta}</ActionLink>{secondary && <ActionLink href={secondary.href} secondary>{secondary.label}</ActionLink>}</div>}</div>
           {photo && <div className="hero-media"><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority="high" decoding="async" style={photo.position ? {objectPosition:photo.position} : undefined} /></div>}
         </div>
       </div>
@@ -31,7 +32,7 @@ export function Section({ children, id, navy = false, tone = "plain", className 
   return <section id={id} className={`agency-section ${navy ? "section-navy" : `section-${tone}`} ${className}`}><div className="container mx-auto px-4 md:px-6">{children}</div></section>;
 }
 export function ClosingCTA({ title = "Laten we kennismaken", text = "Vertel ons wat je zoekt. We bespreken hoe Wedeploy kan helpen.", label = "Neem contact op", href = "/contact", portrait }: { title?: string; text?: string; label?: string; href?: string; portrait?: { src: string; alt: string; name: string; role: string } }) {
-  return <section className="agency-closing"><div className="container mx-auto px-4 md:px-6"><div className={`closing-composition${portrait ? " closing-with-portrait" : ""}`}>{portrait && <figure className="closing-portrait"><div><img src={portrait.src} alt={portrait.alt} width="800" height="591" loading="lazy" /></div><figcaption>{portrait.name}<span>{portrait.role}</span></figcaption></figure>}<div><h2>{title}</h2><p>{text}</p></div><div className="closing-actions"><ActionLink href={href}>{label}</ActionLink><ActionLink href="tel:+31852128668" secondary>Bel 085 212 8668</ActionLink></div></div></div></section>;
+  return <section className="agency-closing"><div className="container mx-auto px-4 md:px-6"><div className={`closing-composition${portrait ? " closing-with-portrait" : ""}`}>{portrait && <figure className="closing-portrait"><div><img src={portrait.src} alt={portrait.alt} width="800" height="591" loading="lazy" /></div><figcaption>{portrait.name}<span>{portrait.role}</span></figcaption></figure>}<div><h2>{title}</h2><p><ActionText text={text} contactHref={href} /></p></div><div className="closing-actions"><ActionLink href={href}>{label}</ActionLink><ActionLink href="tel:+31852128668" secondary>Bel 085 212 8668</ActionLink></div></div></div></section>;
 }
 export function RelatedLinks() {
   const [location] = useLocation();
@@ -63,5 +64,5 @@ export function RelatedLinks() {
 }
 
 export function FAQ({ items, showMore = true }: { items: { question: string; answer: string }[]; showMore?: boolean }) {
-  return <>{items.length > 0 && <Section tone="white" className="page-faq"><div className="faq-composition"><header><h2 className="faq-title">Veelgestelde vragen</h2></header><div><div>{items.map(item => <details key={item.question} className="faq-item"><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div>{showMore && <a href="/veelgestelde-vragen" className="faq-more action-arrow">Bekijk alle veelgestelde vragen</a>}</div></div></Section>}</>;
+  return <>{items.length > 0 && <Section tone="white" className="page-faq"><div className="faq-composition"><header><h2 className="faq-title">Veelgestelde vragen</h2></header><div><div>{items.map(item => <details key={item.question} className="faq-item"><summary>{item.question}</summary><p><ActionText text={item.answer} /></p></details>)}</div>{showMore && <a href="/veelgestelde-vragen" className="faq-more action-arrow">Bekijk alle veelgestelde vragen</a>}</div></div></Section>}</>;
 }
