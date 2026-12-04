@@ -117,8 +117,8 @@
   .home-shell .audience-routes article > a { margin-top: .5rem; }
   .home-shell .home-profile-track .role-directory.available-directory { grid-auto-columns: min(86%, 22rem); gap: .85rem; }
   .home-shell .network-preview .home-profile-track { margin-inline-end: -1rem; padding-inline-end: 1rem; }
-  .page-shell.composition-feature:not(.about-page) .hero-media { width: 94%; margin-inline-start: auto; aspect-ratio: 1.65; max-height: 18rem; border-radius: .35rem 3rem .35rem .35rem; }
-  .page-shell.composition-directory .hero-media { width: 74%; margin-inline-start: auto; aspect-ratio: 1.5; border-radius: .35rem .35rem 2.5rem .35rem; }
+  .page-shell.composition-feature:not(.about-page) .hero-media { width: 100%; margin-inline: 0; aspect-ratio: 1.65; max-height: 18rem; border-radius: .35rem 3rem .35rem .35rem; }
+  .page-shell.composition-directory .hero-media { width: 100%; margin-inline: 0; aspect-ratio: 1.5; border-radius: .35rem .35rem 2.5rem .35rem; }
   .page-shell.composition-reading .hero-media { width: 100%; aspect-ratio: 2.2; border-radius: .35rem; }
   .page-shell .numbered-rows .numbered-list > li { column-gap: .85rem; }
   .sequence-track { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: .25rem .1rem .75rem; }

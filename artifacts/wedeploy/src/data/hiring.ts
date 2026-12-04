@@ -68,7 +68,7 @@ export const hiringPages: HiringPage[] = [
     selection: ['Ervaring met vergelijkbare projecten en projectfases.', 'De omvang van budgetten, teams en verantwoordelijkheden.', 'Omgaan met verschillende belangen en besluitvorming.', 'De balans tussen organiseren, uitvoeren en rapporteren.'],
     sector: 'projecten', areaPath: '/projectmanagement',
     contextTitle: 'Van huisvesting tot procesverbetering.',
-    context: 'We hebben ervaring met projecten rond vastgoed, huisvesting en dienstverlening. Zoek je iemand voor één project of voor tijdelijke vervanging? Dan helpen we ook met interim of detachering.',
+    context: 'We hebben ervaring met projectmanagement, facilitair management, vastgoed en organisatieverandering. Zoek je iemand voor één project of voor tijdelijke vervanging? Dan helpen we ook met interim of detachering.',
     faq: [
       { question: 'Zoeken jullie ook PMO’ers?', answer: 'Ja. We zoeken ook projectondersteuners, projectcoördinatoren en projectsecretarissen. We bespreken de taken en het gewenste niveau van zelfstandigheid om het profiel goed af te bakenen.' },
       { question: 'Kan de functie ook tijdelijk worden ingevuld?', answer: 'Ja. Naast werving & selectie bespreken we detachering en interim. De looptijd, verantwoordelijkheden en gewenste samenwerking bepalen welke vorm we verder uitwerken.' }

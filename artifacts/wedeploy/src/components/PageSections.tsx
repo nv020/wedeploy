@@ -11,10 +11,10 @@ export function DirectoryItem({ title, description, href, label }: {
 type SectionTone = "plain" | "white" | "wash";
 
 /** Shared section compositions: page content varies, layout stays central. */
-export function EditorialSection({ eyebrow, title, children, tone = "plain", offset = false }: {
-  eyebrow: string; title: string; children: ReactNode; tone?: SectionTone; offset?: boolean;
+export function EditorialSection({ eyebrow, title, children, tone = "plain", offset = false, className = "" }: {
+  eyebrow: string; title: string; children: ReactNode; tone?: SectionTone; offset?: boolean; className?: string;
 }) {
-  return <Section tone={tone}><div className={`editorial-composition${offset ? " editorial-offset" : ""}`}>
+  return <Section tone={tone} className={className}><div className={`editorial-composition${offset ? " editorial-offset" : ""}`}>
     <header><p className="eyebrow">{eyebrow}</p><h2 className="section-title">{title}</h2></header>
     <div className="editorial-body">{children}</div>
   </div></Section>;
@@ -34,11 +34,25 @@ export function NumberedSection({ eyebrow, title, items, children, layout = "row
   </div></Section>;
 }
 
-export function StatementSection({ eyebrow, title, children, action, dark = false }: {
-  eyebrow: string; title: string; children: ReactNode; action?: { label: string; href: string }; dark?: boolean;
+export function StatementSection({ eyebrow, title, children, action, dark = false, className = "" }: {
+  eyebrow: string; title: string; children: ReactNode; action?: { label: string; href: string }; dark?: boolean; className?: string;
 }) {
-  return <Section navy={dark} tone="wash"><div className={`statement-composition${dark ? " statement-dark" : ""}`}>
+  return <Section navy={dark} tone="wash" className={className}><div className={`statement-composition${dark ? " statement-dark" : ""}`}>
     <header><p className="eyebrow">{eyebrow}</p><h2>{title}</h2></header>
     <div className="statement-body">{children}{action && <div className="mt-6"><ActionLink href={action.href} arrow>{action.label}</ActionLink></div>}</div>
   </div></Section>;
+}
+
+export function SituationList({ items }: { items: ReadonlyArray<readonly [string, string]> }) {
+  return <div className="scenario-list">{items.map(([title, text], index) => <details key={title} open={index === 0}>
+    <summary>{title}</summary><div><p>{text}</p></div>
+  </details>)}</div>;
+}
+
+export function ServiceRoutes({ hiringHref = '/werving-selectie' }: { hiringHref?: string }) {
+  return <nav className="service-routes" aria-label="Kies een manier van samenwerken">
+    <a href={hiringHref}><strong>Werving & selectie</strong><span>Een vaste collega die bij jou in dienst komt.</span></a>
+    <a href="/detachering"><strong>Detachering & detavast</strong><span>Een professional in dienst bij Wedeploy.</span></a>
+    <a href="/interim-zzp"><strong>Interim & zzp</strong><span>Ervaring voor een tijdelijke opdracht.</span></a>
+  </nav>;
 }

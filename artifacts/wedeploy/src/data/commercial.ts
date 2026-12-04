@@ -148,7 +148,7 @@ export const commercialPages: CommercialPage[] = [
     title: 'Kosten werving & selectie | Aanpak en afspraken | Wedeploy',
     description: 'Wat kost het om een vacature via een bureau in te vullen? Lees hoe Wedeploy de vergoeding, werkzaamheden en betaling vooraf met je afspreekt.',
     heading: 'Wat kost werving & selectie?',
-    intro: 'Voor werving & selectie betaal je Wedeploy een vergoeding voor het vinden van een nieuwe collega. De kandidaat komt rechtstreeks bij jouw organisatie in dienst. Je ontvangt vooraf een voorstel met de kosten en voorwaarden.',
+    intro: 'Wat betaal je voor het vinden van een vaste collega? Dat hangt af van de functie en de werkzaamheden die je aan ons uitbesteedt. Hieronder lees je hoe we de vergoeding en voorwaarden afspreken.',
     image: sitePhotography["wervingskosten"],
     parent: { href: '/werving-selectie', label: 'Werving & selectie' },
     cta: 'Bespreek jouw vacature', context: 'Voorstel werving & selectie',
@@ -171,7 +171,7 @@ export const commercialPages: CommercialPage[] = [
     parent: { href: '/projectmanagement', label: 'Projectmanagement & PMO' },
     cta: 'Bespreek jouw project', context: 'Interim projectmanager inhuren',
     sections: [
-      { title: 'Voor welk project zoek je iemand?', paragraphs: ['Een verhuizing, renovatie of verandering in de organisatie vraagt om iemand die planning, budget en uitvoering bewaakt. We zoeken een projectmanager met ervaring in vergelijkbare projecten. Onze achtergrond ligt in vastgoed, huisvesting en facilitair management.'] },
+      { title: 'Voor welk project zoek je iemand?', paragraphs: ['Een verhuizing, renovatie of verandering in de organisatie vraagt om iemand die planning, budget en uitvoering bewaakt. We hebben zelf projecten geleid en zoeken een projectmanager met ervaring die bij jouw opgave past. Dat kan binnen facilitair management of vastgoed zijn, of in een andere werkomgeving.'] },
       { title: 'Projectleiding of ondersteuning?', paragraphs: ['Een projectmanager of projectleider stuurt het project aan. Een PMO’er, projectcoördinator of projectsecretaris ondersteunt het team en houdt planning, acties en rapportages bij. We helpen je bepalen welke rol nodig is.'] },
       { title: 'Zo vinden we tijdelijke versterking', paragraphs: ['We bepalen samen de taken, benodigde ervaring, startdatum, uren en duur. Daarna zoeken en spreken we kandidaten. Je ontvangt een voorstel met hun ervaring, beschikbaarheid en tarief.', 'Tijdelijke inzet kan via detachering of als zzp-opdracht, afhankelijk van het werk en de manier van samenwerken. Vóór de start leggen we de afspraken vast.'] },
     ],
@@ -190,7 +190,7 @@ export const commercialPages: CommercialPage[] = [
     parent: { href: '/facility-management', label: 'Facility Management' },
     cta: 'Bespreek jouw opdracht', context: 'Interim facilitair manager',
     sections: [
-      { title: 'De dienstverlening stopt niet als je manager vertrekt', paragraphs: ['Een manager valt uit, een vaste vacature staat nog open of de dienstverlening moet anders worden georganiseerd. Een interim facilitair manager neemt de leiding over en zorgt dat het werk doorgaat.', 'Voor een verhuizing, aanbesteding of ander facilitair project kan een projectleider beter passen. We zoeken de ervaring die voor het werk nodig is.'] },
+      { title: 'De dienstverlening stopt niet als je manager vertrekt', paragraphs: ['We bespreken wat de tijdelijke manager moet overnemen: het team, de leveranciers, de budgetten en lopende veranderingen. Zo zoeken we iemand die de juiste ervaring meebrengt.', 'Voor een verhuizing, aanbesteding of ander facilitair project kan een projectleider beter passen. We zoeken de ervaring die voor het werk nodig is.'] },
       { title: 'Ervaring met jouw dienstverlening', paragraphs: ['We kennen het aansturen van facilitaire teams en leveranciers uit eigen ervaring. Bij de selectie kijken we naar het soort locaties, de omvang van het team en de diensten waarvoor iemand verantwoordelijk wordt.'], points: ['Leidinggeven aan het facilitaire team.', 'Aansturen van schoonmaak, beveiliging, catering en ontvangst.', 'Bewaken van contractafspraken en budgetten.', 'Organiseren van werkplekken en huisvesting.'] },
       { title: 'Van aanvraag naar start', paragraphs: ['We bepalen de taken, startdatum, uren en duur en zoeken daar passende kandidaten bij. Iedereen die we voorstellen spreken we eerst persoonlijk. Je ontvangt een toelichting op de ervaring, beschikbaarheid en het tarief.', 'De opdracht kan via detachering of als zzp-opdracht worden ingevuld, afhankelijk van het werk en de manier van samenwerken. We leggen de afspraken vast voordat iemand begint.'] },
     ],

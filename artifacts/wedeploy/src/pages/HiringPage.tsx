@@ -4,6 +4,7 @@ import { diensten } from '@/data/diensten';
 import { PageLayout, Section, ActionLink, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
 import { SearchAgreements } from '@/components/HiringSections';
 import { ScrollSequence } from '@/components/ScrollSequence';
+import { SituationList } from '@/components/PageSections';
 import NotFound from './not-found';
 
 type HiringSpecialty = (typeof hiringPages)[number];
@@ -44,8 +45,7 @@ function Brief({ page }: { page: HiringSpecialty }) {
 
 function Situations({ page }: { page: HiringSpecialty }) {
   return <Section tone="white" className="recruit-situations">
-    <h2>Wanneer we kunnen helpen</h2>
-    <div>{page.situations.map(([title, text]) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
+    <div className="scenario-composition"><header><h2>Wanneer we kunnen helpen</h2></header><SituationList items={page.situations} /></div>
   </Section>;
 }
 
@@ -76,7 +76,7 @@ export function HiringPage({ slug }: { slug: string }) {
 
 export function HiringLanding() {
   const page = diensten.werving;
-  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? We zoeken, benaderen en spreken kandidaten en begeleiden de selectie tot aan de start. We zijn gespecialiseerd in projectmanagement, Facility Management en vastgoed." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
+  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? We zoeken, benaderen en spreken kandidaten en begeleiden de selectie tot aan de start. Onze ervaring omvat projectmanagement, facilitair management en vastgoed. Ook een andere vacature bespreken we graag." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
     <Section id="vakgebieden" tone="white" className="recruit-directory">
       <h2>In welk vakgebied zoek je iemand?</h2>
       <nav aria-label="Werving en selectie per vakgebied"><ul>

@@ -1,0 +1,89 @@
+/* Interior pages: each kind of content has its own rhythm.
+   Every rule stays inside PageLayout; the homepage keeps its approved design. */
+.page-shell .scenario-composition { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 1.5rem; }
+.page-shell .scenario-composition header { min-width: 0; }
+.page-shell .scenario-composition header h2 { max-width: 24ch; }
+.page-shell .scenario-list { display: block; min-width: 0; margin: 0; }
+.page-shell .scenario-list details { border-bottom: 1px solid var(--design-rule); padding: 0; margin: 0; }
+.page-shell .scenario-list details:first-child { border-top: 1px solid var(--design-rule); }
+.page-shell .scenario-list summary { cursor: pointer; min-height: 3.5rem; padding: 1rem .25rem; color: var(--design-ink); font-size: clamp(1.05rem, 1.8vw, 1.3rem); font-weight: 600; line-height: 1.4; }
+.page-shell .scenario-list summary::marker { color: var(--agency-blue); font-size: .75em; }
+.page-shell .scenario-list details > div { padding: 0 .25rem 1.25rem 1.5rem; max-width: 65ch; }
+.page-shell .scenario-list details p { margin: 0; line-height: 1.75; color: hsl(var(--muted-foreground)); }
+.page-shell .scenario-list details[open] { background: var(--agency-wash); border-color: transparent; padding-inline: 1rem; border-radius: .4rem; }
+.page-shell .scenario-list summary:focus-visible { outline: 2px solid var(--agency-blue); outline-offset: 3px; }
+
+/* Field navigation replaces repeated descriptions of the same four disciplines. */
+.page-shell .service-fields { border-block: 1px solid var(--design-rule); }
+.page-shell .field-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-block: 1.5rem; }
+.page-shell .field-links a { min-width: 0; display: flex; align-items: center; padding: 1.15rem; min-height: 4.5rem; background: white; border: 1px solid var(--design-rule); border-radius: .35rem; font-size: 1rem; font-weight: 600; line-height: 1.4; color: var(--design-ink); overflow-wrap: anywhere; }
+.page-shell .field-links a:hover { background: var(--agency-wash); border-color: var(--agency-blue); }
+.page-shell .service-fields > div > p { font-size: .95rem; line-height: 1.7; color: hsl(var(--muted-foreground)); }
+.page-shell .field-links a:focus-visible, .page-shell .service-routes a:focus-visible { outline: 2px solid var(--agency-blue); outline-offset: 4px; }
+
+/* A reader chooses the contract route; one short explanation per route. */
+.page-shell .service-routes { display: grid; gap: .75rem; margin-top: 1.5rem; }
+.page-shell .service-routes a { display: grid; gap: .45rem; padding: 1.4rem; color: var(--design-ink); background: var(--agency-wash); border-radius: .4rem; }
+.page-shell .service-routes strong { font-size: 1.2rem; line-height: 1.3; letter-spacing: -.025em; }
+.page-shell .service-routes span { font-size: .95rem; line-height: 1.6; max-width: 35ch; }
+.page-shell .service-routes a:first-child { background: var(--design-ink); color: white; border-start-end-radius: 2.5rem; }
+.page-shell .service-routes a:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+
+/* Sector pages move from a clear statement to practical choices and a role index. */
+.page-shell.sector-page .sector-intro .editorial-composition { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; max-width: 66rem; }
+.page-shell.sector-page .sector-intro h2 { font-size: clamp(1.9rem, 4vw, 3.25rem); max-width: 26ch; line-height: 1.12; }
+.page-shell.sector-page .sector-intro .editorial-body { max-width: 64ch; }
+.page-shell.sector-page .sector-roles { background: var(--agency-wash); }
+.page-shell.sector-page .sector-roles .role-directory { gap: 0 2.5rem; }
+.page-shell.sector-page .sector-roles .role-directory > article { padding-block: 1.4rem; border-top: 1px solid var(--design-rule); }
+.page-shell.sector-page .sector-roles .role-directory h3 { min-height: 0; font-size: 1.2rem; }
+.page-shell.sector-page .sector-roles .role-directory p { font-size: .95rem; line-height: 1.7; margin-top: .6rem; }
+
+/* Commercial pages use an opening statement and an inset checklist, rather than
+   repeating the same heading-and-paragraph columns for every section. */
+.page-shell.commercial-page .commercial-opening .commercial-composition { grid-template-columns: minmax(0, 1fr); max-width: 64rem; gap: 1.25rem; }
+.page-shell.commercial-page .commercial-opening h2 { font-size: clamp(1.9rem, 3.8vw, 3.2rem); max-width: 27ch; line-height: 1.12; }
+.page-shell.commercial-page .commercial-opening .commercial-copy { max-width: 65ch; }
+.page-shell.commercial-page .commercial-checklist .commercial-composition { overflow: hidden; background: white; border-radius: .4rem 2.5rem .4rem .4rem; gap: 0; }
+.page-shell.commercial-page .commercial-checklist .commercial-composition > header { background: var(--design-ink); color: white; padding: clamp(1.4rem, 3vw, 2.5rem); }
+.page-shell.commercial-page .commercial-checklist .commercial-composition > header h2 { color: white; max-width: 22ch; }
+.page-shell.commercial-page .commercial-checklist .commercial-copy { padding: clamp(1.4rem, 3vw, 2.5rem); }
+.page-shell.commercial-page .commercial-checklist .commercial-copy > ul { background: transparent; border-radius: 0; padding: 0 0 0 1.1rem; }
+
+/* Function guides distinguish the task list, practice example and two audiences. */
+.function-shell .page-shell .function-practice { border: 0; background: var(--design-ink); color: white; border-radius: .4rem 2rem .4rem .4rem; }
+.function-shell .page-shell .function-practice :is(h3, p) { color: white; }
+.function-shell .page-shell .function-practice .function-kicker { color: var(--agency-sky); }
+.function-shell .page-shell .function-task-composition > ul { list-style: none; padding: 0; }
+.function-shell .page-shell .function-task-composition > ul > li { padding: .9rem 0; border-top: 1px solid var(--design-rule); }
+.function-shell .page-shell .function-audience-grid { gap: 1.5rem; }
+.function-shell .page-shell .function-audience-grid > article { border: 0; padding: 1.5rem; border-radius: .4rem; background: white; }
+.function-shell .page-shell .function-audience-grid > article:first-child { background: var(--design-ink); }
+.function-shell .page-shell .function-audience-grid > article:first-child :is(h3, p) { color: white; }
+.function-shell .page-shell .function-audience-grid > article:first-child :is(.function-kicker, .commercial-inline-link) { color: var(--agency-sky); }
+.function-shell .page-shell .function-audience-grid > article:first-child .page-action { background: var(--agency-sky); color: var(--design-ink); }
+
+@media (max-width: 767px) {
+  /* Match the text margin. The About portrait remains deliberately compact. */
+  .page-shell.about-page .agency-intro .hero-media { margin-inline: 0; }
+  .page-shell.composition-directory .agency-intro .hero-media { aspect-ratio: 2.1; max-height: 15rem; }
+  .page-shell .service-briefing .editorial-composition { background: var(--agency-wash); padding: 1.4rem; border-radius: .4rem 2.5rem .4rem .4rem; }
+  .page-shell .service-briefing .editorial-body { font-size: 1rem; }
+  .page-shell .service-briefing .section-title { font-size: 1.65rem; }
+  .page-shell .recruit-situations .scenario-composition { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 768px) {
+  .page-shell .scenario-composition, .page-shell .recruit-situations .scenario-composition { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(2rem, 5vw, 5rem); }
+  .page-shell .service-routes { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .page-shell .field-links { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .page-shell .service-briefing .editorial-composition { background: var(--agency-wash); padding: clamp(2rem, 4vw, 3.5rem); border-radius: .4rem 3rem .4rem .4rem; }
+  .page-shell.sector-page .sector-intro .editorial-body { margin-inline-start: clamp(0rem, 7vw, 7rem); }
+  .page-shell.commercial-page .commercial-opening .commercial-copy { margin-inline-start: clamp(0rem, 7vw, 7rem); }
+  .page-shell.commercial-page .commercial-checklist .commercial-composition { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .page-shell.composition-reading .hero-with-image .intro-editorial-grid { grid-template-columns: minmax(0, .65fr) minmax(0, 1.35fr); }
+  .page-shell.composition-reading .hero-with-image .hero-media { grid-column: 1; grid-row: 1; aspect-ratio: 1.25; max-height: 22rem; }
+  .page-shell.composition-reading .hero-with-image .intro-content { grid-column: 2; grid-row: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page-shell .scenario-list details[open] > div { animation: disclosure-open 180ms ease-out; }
+}

@@ -10,7 +10,7 @@ export function CommercialPage({ path }: { path: string }) {
   return <PageLayout composition="feature" className="commercial-page" label={page.label} title={page.heading} intro={page.intro} photo={page.image}
     cta={page.cta} ctaHref={vacancyContact(page.context)} secondary={{ label: 'Bespreek het telefonisch', href: 'tel:+31852128668' }}
     breadcrumbs={[page.parent]}>
-    {page.sections.map((section, index) => <Section key={section.title} tone={index % 2 ? 'plain' : 'white'}>
+    {page.sections.map((section, index) => <Section key={section.title} tone={section.points ? 'wash' : index === 0 ? 'white' : 'plain'} className={`commercial-section${index === 0 ? ' commercial-opening' : ''}${section.points ? ' commercial-checklist' : ''}`}>
       <div className={`commercial-composition${section.points ? ' commercial-with-points' : ''}`}>
         <header><h2>{section.title}</h2></header>
         <div className="commercial-copy">{section.paragraphs.map(text => <p key={text}>{text}</p>)}

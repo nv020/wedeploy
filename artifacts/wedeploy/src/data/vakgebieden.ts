@@ -5,8 +5,8 @@ export const vakgebieden = {
     intro: "Een project opstarten, de uitvoering aansturen of overzicht terugbrengen in een projectteam. We zoeken projectmanagers, projectleiders en PMO-professionals voor vaste functies en tijdelijke opdrachten.",
     heading: "De ervaring die jouw project nodig heeft",
     paragraphs: [
-      "Van een renovatie of verhuizing tot het versterken van een projectteam: we zoeken projectmanagers, projectleiders en PMO-professionals die overzicht houden en mensen verbinden.",
-      "Onze ervaring ligt onder meer in vastgoed, huisvesting en facilitaire projecten. We bemiddelen voor leidinggevende, coördinerende en ondersteunende rollen."
+      "We vragen naar de fase van het project, de besluiten die genomen moeten worden en de mensen met wie de professional gaat samenwerken.",
+      "Onze ervaring omvat projectmanagement, facilitair management en vastgoed. Die praktijkkennis nemen we ook mee naar projecten in andere werkomgevingen."
     ],
     situations: [
       ["Een project starten of overnemen", "Je zoekt iemand die de opdracht afbakent, de betrokkenen bij elkaar brengt en een werkbare planning maakt. Bij een overname kijken we ook naar bestaande afspraken, risico’s en de overdracht."],
@@ -68,8 +68,8 @@ export const vakgebieden = {
     intro: "Van het dagelijks beheren van gebouwen tot een renovatie, verhuizing of vastgoedproject. We zoeken mensen die passen bij jouw portefeuille, gebruikers en opgave. Voor vaste functies en tijdelijke opdrachten.",
     heading: "Je zoekt iemand die jouw gebouwen én de gebruikers begrijpt",
     paragraphs: [
-      "Gebouwen beheren, onderhoud organiseren of een huisvestingsproject begeleiden. We zoeken professionals voor vastgoedbeheer, property management en projecten.",
-      "Van de dagelijkse organisatie van een portefeuille tot een renovatie of verhuizing: we verbinden de personeelsvraag met passende ervaring in vastgoed en huisvesting."
+      "Een portefeuille met veel gebruikers vraagt om andere ervaring dan één groot renovatieproject. We bespreken het dagelijks beheer, de geplande veranderingen en de samenwerking met huurders of gebruikers.",
+      "Onze eigen ervaring met vastgoedbeheer, facilitair management en projectmanagement helpt om die verschillen met je te bespreken."
     ],
     situations: [
       ["Continuïteit in het beheer", "Een collega valt uit of er komen gebouwen bij. We zoeken iemand die het dagelijks beheer en de contacten met gebruikers en leveranciers kan overnemen."],

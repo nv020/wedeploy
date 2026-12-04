@@ -34,7 +34,7 @@ export function Section({ children, id, navy = false, tone = "plain", className 
 export function ClosingCTA({ title = "Laten we kennismaken", text = "Vertel ons wat je zoekt. We bespreken hoe Wedeploy kan helpen.", label = "Neem contact op", href = "/contact", portrait }: { title?: string; text?: string; label?: string; href?: string; portrait?: { src: string; alt: string; name: string; role: string } }) {
   return <section className="agency-closing"><div className="container mx-auto px-4 md:px-6"><div className={`closing-composition${portrait ? " closing-with-portrait" : ""}`}>{portrait && <figure className="closing-portrait"><div><img src={portrait.src} alt={portrait.alt} width="800" height="591" loading="lazy" /></div><figcaption>{portrait.name}<span>{portrait.role}</span></figcaption></figure>}<div><h2>{title}</h2><p><ActionText text={text} contactHref={href} /></p></div><div className="closing-actions"><ActionLink href={href}>{label}</ActionLink><ActionLink href="tel:+31852128668" secondary>Bel 085 212 8668</ActionLink></div></div></div></section>;
 }
-export function RelatedLinks() {
+export function RelatedLinks({ excludeHrefs = [] }: { excludeHrefs?: string[] } = {}) {
   const [location] = useLocation();
   const path = location.replace(/\/+$/, '') || '/';
   const functionSlugs = functionLinksByPath[path] ?? [];
@@ -49,7 +49,7 @@ export function RelatedLinks() {
     { label: "Kennisbank", href: "/kennisbank", more: "Naar de kennisbank", links: knowledgeArticles
       .filter(item => articleSlugs.includes(item.slug))
       .map(item => ({ href: `/kennisbank/${item.slug}`, title: item.title })) },
-  ].filter(group => group.links.length);
+  ].map(group => ({ ...group, links: group.links.filter(link => !excludeHrefs.includes(link.href)) })).filter(group => group.links.length);
   if (!groups.length) return null;
 
   return <Section tone="plain" className="next-reading">

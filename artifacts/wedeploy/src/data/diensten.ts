@@ -24,8 +24,7 @@ export const diensten = {
     intro: 'Extra capaciteit, tijdelijke vervanging of een collega die eerst via Wedeploy start. Bij detachering werkt de professional binnen jouw organisatie en is diegene in dienst bij Wedeploy.',
     heading: 'Het werk wacht niet tot je team weer compleet is',
     paragraphs: [
-      'Een medewerker vervangen, extra capaciteit inzetten of een team uitbreiden. Met detachering krijgt een organisatie tijdelijke versterking; de professional is in dienst bij Wedeploy.',
-      'Is een vaste baan het doel? Met detavast begint de professional via Wedeploy en kan die later overstappen naar de opdrachtgever.'
+      'Je wilt weten wie het werk kan overnemen en wanneer diegene kan starten. We zoeken iemand met de benodigde ervaring en bespreken de overdracht, begeleiding en duur van de inzet.',
     ],
     steps: [
       ['De inzet concreet maken', 'We bespreken het takenpakket, de benodigde ervaring, locatie, uren en looptijd. Ook de samenwerking met het team en de aanspreekpunten op de werkvloer horen bij het profiel.'],
@@ -41,10 +40,9 @@ export const diensten = {
   },
   interim: {
     path: '/interim-zzp', label: 'Interim & zzp-bemiddeling', title: 'Een zzp’er of interim professional inhuren',
-    intro: 'Tijdelijke ervaring nodig voor een project, vervanging of verandering? Wedeploy zoekt en spreekt interim professionals en zzp’ers voor projectmanagement, facilitair management en vastgoed. Vertel wat er moet gebeuren en wanneer je wilt starten.',
+    intro: 'Tijdelijke ervaring nodig voor een project, vervanging of verandering? Wedeploy zoekt en spreekt interim professionals en zzp’ers, onder meer in projectmanagement, facilitair management en vastgoed. Vertel wat er moet gebeuren en wanneer je wilt starten.',
     heading: 'Je zoekt ervaring die meteen van pas komt',
     paragraphs: [
-      'Een project leiden, tijdelijk een team aansturen of specialistische kennis inzetten. We verbinden organisaties met interim professionals die de nodige ervaring meebrengen.',
       'Bij een verhuizing kan het gaan om iemand die de uitvoering coördineert. Bij een verandering in de facilitaire dienstverlening om iemand die leveranciersafspraken en de organisatie van het werk verbetert. We bespreken de opgave voordat we kandidaten zoeken.',
       'Iedere professional die we voorstellen spreken we over vergelijkbare opdrachten, beschikbaarheid en tarief. Je ontvangt een toelichting op die ervaring. Daarna maak je zelf kennis en bespreek je hoe de opdracht wordt uitgevoerd.'
     ],

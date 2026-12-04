@@ -42,6 +42,6 @@ export function KnowledgeArticlePage({ slug }: { slug: string }) {
       </article>
     </div></Section>
     <Section tone="wash" className="knowledge-next"><div className="knowledge-related-heading"><h2>Verder lezen</h2><a className="action-arrow" href="/kennisbank">Naar de kennisbank</a></div><ul>{related.map(item => <li key={item.slug}><a className="action-arrow" href={`/kennisbank/${item.slug}`}>{item.title}</a></li>)}</ul></Section>
-    <RelatedLinks /><FAQ items={article.faq} showMore={false} /><ClosingCTA {...article.cta} />
+    <RelatedLinks excludeHrefs={related.map(item => `/kennisbank/${item.slug}`)} /><FAQ items={article.faq} showMore={false} /><ClosingCTA {...article.cta} />
   </PageLayout></div>;
 }
