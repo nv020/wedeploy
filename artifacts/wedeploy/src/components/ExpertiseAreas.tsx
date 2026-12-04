@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { sitePhotography } from '@/data/editorial-images';
+import { EditorialPhoto } from './EditorialPhoto';
 
 const areas = [
   { title: 'Projectmanagement', text: 'Projectmanagers, projectleiders en PMO’ers die projecten leiden of ondersteunen.', href: '/projectmanagement', photo: sitePhotography.projectplanning },
@@ -21,7 +22,7 @@ export function ExpertiseAreas() {
           {areas.map(area => <button key={area.href} type="button" aria-pressed={selected === area.href} aria-controls={`expertise-${area.href.slice(1)}`} onClick={() => setSelected(area.href)}>{area.title === 'Projectmanagement' ? <>Project<wbr />management</> : area.title}</button>)}
         </div>
         <div className="expertise-panels">{areas.map(area => <article id={`expertise-${area.href.slice(1)}`} className="expertise-panel" hidden={selected !== area.href} key={area.href}>
-          <div className="home-expertise-photo"><img src={area.photo.src} alt={area.photo.alt} width={area.photo.width} height={area.photo.height} loading="lazy" decoding="async" style={area.photo.position ? { objectPosition: area.photo.position } : undefined} /></div>
+          <div className="home-expertise-photo"><EditorialPhoto photo={area.photo} /></div>
           <div className="home-expertise-copy"><h3>{area.title}</h3><p>{area.text}</p><a className="expertise-detail-link" href={area.href}>Meer over {area.title.toLocaleLowerCase('nl-NL')}</a></div>
         </article>)}</div>
       </div>

@@ -1,11 +1,12 @@
 import { sitePhotography } from "@/data/editorial-images";
+import { EditorialPhoto } from "./EditorialPhoto";
 
 export function WaaromWedeploy() {
-  const photo = sitePhotography['persoonlijk-gesprek'];
+  const photo = sitePhotography['recruitment-gesprek'];
   return <section id="aanpak" className="practice-section"><div className="container mx-auto px-4 md:px-6">
     <div className="practice-intro grid md:grid-cols-2 gap-8">
       <div className="practice-heading"><h2 className="section-title">Een vaste collega of tijdelijke versterking?</h2>
-        <div className="practice-photo"><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" style={{ objectPosition: photo.position }} /></div>
+        <div className="practice-photo"><EditorialPhoto photo={photo} /></div>
       </div>
       <div className="practice-copy">
         <p>Met <a className="inline-action" href="/werving-selectie">werving & selectie</a> zoeken we een nieuwe collega die bij jouw organisatie in dienst komt. Heb je tijdelijk iemand nodig? Dan helpen we je met <a className="inline-action" href="/detachering">detachering</a> of een <a className="inline-action" href="/interim-zzp">interim professional</a>.</p>

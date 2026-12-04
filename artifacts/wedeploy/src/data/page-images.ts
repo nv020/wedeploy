@@ -1,9 +1,9 @@
 import { sitePhotography } from './editorial-images';
-export type PageImage = { src: string; alt: string; width: number; height: number; position?: string };
+export type PageImage = { src: string; alt: string; width: number; height: number; position?: string; mobilePosition?: string; srcSet?: string };
 
 export const pageImages: Record<string, PageImage> = {
   "Opdrachtgevers": sitePhotography["teamoverleg"],
-  "Vacatures & opdrachten": sitePhotography["officebeheer"],
+  "Vacatures & opdrachten": sitePhotography["vacature-werkplek"],
   "Projectmanagement & PMO": sitePhotography["projectplanning"],
   "Facility Management": sitePhotography["werkomgeving"],
   "Vastgoed & huisvesting": sitePhotography["vastgoedportefeuille"],
@@ -12,8 +12,8 @@ export const pageImages: Record<string, PageImage> = {
   "Ons netwerk": sitePhotography["kandidaten-kennismaken"],
   "Expertise & diensten": sitePhotography["werkplekken"],
   "Werving & selectie": sitePhotography["recruitment-gesprek"],
-  "Detachering": sitePhotography["officebeheer"],
-  "Interim & zzp-bemiddeling": sitePhotography["opdrachtvoorbereiding"],
+  "Detachering": sitePhotography["projectcoordinatie"],
+  "Interim & zzp-bemiddeling": sitePhotography["recruitment-advies"],
   "Zzp-opdrachten": sitePhotography["zelfstandig-werken"],
   "Werken in projectmanagement & PMO": sitePhotography["projectcoordinatie"],
   "Werken in Facility Management": sitePhotography["hospitality"],

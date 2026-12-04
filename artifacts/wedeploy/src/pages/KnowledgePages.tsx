@@ -1,4 +1,5 @@
 import { sitePhotography } from '@/data/editorial-images';
+import { EditorialPhoto } from '@/components/EditorialPhoto';
 import { PageLayout, Section, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
 import { knowledgeArticles, type KnowledgeSection } from '@/data/knowledge';
 import NotFound from '@/pages/not-found';
@@ -9,7 +10,7 @@ export function KnowledgeIndex() {
   return <div className="knowledge-shell"><PageLayout composition="directory" label="Kennisbank" title="Goed om te weten" intro="Een bureau kiezen, een lastige vacature invullen of een facilitair manager werven. Lees onze artikelen voor opdrachtgevers. Ook vind je hier uitleg over detachering en zelfstandig werken." photo={sitePhotography.kennisbank}>
     <Section id="artikelen" tone="white"><div className="knowledge-index-heading"><h2>Onze artikelen</h2><p>Over werving, selectie en werken via Wedeploy.</p></div>
       <div className="knowledge-index-list">{knowledgeArticles.map(article => <article key={article.slug}>
-        <img src={article.image.src} alt="" width={1100} height={800} loading="lazy" decoding="async" style={article.image.position ? { objectPosition: article.image.position } : undefined} />
+        <EditorialPhoto photo={article.image} decorative sizes="(min-width: 768px) 32vw, calc(100vw - 2rem)" />
         <div><p className="knowledge-audience">{article.audience}</p><h3><a href={`/kennisbank/${article.slug}`}>{article.title}</a></h3><p>{article.description}</p><a className="action-arrow" href={`/kennisbank/${article.slug}`}>Lees de uitleg<span className="sr-only">: {article.title}</span></a></div>
       </article>)}</div>
     </Section><section className="function-related"><div className="container mx-auto px-4 md:px-6"><div className="function-related-heading"><h2>Meer over het werk zelf</h2><a className="action-arrow" href="/functies">Bekijk alle functies</a></div><p>Wat doet een facilitair manager, PMO’er of projectmanager? Lees over de werkzaamheden en de ervaring die erbij past.</p><ul><li><a className="action-arrow" href="/functies/facilitair-manager">Facilitair manager</a></li><li><a className="action-arrow" href="/functies/pmo">PMO’er</a></li><li><a className="action-arrow" href="/functies/projectmanager">Projectmanager</a></li></ul></div></section><ClosingCTA title="Wat wil je bespreken?" text="Een vraag over jouw volgende stap of over versterking van jouw team? We denken graag met je mee." />

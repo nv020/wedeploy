@@ -87,3 +87,9 @@
 @media (prefers-reduced-motion: no-preference) {
   .page-shell .scenario-list details[open] > div { animation: disclosure-open 180ms ease-out; }
 }
+
+/* Preserve the subject when a wide mobile frame crops a taller source image. */
+img.editorial-photo { object-position: var(--photo-position, 50% 50%); }
+@media (max-width: 767px) {
+  img.editorial-photo { object-position: var(--photo-mobile-position, var(--photo-position, 50% 50%)); }
+}

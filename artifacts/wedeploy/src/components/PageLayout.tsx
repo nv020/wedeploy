@@ -1,4 +1,5 @@
 import { ActionText } from "./ActionText";
+import { EditorialPhoto } from "./EditorialPhoto";
 import type { ReactNode } from "react";
 import { Header } from "./Header";
 import { Footer } from "./Footer";
@@ -21,7 +22,7 @@ export function PageLayout({ label, title, intro, children, cta, ctaHref = "/con
         <nav aria-label="Broodkruimel" className="intro-breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>{breadcrumbs.map(crumb => <span key={crumb.href}><a href={crumb.href}>{crumb.label}</a><span aria-hidden="true">/</span></span>)}<span aria-current="page">{label}</span></nav>
         <div className="intro-editorial-grid">
           <div className="intro-content"><h1 className="page-title">{title}</h1><p className="intro-description"><ActionText text={intro} contactHref={ctaHref} /></p>{cta && <div className="intro-actions"><ActionLink href={ctaHref}>{cta}</ActionLink>{secondary && <ActionLink href={secondary.href} secondary>{secondary.label}</ActionLink>}</div>}</div>
-          {photo && <div className="hero-media"><img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} fetchPriority="high" decoding="async" style={photo.position ? {objectPosition:photo.position} : undefined} /></div>}
+          {photo && <div className="hero-media"><EditorialPhoto photo={photo} priority /></div>}
         </div>
       </div>
     </section>

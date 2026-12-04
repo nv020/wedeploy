@@ -3,45 +3,52 @@ import type { PageImage } from './page-images';
 // Reviewed editorial stock photos; illustrative, not Wedeploy employees or premises.
 export const sitePhotography: Record<string, PageImage> = {
   "recruitment-gesprek": {
-    "src": "/images/editorial/recruitment-gesprek-20261202.webp",
-    "alt": "Twee professionals bespreken een functie aan een bureau in een lichte kantoorruimte",
+    "src": "/images/editorial/recruitment-gesprek-20261204.webp",
+    "alt": "Twee professionals bespreken een functie aan een lichte vergadertafel",
     "width": 1400,
     "height": 1000,
-    "position": "50% 35%"
+    "position": "50% 40%",
+    "mobilePosition": "50% 32%",
+    "srcSet": "/images/editorial/recruitment-gesprek-20261204-800.webp 800w, /images/editorial/recruitment-gesprek-20261204.webp 1400w"
   },
   "recruitment-advies": {
-    "src": "/images/editorial/recruitment-advies-20261202.webp",
-    "alt": "Twee professionals bespreken documenten aan een tafel bij grote ramen",
+    "src": "/images/editorial/recruitment-advies-20261204.webp",
+    "alt": "Twee collega’s overleggen met een laptop in een lichte gedeelde werkruimte",
     "width": 1400,
     "height": 1000,
-    "position": "50% 35%"
+    "position": "50% 45%",
+    "mobilePosition": "50% 45%",
+    "srcSet": "/images/editorial/recruitment-advies-20261204-800.webp 800w, /images/editorial/recruitment-advies-20261204.webp 1400w"
   },
   "persoonlijk-gesprek": {
     "src": "/images/editorial/persoonlijk-gesprek-20261202.webp",
     "alt": "Een adviseur luistert naar een gesprekspartner aan een bureau met een laptop",
     "width": 1400,
-    "height": 1000,
-    "position": "50% 30%"
+    "height": 1000
   },
   "kandidaten-kennismaken": {
     "src": "/images/editorial/kandidaten-kennismaken-20261202.webp",
     "alt": "Twee professionals maken kennis in een moderne kantoorruimte",
     "width": 1400,
-    "height": 1000,
-    "position": "50% 30%"
+    "height": 1000
   },
   "teamoverleg": {
-    "src": "/images/editorial/teamoverleg-20261202.webp",
-    "alt": "Een team overlegt met laptops en documenten aan een vergadertafel",
+    "src": "/images/editorial/teamoverleg-20261204.webp",
+    "alt": "Drie collega’s overleggen aan een tafel in een lichte kantoorruimte",
     "width": 1400,
     "height": 1000,
-    "position": "50% 40%"
+    "position": "50% 45%",
+    "mobilePosition": "50% 40%",
+    "srcSet": "/images/editorial/teamoverleg-20261204-800.webp 800w, /images/editorial/teamoverleg-20261204.webp 1400w"
   },
   "projectplanning": {
-    "src": "/images/editorial/projectplanning-20261202.webp",
-    "alt": "Twee projectprofessionals bekijken plannen aan een ruime werktafel",
+    "src": "/images/editorial/projectplanning-20261204.webp",
+    "alt": "Een projectteam bespreekt de planning en notities op een whiteboard",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 40%",
+    "mobilePosition": "50% 35%",
+    "srcSet": "/images/editorial/projectplanning-20261204-800.webp 800w, /images/editorial/projectplanning-20261204.webp 1400w"
   },
   "projectuitvoering": {
     "src": "/images/editorial/projectuitvoering-20261202.webp",
@@ -53,52 +60,70 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/projectcoordinatie-20261202.webp",
     "alt": "Collega’s bespreken de voortgang van het werk rond een laptop",
     "width": 1400,
-    "height": 1000,
-    "position": "50% 35%"
+    "height": 1000
   },
   "projectbewaking": {
-    "src": "/images/editorial/projectbewaking-20261202.webp",
-    "alt": "Een medewerker werkt met een planning en procesoverzicht op een bord",
+    "src": "/images/editorial/projectbewaking-20261204.webp",
+    "alt": "Een professional werkt aan een projectplanning op een laptop",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/projectbewaking-20261204-800.webp 800w, /images/editorial/projectbewaking-20261204.webp 1400w"
   },
   "procesanalyse": {
-    "src": "/images/editorial/procesanalyse-20261202.webp",
-    "alt": "Twee mensen werken een proces uit op een whiteboard",
+    "src": "/images/editorial/procesanalyse-20261204.webp",
+    "alt": "Collega’s bespreken een procesoverzicht op een whiteboard",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 35%",
+    "mobilePosition": "50% 30%",
+    "srcSet": "/images/editorial/procesanalyse-20261204-800.webp 800w, /images/editorial/procesanalyse-20261204.webp 1400w"
   },
   "veranderleiding": {
-    "src": "/images/editorial/veranderleiding-20261202.webp",
-    "alt": "Een leidinggevende bespreekt plannen met collega’s in een lichte vergaderruimte",
+    "src": "/images/editorial/veranderleiding-20261204.webp",
+    "alt": "Een collega bespreekt het werk met twee teamleden bij hun laptops",
     "width": 1400,
     "height": 1000,
-    "position": "50% 30%"
+    "position": "50% 40%",
+    "mobilePosition": "50% 30%",
+    "srcSet": "/images/editorial/veranderleiding-20261204-800.webp 800w, /images/editorial/veranderleiding-20261204.webp 1400w"
   },
   "facilitair-management": {
-    "src": "/images/editorial/facilitair-management-20261202.webp",
-    "alt": "Twee professionals bespreken de werkzaamheden in een moderne kantooromgeving",
+    "src": "/images/editorial/facilitair-management-20261204.webp",
+    "alt": "Een lichte centrale ontvangst- en verblijfsruimte met groen en zitplekken",
     "width": 1400,
     "height": 1000,
-    "position": "50% 35%"
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/facilitair-management-20261204-800.webp 800w, /images/editorial/facilitair-management-20261204.webp 1400w"
   },
   "werkplekken": {
-    "src": "/images/editorial/werkplekken-20261202.webp",
-    "alt": "Professionals werken aan gedeelde werkplekken in een lichte kantoorruimte",
+    "src": "/images/editorial/werkplekken-20261204.webp",
+    "alt": "Moderne ingerichte werkplekken met beeldschermen en een groene wand",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/werkplekken-20261204-800.webp 800w, /images/editorial/werkplekken-20261204.webp 1400w"
   },
   "werkomgeving": {
-    "src": "/images/editorial/werkomgeving-20261202.webp",
-    "alt": "Een ingerichte kantoorvloer met medewerkers, werkplekken en overlegplekken",
+    "src": "/images/editorial/werkomgeving-20261204.webp",
+    "alt": "Een eigentijdse gedeelde werkomgeving met werktafels en een ontmoetingsplek",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/werkomgeving-20261204-800.webp 800w, /images/editorial/werkomgeving-20261204.webp 1400w"
   },
   "kantoorlocaties": {
-    "src": "/images/editorial/kantoorlocaties-20261202.webp",
-    "alt": "Lichte kantoorruimte met grote ramen, werkplekken en een glazen scheidingswand",
+    "src": "/images/editorial/kantoorlocaties-20261204.webp",
+    "alt": "Een lichte kantoorruimte met houten afwerking, werkplekken en een glazen wand",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/kantoorlocaties-20261204-800.webp 800w, /images/editorial/kantoorlocaties-20261204.webp 1400w"
   },
   "gebouwinstallaties": {
     "src": "/images/editorial/gebouwinstallaties-20261202.webp",
@@ -113,41 +138,55 @@ export const sitePhotography: Record<string, PageImage> = {
     "height": 1000
   },
   "gebouwbeheer": {
-    "src": "/images/editorial/gebouwbeheer-20261202.webp",
-    "alt": "Moderne glazen kantoorgevel aan het Oosterdok in Amsterdam",
+    "src": "/images/editorial/gebouwbeheer-20261204.webp",
+    "alt": "Eigentijdse kantoorgevels met glas en baksteen in Amsterdam",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/gebouwbeheer-20261204-800.webp 800w, /images/editorial/gebouwbeheer-20261204.webp 1400w"
   },
   "vastgoedportefeuille": {
-    "src": "/images/editorial/vastgoedportefeuille-20261202.webp",
-    "alt": "Een modern stedelijk gebouw met grote ramen en verschillende bouwlagen",
+    "src": "/images/editorial/vastgoedportefeuille-20261204.webp",
+    "alt": "Een modern glazen kantoorgebouw met groen aan de Amsterdamse Zuidas",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/vastgoedportefeuille-20261204-800.webp 800w, /images/editorial/vastgoedportefeuille-20261204.webp 1400w"
   },
   "vastgoedstrategie": {
-    "src": "/images/editorial/vastgoedstrategie-20261202.webp",
-    "alt": "De moderne torens van De Rotterdam tegen een heldere lucht",
+    "src": "/images/editorial/vastgoedstrategie-20261204.webp",
+    "alt": "Moderne kantoortorens aan de Amsterdamse Zuidas in daglicht",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 45%",
+    "mobilePosition": "50% 40%",
+    "srcSet": "/images/editorial/vastgoedstrategie-20261204-800.webp 800w, /images/editorial/vastgoedstrategie-20261204.webp 1400w"
   },
   "ontvangst": {
-    "src": "/images/editorial/ontvangst-20261202.webp",
-    "alt": "Een ontvangstbalie met planten en een computer in een lichte entree",
+    "src": "/images/editorial/ontvangst-20261204.webp",
+    "alt": "Een lichte kantoorontvangst met een balie, telefoon en zitplekken",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/ontvangst-20261204-800.webp 800w, /images/editorial/ontvangst-20261204.webp 1400w"
   },
   "hospitality": {
-    "src": "/images/editorial/hospitality-20261202.webp",
-    "alt": "Een gedeelde werkomgeving met zitplekken, werktafels en medewerkers",
+    "src": "/images/editorial/hospitality-20261204.webp",
+    "alt": "Een moderne ontmoetings- en lunchruimte met tafels en een koffiebar",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/hospitality-20261204-800.webp 800w, /images/editorial/hospitality-20261204.webp 1400w"
   },
   "administratie": {
     "src": "/images/editorial/administratie-20261202.webp",
     "alt": "Een medewerker verwerkt informatie achter een laptop op kantoor",
     "width": 1400,
-    "height": 1000,
-    "position": "50% 40%"
+    "height": 1000
   },
   "managementondersteuning": {
     "src": "/images/editorial/managementondersteuning-20261202.webp",
@@ -156,11 +195,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "height": 1000
   },
   "officebeheer": {
-    "src": "/images/editorial/officebeheer-20261202.webp",
-    "alt": "Medewerkers werken aan hun bureaus in een kleinschalige kantoorruimte",
+    "src": "/images/editorial/officebeheer-20261204.webp",
+    "alt": "Een eigentijdse kantoorvloer met ingerichte werkplekken en planten",
     "width": 1400,
     "height": 1000,
-    "position": "50% 40%"
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/officebeheer-20261204-800.webp 800w, /images/editorial/officebeheer-20261204.webp 1400w"
   },
   "financiele-administratie": {
     "src": "/images/editorial/financiele-administratie-20261202.webp",
@@ -190,14 +231,16 @@ export const sitePhotography: Record<string, PageImage> = {
     "src": "/images/editorial/zelfstandig-werken-20261202.webp",
     "alt": "Een professional werkt aan een laptop en voert een telefoongesprek",
     "width": 1400,
-    "height": 1000,
-    "position": "50% 35%"
+    "height": 1000
   },
   "vacature-werkplek": {
-    "src": "/images/editorial/vacature-werkplek-20261202.webp",
-    "alt": "Een lege bureaustoel bij een lichte werkplek met planten",
+    "src": "/images/editorial/vacature-werkplek-20261204.webp",
+    "alt": "Een lichte werkplek bij het raam met een laptop en planten",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/vacature-werkplek-20261204-800.webp 800w, /images/editorial/vacature-werkplek-20261204.webp 1400w"
   },
   "kennisbank": {
     "src": "/images/editorial/kennisbank-20261202.webp",
@@ -224,9 +267,12 @@ export const sitePhotography: Record<string, PageImage> = {
     "height": 1000
   },
   "agendabeheer": {
-    "src": "/images/editorial/agendabeheer-20261202.webp",
-    "alt": "Een medewerker neemt documenten door bij een moderne ontvangst- en werkplek",
+    "src": "/images/editorial/agendabeheer-20261204.webp",
+    "alt": "Een medewerker werkt geconcentreerd aan een laptop op een rustig bureau",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 45%",
+    "mobilePosition": "50% 40%",
+    "srcSet": "/images/editorial/agendabeheer-20261204-800.webp 800w, /images/editorial/agendabeheer-20261204.webp 1400w"
   }
 };
