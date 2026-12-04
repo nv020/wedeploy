@@ -246,6 +246,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   onSubmit={handleSubmit}
                   className="contact-form flex flex-col gap-4"
                 >
+                  {readQuery && requestContext && <p className="text-sm text-primary leading-relaxed">Onderwerp: <strong>{requestContext}</strong></p>}
                   {/* Honeypot */}
                   <input type="text" name="_gotcha" tabIndex={-1} aria-hidden="true" autoComplete="off" style={{ display: "none" }} />
                   <input type="hidden" name="type" value={role} />
