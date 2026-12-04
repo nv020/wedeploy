@@ -33,7 +33,7 @@ export function ProfessionalPreview() {
 
   return <section className="network-preview py-14 md:py-20 bg-white" id="professionals">
     <div className="container mx-auto px-4 md:px-6">
-      <div className="mb-8">
+      <div className="network-preview-heading mb-8">
         <p className="eyebrow">Ons netwerk</p>
         <h2 className="section-title">Maak kennis met onze professionals.</h2>
         <p className="text-muted-foreground mt-4 max-w-xl leading-relaxed"><ActionText text="Bekijk profielen van professionals die we begeleiden en functies waarvoor we op aanvraag zoeken." /></p>

@@ -3,6 +3,7 @@ import { hiringPages, vacancyContact } from '@/data/hiring';
 import { diensten } from '@/data/diensten';
 import { PageLayout, Section, ActionLink, ClosingCTA, FAQ, RelatedLinks } from '@/components/PageLayout';
 import { SearchAgreements } from '@/components/HiringSections';
+import { ScrollSequence } from '@/components/ScrollSequence';
 import NotFound from './not-found';
 
 type HiringSpecialty = (typeof hiringPages)[number];
@@ -95,7 +96,7 @@ export function HiringLanding() {
     </Section>
     <Section navy className="recruit-process">
       <p className="eyebrow">Van eerste gesprek tot start</p><h2>Zo pakken we de zoektocht aan</h2>
-      <ol>{page.steps.map(([title, body], i) => <li key={title}><span className="recruit-number" aria-hidden="true">0{i + 1}</span><h3>{title}</h3><p>{body}</p></li>)}</ol>
+      <ScrollSequence label="Zo pakken we de zoektocht aan">{page.steps.map(([title, body], i) => <li key={title}><span className="recruit-number" aria-hidden="true">0{i + 1}</span><h3>{title}</h3><p>{body}</p></li>)}</ScrollSequence>
       <details><summary>{page.decisionTitle}</summary><p>{page.decision}</p><p>{page.agreements}</p></details>
     </Section>
     <SearchAgreements />

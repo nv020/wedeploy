@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { ActionLink, Section } from "./PageLayout";
+import { ScrollSequence } from "./ScrollSequence";
 
 export function DirectoryItem({ title, description, href, label }: {
   title: string; description: string; href: string; label: string;
@@ -23,12 +24,13 @@ export function NumberedSection({ eyebrow, title, items, children, layout = "row
   eyebrow: string; title: string; items: { id?: string; title: string; body: ReactNode }[];
   children?: ReactNode; layout?: "rows" | "steps"; tone?: SectionTone;
 }) {
+  const steps = items.map((item, index) => <li id={item.id} key={item.id ?? item.title}>
+    <span className="section-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+    <div><h3>{item.title}</h3><div className="numbered-copy">{item.body}</div></div>
+  </li>);
   return <Section tone={tone}><div className={`numbered-composition numbered-${layout}`}>
     <header><p className="eyebrow">{eyebrow}</p><h2 className="section-title">{title}</h2></header>
-    <div><ol className="numbered-list">{items.map((item, index) => <li id={item.id} key={item.id ?? item.title}>
-      <span className="section-index" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
-      <div><h3>{item.title}</h3><div className="numbered-copy">{item.body}</div></div>
-    </li>)}</ol>{children && <div className="numbered-after">{children}</div>}</div>
+    <div>{layout === 'steps' ? <ScrollSequence label={title} listClassName="numbered-list">{steps}</ScrollSequence> : <ol className="numbered-list">{steps}</ol>}{children && <div className="numbered-after">{children}</div>}</div>
   </div></Section>;
 }
 

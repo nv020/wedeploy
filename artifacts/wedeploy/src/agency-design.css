@@ -1,0 +1,150 @@
+/* Agency rhythm: real work, clear choices and movement that follows an action.
+   The homepage header and hero intentionally have no selectors here. */
+:root { --agency-sky: #83caff; --agency-wash: #eaf3fb; --agency-blue: #1375b5; }
+
+/* A conversation, followed by two distinct routes. */
+.home-shell .practice-section { background: white; }
+.home-shell .practice-intro { align-items: center; gap: 2rem clamp(2rem, 6vw, 6rem); }
+.practice-heading { min-width: 0; }
+.home-shell .practice-heading .section-title { font-size: clamp(2rem, 3.7vw, 3.3rem); line-height: 1.1; letter-spacing: -.045em; }
+.practice-photo { width: 82%; margin: 1.75rem 0 0 auto; aspect-ratio: 1.7; overflow: hidden; border-radius: .4rem 3.5rem .4rem .4rem; }
+.practice-photo img { width: 100%; height: 100%; object-fit: cover; }
+.practice-background { border-bottom: 1px solid hsl(var(--primary) / .16); margin-top: 1.25rem; padding-bottom: .75rem; }
+.practice-background summary { cursor: pointer; min-height: 44px; padding-block: .6rem; font-weight: 600; color: hsl(var(--primary)); }
+.practice-background p { margin-block: .5rem; }
+.home-shell .audience-routes { border: 0; gap: 1rem; }
+.home-shell .audience-routes article { padding: clamp(1.35rem, 3vw, 2rem); background: var(--agency-wash); border: 0; border-radius: .5rem; }
+.home-shell .audience-routes article:first-child { background: hsl(var(--primary)); border-radius: .5rem 2.5rem .5rem .5rem; color: white; }
+.home-shell .audience-routes article:first-child :is(h3, .route-caption, h3 + p) { color: white; }
+.home-shell .audience-routes article:first-child > a { color: var(--agency-sky); }
+.home-shell .audience-routes h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); line-height: 1.15; }
+.home-shell .audience-routes .route-caption { text-transform: none; letter-spacing: 0; font-size: .875rem; }
+
+/* The four fields share one stage; people choose which work they want to see. */
+.home-shell .home-expertise { padding-block: clamp(3rem, 7vw, 6rem); }
+.expertise-explorer { display: grid; gap: 1.5rem; }
+.expertise-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+.expertise-choices button { min-width: 0; min-height: 3.6rem; border: 1px solid rgb(255 255 255 / .35); border-radius: .35rem; padding: .8rem; color: white; text-align: left; font-size: .95rem; line-height: 1.3; font-weight: 550; transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease; }
+.expertise-choices button[aria-pressed="true"] { background: var(--agency-sky); color: hsl(var(--primary)); border-color: var(--agency-sky); }
+.expertise-choices button:hover:not([aria-pressed="true"]) { background: rgb(255 255 255 / .1); }
+.expertise-choices button:focus-visible, .expertise-detail-link:focus-visible { outline: 2px solid white; outline-offset: 4px; }
+.expertise-panels { min-width: 0; }
+.expertise-panel { display: grid; }
+.expertise-panel[hidden] { display: none; }
+.expertise-panel .home-expertise-photo { aspect-ratio: 1.65; border-radius: .4rem 3rem .4rem .4rem; }
+.expertise-panel .home-expertise-copy h3 { font-size: clamp(1.5rem, 3vw, 2.5rem); letter-spacing: -.035em; }
+.expertise-detail-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--agency-sky); text-decoration: underline; text-underline-offset: .25em; font-weight: 600; margin-top: .5rem; }
+
+/* A lighter band and visible next profile make the network feel browsable. */
+.home-shell .network-preview { background: var(--agency-wash); }
+.network-preview-heading .eyebrow { text-transform: none; letter-spacing: 0; color: var(--agency-blue); font-size: .875rem; }
+.network-preview-heading .section-title { max-width: 19ch; font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.1; letter-spacing: -.045em; }
+.home-shell .home-profile-track .role-directory.available-directory > .available-profile { box-shadow: none; border-color: hsl(var(--primary) / .13); border-top: 3px solid var(--agency-blue); }
+.home-shell .home-profile-track .available-profile h3 { font-size: clamp(1.2rem, 1.7vw, 1.5rem); letter-spacing: -.025em; }
+.home-shell .vacancy-preview .open-application { background: rgb(255 255 255 / .065); padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid rgb(255 255 255 / .2); border-radius: .5rem; }
+.home-shell .vacancy-preview .eyebrow { text-transform: none; letter-spacing: 0; color: var(--agency-sky); font-size: .875rem; }
+
+/* Interior templates keep their order, with different visual roles for each section. */
+.page-shell .agency-intro .hero-media { position: relative; }
+.page-shell .agency-section :is(.editorial-composition, .numbered-composition, .commercial-composition, .recruit-split) { min-width: 0; }
+.page-shell .agency-section :is(.editorial-composition, .numbered-composition, .commercial-composition, .recruit-split) > div { min-width: 0; }
+.page-shell .statement-composition { align-items: center; }
+.page-shell .statement-composition > header { border: 0; padding: 0; }
+.page-shell .statement-composition h2 { font-size: clamp(2rem, 4.2vw, 3.75rem); line-height: 1.08; letter-spacing: -.045em; }
+.page-shell .statement-body { border-inline-start: 3px solid var(--agency-blue); padding-inline-start: clamp(1rem, 3vw, 2rem); }
+.page-shell .statement-dark .statement-body { border-color: var(--agency-sky); }
+.page-shell :is(.editorial-composition, .numbered-composition, .statement-composition) .eyebrow { text-transform: none; letter-spacing: 0; font-size: .875rem; }
+.page-shell .commercial-with-points .commercial-copy > ul { background: var(--agency-wash); padding: 1.25rem 1.25rem 1.25rem 2.5rem; border-radius: .4rem 2rem .4rem .4rem; }
+.page-shell .commercial-with-points .commercial-copy li { padding-block: .35rem; }
+.page-shell .numbered-rows .numbered-list > li { position: relative; border: 0; padding-block: 0 2rem; }
+.page-shell .numbered-rows .numbered-list > li:last-child { padding-bottom: 0; }
+.page-shell .numbered-rows .section-index { font-size: .875rem; line-height: 2.25rem; width: 2.25rem; height: 2.25rem; text-align: center; background: var(--agency-wash); color: hsl(var(--primary)); border-radius: 50%; z-index: 1; }
+.page-shell .numbered-rows .numbered-list > li:not(:last-child)::before { content: ''; position: absolute; width: 1px; background: #bdd9ee; top: 2.25rem; bottom: 0; left: 1.125rem; }
+.page-shell .numbered-rows .numbered-list > li { grid-template-columns: 2.25rem minmax(0, 1fr); }
+.page-shell .recruit-selection .recruit-split { background: white; border-radius: .4rem 2.5rem .4rem .4rem; padding: clamp(1.25rem, 4vw, 3rem); }
+.page-shell .recruit-selection li:first-child { border-top: 0; }
+.page-shell .recruit-directory a { transition: background-color 160ms ease; }
+.page-shell .recruit-directory a:hover { background: #dcedf9; }
+.page-shell .agency-closing { background: var(--agency-sky); }
+.page-shell .closing-composition:not(.closing-with-portrait) { border: 0; padding: 0; }
+.page-shell .closing-composition h2 { font-size: clamp(1.8rem, 3.5vw, 3rem); line-height: 1.1; letter-spacing: -.04em; }
+.page-shell .closing-composition p, .page-shell .closing-actions .secondary-action { color: hsl(var(--primary)); }
+
+/* A native horizontal sequence on small screens; a complete overview on desktop. */
+.sequence-track { min-width: 0; max-width: 100%; }
+.sequence-track, .home-profile-track { scrollbar-width: thin; scrollbar-color: #83caff70 transparent; }
+.sequence-track::-webkit-scrollbar, .home-profile-track::-webkit-scrollbar { height: 5px; }
+.sequence-track::-webkit-scrollbar-track, .home-profile-track::-webkit-scrollbar-track { background: transparent; }
+.sequence-track::-webkit-scrollbar-thumb, .home-profile-track::-webkit-scrollbar-thumb { background: #83caff70; border-radius: 1rem; }
+.sequence-navigation { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-top: .75rem; }
+.sequence-navigation[hidden] { display: none; }
+.sequence-navigation p { font-size: .875rem; }
+.sequence-navigation > div { display: flex; gap: .5rem; }
+.sequence-navigation button { border: 1px solid currentColor; border-radius: 2rem; padding: .55rem .85rem; min-height: 44px; font-size: .875rem; }
+.sequence-navigation button:disabled { opacity: .4; }
+.sequence-track:focus-visible, .sequence-navigation button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.page-shell .section-navy .sequence-navigation p { color: rgb(255 255 255 / .8); }
+
+/* Compact editorial images break up the knowledge index, without adding copy. */
+.page-shell .knowledge-index-list > article:not(:first-child) { grid-template-columns: minmax(4.5rem, .3fr) minmax(0, 1fr); gap: 1rem; }
+.page-shell .knowledge-index-list > article:not(:first-child) img { aspect-ratio: 1; border-radius: .35rem; }
+.page-shell .knowledge-index-list > article:not(:first-child) h3 { font-size: clamp(1.1rem, 2vw, 1.4rem); }
+.page-shell .knowledge-index-list .knowledge-audience { font-size: .875rem; }
+.page-shell .knowledge-index-list h3 a { margin: 0; font: inherit; color: hsl(var(--primary)); }
+.page-shell .knowledge-index-list article:first-child { padding: 0 0 1.5rem; border-top: 0; background: var(--agency-wash); border-radius: .5rem 2.5rem .5rem .5rem; overflow: hidden; }
+.page-shell .knowledge-index-list article:first-child > div { padding-inline: 1.25rem; }
+.page-shell .knowledge-index-list article:first-child img { border-radius: 0; max-height: 22rem; }
+.page-shell .knowledge-index-list article:first-child h3 { font-size: clamp(1.35rem, 2.4vw, 2rem); line-height: 1.25; }
+
+/* Only images enter on load. Content never waits for a scroll animation. */
+@keyframes agency-image-enter { from { clip-path: inset(0 10% 0 0); transform: translateX(10px); } to { clip-path: inset(0); transform: translateX(0); } }
+@keyframes expertise-change { from { opacity: .5; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes disclosure-open { from { opacity: .55; } to { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  .page-shell .agency-intro .hero-media { animation: agency-image-enter 600ms cubic-bezier(.2,.7,.2,1) both; }
+  .expertise-panel:not([hidden]) { animation: expertise-change 240ms ease-out both; }
+  :is(.page-shell, .home-shell) :is(.faq-item, .profile-details, .practice-background)[open] > :not(summary) { animation: disclosure-open 180ms ease-out; }
+  .faq-item summary::after { transition: transform 180ms ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .expertise-choices button, .page-shell .recruit-directory a { transition: none; }
+  .sequence-track, .home-profile-track { scroll-behavior: auto; }
+}
+@media (max-width: 767px) {
+  .home-shell .practice-intro { gap: 1.75rem; }
+  .practice-photo { max-height: 13rem; }
+  .home-shell .audience-routes article { padding: 1.4rem; }
+  .home-shell .audience-routes article > a { margin-top: .5rem; }
+  .home-shell .home-profile-track .role-directory.available-directory { grid-auto-columns: min(86%, 22rem); gap: .85rem; }
+  .home-shell .network-preview .home-profile-track { margin-inline-end: -1rem; padding-inline-end: 1rem; }
+  .page-shell.composition-feature:not(.about-page) .hero-media { width: 94%; margin-inline-start: auto; aspect-ratio: 1.65; max-height: 18rem; border-radius: .35rem 3rem .35rem .35rem; }
+  .page-shell.composition-directory .hero-media { width: 74%; margin-inline-start: auto; aspect-ratio: 1.5; border-radius: .35rem .35rem 2.5rem .35rem; }
+  .page-shell.composition-reading .hero-media { width: 100%; aspect-ratio: 2.2; border-radius: .35rem; }
+  .page-shell .numbered-rows .numbered-list > li { column-gap: .85rem; }
+  .sequence-track { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: .25rem .1rem .75rem; }
+  .page-shell .sequence-track > ol { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 86%; gap: 1rem; }
+  .page-shell .sequence-track > ol > li { display: block; min-width: 0; scroll-snap-align: start; padding: 1.25rem; background: var(--agency-wash); color: hsl(var(--primary)); border: 0; border-radius: .5rem; }
+  .page-shell .sequence-track > ol > li > div { display: block; }
+  .page-shell .sequence-track .numbered-copy { margin-top: .75rem; }
+  .page-shell .sequence-track .section-index { display: block; font-size: 1.65rem; line-height: 1; margin-bottom: 1.5rem; }
+  .page-shell .recruit-process .sequence-track > ol > li { background: #284565; color: white; }
+  .page-shell .recruit-process .sequence-track .recruit-number { display: block; font-size: 1.65rem; margin-bottom: 1.5rem; }
+  .page-shell .knowledge-index-list > article:not(:first-child) img { margin-top: .4rem; }
+  .page-shell .knowledge-index-list > article:not(:first-child) h3 + p { font-size: .925rem; line-height: 1.6; }
+}
+@media (min-width: 768px) {
+  .home-shell .practice-intro { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); }
+  .practice-photo { margin-inline: 0; width: 88%; }
+  .expertise-explorer { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; gap: 2.5rem clamp(2rem, 5vw, 5rem); }
+  .expertise-choices { grid-column: 2; grid-row: 1; grid-template-columns: 1fr; gap: .75rem; }
+  .expertise-choices button { font-size: clamp(1.1rem, 1.8vw, 1.5rem); padding: 1.1rem 1.25rem; }
+  .expertise-panels { grid-column: 1; grid-row: 1; }
+  .expertise-panel .home-expertise-photo { aspect-ratio: 1.5; border-top-right-radius: 4rem; }
+  .network-preview-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3rem; align-items: end; }
+  .network-preview-heading .eyebrow { grid-column: 1 / -1; }
+  .page-shell .knowledge-index-list > article:not(:first-child) { grid-template-columns: minmax(0, .4fr) minmax(0, 1fr); gap: 2rem; }
+  .page-shell .knowledge-index-list > article:not(:first-child) img { aspect-ratio: 1.5; }
+  .page-shell .knowledge-index-list article:first-child { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 2rem; padding: 0; }
+  .page-shell .knowledge-index-list article:first-child img { height: 100%; min-height: 20rem; }
+  .page-shell .knowledge-index-list article:first-child > div { padding: 2rem 2rem 2rem 0; }
+}
