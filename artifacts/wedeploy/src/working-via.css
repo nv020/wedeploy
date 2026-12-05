@@ -4,25 +4,32 @@
 .work-page-links { background: var(--agency-wash); }
 .work-page-links > div { display: flex; flex-wrap: wrap; column-gap: 1.75rem; row-gap: .25rem; padding-block: .8rem; }
 .work-page-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9375rem; font-weight: 600; text-decoration: underline; text-underline-offset: .3em; }
-.work-employer, .work-practical { display: grid; gap: 2rem; }
-.work-employer h2, .work-practical h2 { max-width: 24ch; }
-.work-employer p, .work-practical header p { margin-top: 1.25rem; max-width: 60ch; line-height: 1.8; }
-.work-responsibilities > div { padding: 1.25rem 0; border-top: 1px solid hsl(var(--primary) / .16); }
-.work-responsibilities dt, .work-terms dt, .work-practical dt { font-weight: 650; font-size: 1.125rem; line-height: 1.4; }
-.work-responsibilities dd, .work-terms dd, .work-practical dd { margin-top: .65rem; line-height: 1.75; }
+.work-routes { display: grid; gap: 1.5rem 2rem; margin-top: 2rem; }
+.work-routes article { border-top: 2px solid var(--agency-blue); padding-top: 1.25rem; min-width: 0; }
+.work-routes h3 { font-size: 1.25rem; font-weight: 650; line-height: 1.4; }
+.work-routes p { margin-top: .8rem; line-height: 1.75; }
+.work-routes .work-contract-party { font-weight: 600; }
+.work-routes a { display: inline-flex; align-items: center; min-height: 44px; margin-top: .5rem; }
+.work-practical { display: grid; gap: 2rem; }
+.work-practical h2 { max-width: 24ch; }
+.work-practical header p { margin-top: 1.25rem; max-width: 60ch; line-height: 1.8; }
+.work-terms dt, .work-practical dt { font-weight: 650; font-size: 1.125rem; line-height: 1.4; }
+.work-terms dd, .work-practical dd { margin-top: .65rem; line-height: 1.75; }
 .work-other-routes { border-top: 1px solid hsl(var(--primary) / .12); margin-top: 2rem; padding-top: 1.25rem; max-width: 78ch; font-size: 1rem; line-height: 1.8; }
 .work-section-heading { max-width: 65ch; }
 .work-section-heading > p { margin-top: 1rem; line-height: 1.8; }
 .work-terms { display: grid; gap: 1.75rem 3rem; margin-top: 2rem; }
-.work-terms > div { border-top: 1px solid rgb(255 255 255 / .25); padding-top: 1.25rem; }
-.work-terms dt { color: white; }
-.work-terms dd, .work-section-heading > p { color: rgb(255 255 255 / .88); }
+.work-terms > div { border-top: 1px solid hsl(var(--primary) / .18); padding-top: 1.25rem; }
+.work-terms dt { color: hsl(var(--primary)); }
+.candidate-work-page .section-navy .work-terms > div { border-color: rgb(255 255 255 / .25); }
+.candidate-work-page .section-navy .work-terms dt { color: white; }
+.candidate-work-page .section-navy :is(.work-terms dd, .work-section-heading > p) { color: rgb(255 255 255 / .88); }
 .work-practical dl > div { border-top: 1px solid hsl(var(--primary) / .16); padding-block: 1.25rem; }
 .work-documents .container > div { max-width: 72ch; }
 .work-documents p { margin-top: 1.25rem; line-height: 1.8; }
 .work-documents a { margin-top: .75rem; }
 @media (min-width: 768px) {
-  .work-employer { grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+  .work-routes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .work-terms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .work-practical { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(2rem, 6vw, 6rem); }
 }
