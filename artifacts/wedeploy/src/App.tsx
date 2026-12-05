@@ -16,6 +16,7 @@ import { HiringPage } from "@/pages/HiringPage";
 import { hiringPages } from "@/data/hiring";
 import { commercialPages } from "@/data/commercial";
 import { CommercialPage } from "@/pages/CommercialPage";
+import { WorkingViaWedeploy } from "@/pages/WorkingViaWedeploy";
 const queryClient = new QueryClient();
 function App({ ssrPath }: { ssrPath?: string }) {
   return <QueryClientProvider client={queryClient}><TooltipProvider><WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")} ssrPath={ssrPath}>
@@ -24,6 +25,7 @@ function App({ ssrPath }: { ssrPath?: string }) {
       <Route path="/opdrachtgevers" component={Employers} />
       <Route path="/professionals" component={Professionals} />
       <Route path="/vacatures" component={Vacancies} />
+      <Route path="/werken-via-wedeploy" component={WorkingViaWedeploy} />
       <Route path="/vacatures/:slug">{params => <VacancyDetail slug={params.slug} />}</Route>
       <Route path="/expertise-diensten" component={ExpertiseServices} />
       <Route path="/vastgoed">{() => <SectorPage sector="vastgoed" />}</Route>

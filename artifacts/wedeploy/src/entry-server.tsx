@@ -13,3 +13,4 @@ export { functionPages } from "./data/functions";
 export { hiringPages } from "./data/hiring";
 
 export { commercialPages } from "./data/commercial";
+export { workingViaPage, workingViaFAQ } from "./data/working-via";

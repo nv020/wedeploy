@@ -111,6 +111,7 @@ export function Header() {
             <a href="/contact" onClick={() => setIsOpen(false)} className="action-arrow mobile-contact-button mt-4 inline-flex items-center justify-center rounded-full bg-accent text-white px-6 min-h-12 text-sm font-bold hover:bg-accent/90">Neem contact op</a>
           </div>
           <nav aria-label="Snel regelen" className="flex flex-wrap items-center gap-x-6 gap-y-1 mt-6 pb-2">
+            <a href="/werken-via-wedeploy" onClick={() => setIsOpen(false)} aria-current={location === "/werken-via-wedeploy" ? "page" : undefined} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Werken via Wedeploy</a>
             <a href="/vacatures?type=kandidaat#contact" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Laat je cv achter</a>
             <a href="/kennisbank" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Kennisbank</a>
             <a href="/veelgestelde-vragen" onClick={() => setIsOpen(false)} aria-current={location === "/veelgestelde-vragen" ? "page" : undefined} className={`inline-flex items-center min-h-11 text-[13px] font-medium hover:text-primary ${location === "/veelgestelde-vragen" ? "text-accent" : "text-muted-foreground"}`}>Veelgestelde vragen</a>

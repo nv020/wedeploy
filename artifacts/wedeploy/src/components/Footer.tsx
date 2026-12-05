@@ -4,6 +4,7 @@ const navLinks = [
   { label: "Voor opdrachtgevers", href: "/opdrachtgevers" },
   { label: "Ons netwerk", href: "/professionals" },
   { label: "Voor professionals", href: "/vacatures" },
+  { label: "Werken via Wedeploy", href: "/werken-via-wedeploy" },
   { label: "Expertise & diensten", href: "/expertise-diensten" },
   { label: "Over ons", href: "/over-ons" },
   { label: "Contact", href: "/contact" },

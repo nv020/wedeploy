@@ -9,6 +9,7 @@ import { sectorPages } from "./sectors";
 import { searchCopy } from "./search-copy";
 import { commercialSitePages } from "./commercial";
 import { hiringSitePages } from "./hiring";
+import { workingViaPage } from "./working-via";
 export const siteUrl = "https://www.wedeploy.nl";
 export const pages = [
   { path: "/", label: "Home", title: "Wedeploy | Werving & selectie, detachering & interim", description: "Wedeploy verbindt organisaties en professionals voor vaste functies en tijdelijke opdrachten. Werving & selectie, detachering, interim en zzp-bemiddeling." },
@@ -20,6 +21,7 @@ export const pages = [
   { path: "/contact", label: "Contact", title: "Contact met Wedeploy | Bespreek jouw vraag", description: "Zoek je een professional of een volgende opdracht? Neem contact op met Wedeploy. Bel 085 212 8668 of stuur een bericht met jouw vraag." },
   { path: "/privacy", label: "Privacy", title: "Privacyverklaring | Wedeploy", description: "Lees hoe Wedeploy omgaat met contactgegevens, sollicitaties en cv’s, en hoe je vragen over jouw persoonsgegevens kunt stellen." },
   { path: "/veelgestelde-vragen", label: "Veelgestelde vragen", title: "Veelgestelde vragen over werving & selectie en detachering | Wedeploy", description: "Lees hoe werving & selectie, detachering, interim en zzp-bemiddeling via Wedeploy werken. Voor opdrachtgevers en professionals." },
+  workingViaPage,
 ];
 pages.push(...functionSitePages, ...knowledgePages, ...sectorPages, ...candidateSectorPages, ...servicePages, ...hiringSitePages, ...commercialSitePages,
   { path: "/zzp-opdrachten", label: "Zzp-opdrachten", title: "Zzp-opdrachten | Projectmanagement & meer | Wedeploy", description: "Zelfstandig professional? Deel jouw beschikbaarheid voor opdrachten in projectmanagement, PMO, vastgoed, Facility Management, workplace of hospitality." },
