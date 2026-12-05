@@ -15,6 +15,7 @@
 .work-practical header p { margin-top: 1.25rem; max-width: 60ch; line-height: 1.8; }
 .work-terms dt, .work-practical dt { font-weight: 650; font-size: 1.125rem; line-height: 1.4; }
 .work-terms dd, .work-practical dd { margin-top: .65rem; line-height: 1.75; }
+.work-term-link { display: table; margin-top: .5rem; padding-block: .5rem; color: inherit; text-decoration: underline; text-underline-offset: .25em; }
 .work-other-routes { border-top: 1px solid hsl(var(--primary) / .12); margin-top: 2rem; padding-top: 1.25rem; max-width: 78ch; font-size: 1rem; line-height: 1.8; }
 .work-section-heading { max-width: 65ch; }
 .work-section-heading > p { margin-top: 1rem; line-height: 1.8; }

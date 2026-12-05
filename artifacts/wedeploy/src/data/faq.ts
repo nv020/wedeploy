@@ -1,3 +1,5 @@
+import { workingViaPensionFAQ, workingViaZzpContractFAQ } from './working-via';
+
 export const faqGroups = [
   {
     title: "Over Wedeploy",
@@ -27,8 +29,9 @@ export const faqGroups = [
       { question: "Kan mijn profiel anoniem op de website staan?", answer: "Dat bespreken we samen. We plaatsen alleen een met jou afgestemde beschrijving, zonder naam, foto of cv. Ook jouw beschikbaarheid en de informatie die we delen spreken we vooraf af." },
       { question: "Wordt mijn cv met opdrachtgevers gedeeld?", answer: "We bespreken een mogelijke functie of opdracht eerst met jou. Je cv of herkenbare profiel delen we pas met jouw toestemming." },
       { question: "Wie is mijn werkgever bij detachering?", answer: "Bij detachering ben je in dienst bij Wedeploy en werk je voor een afgesproken periode bij een opdrachtgever. De arbeidsvoorwaarden en opdracht bespreken we voordat je beslist." },
+      workingViaPensionFAQ,
       { question: "Kan ik als zzp’er reageren op een opdracht?", answer: "Dat hangt af van de opdracht en de manier waarop het werk wordt ingericht. We bespreken de werkzaamheden en voorwaarden eerst. Niet elke tijdelijke functie is geschikt voor zelfstandige inzet." },
-      { question: "Met wie sluit ik als zzp’er een overeenkomst?", answer: "Bij bemiddeling sluit je de opdrachtovereenkomst rechtstreeks met de opdrachtgever. Bij zzp via Wedeploy sluit je de opdrachtovereenkomst met Wedeploy en maakt Wedeploy afspraken met de opdrachtgever. We leggen vooraf vast welke contractroute, facturatie en betaaltermijn gelden." },
+      workingViaZzpContractFAQ,
       { question: "Wat gebeurt er na mijn cv-inzending?", answer: "We nemen contact op voor een kennismaking over jouw ervaring en het werk dat je zoekt. Bij een passende vacature of opdracht bespreken we die eerst met jou. We delen jouw cv alleen met je toestemming." },
     ],
   },
