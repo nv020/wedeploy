@@ -51,7 +51,7 @@ export const vakgebieden = {
       ["Hospitality & frontoffice", "Van hospitality manager tot receptie- of frontofficemedewerker. We maken onderscheid tussen de leiding over service en ontvangst en het dagelijks uitvoeren daarvan."],
       ["Contractmanager facilitaire diensten", "Bewaakt afspraken en prestaties van dienstverleners. Combineert inzicht in contracten met overleg, rapportage en het bespreken van verbeteringen in de dienstverlening."]
     ],
-    searchHeading: "We vragen door over de praktijk.",
+    searchHeading: "We vragen door over de praktijk",
     searchText: "We bepalen welke diensten en locaties bij de functie horen. Daarna spreken we kandidaten over hun ervaring met teams, leveranciers en budgetten. Onze eigen ervaring in facilitair management helpt om daarover door te vragen.",
     candidateIntro: "Van facilitaire coördinatie tot workplace management en hospitality. Ontdek welke rollen bij jouw ervaring passen en bespreek een vaste functie of tijdelijke opdracht met Wedeploy.",
     candidateHeading: "Jouw volgende stap in Facility Management",
@@ -114,7 +114,7 @@ export const vakgebieden = {
       ["Projectleider installaties", "Organiseert technische werkzaamheden binnen een project. Bewaakt planning, kwaliteit en afstemming tussen de betrokken disciplines en uitvoerende partijen."]
     ],
     searchHeading: "Technische ervaring die aansluit",
-    searchText: "We zoeken kandidaten met de benodigde installatie- en onderhoudservaring. In de gesprekken toetsen we hun vakkennis en vragen we naar vergelijkbaar werk. Ook certificaten, werktijden en eventuele storingsdiensten nemen we mee.",
+    searchText: "We vragen naar ervaring met vergelijkbare installaties en onderhoudswerkzaamheden. Ook opleidingen, vereiste certificaten, werktijden en eventuele storingsdiensten nemen we mee in het zoekprofiel.",
     candidateIntro: "Werk je in technisch beheer, onderhoud of gebouwgebonden installaties? Deel jouw ervaring en bespreek welke functie of opdracht bij je past.",
     candidateHeading: "Jouw technische ervaring in de praktijk.", candidateParagraphs: [], candidateFit: "",
     faq: [{ question: "Welke technische functies bemiddelen jullie?", answer: "Onze focus ligt op gebouwgebonden installaties, technisch beheer, coördinatie en projecten. We bespreken de discipline en het takenpakket voordat we een aanvraag aannemen." }, { question: "Kunnen jullie ook voor een vaste functie zoeken?", answer: "Ja. Naast tijdelijke inzet bespreken we werving & selectie en detavast. De gewenste samenwerking bepaalt welke route we verder uitwerken." }]

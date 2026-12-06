@@ -2,6 +2,12 @@ import type { PageImage } from './page-images';
 
 // Reviewed editorial stock photos; illustrative, not Wedeploy employees or premises.
 export const sitePhotography: Record<string, PageImage> = {
+  "home-kantoor": {
+    src: "/images/editorial/home-kantoor-20261206.webp",
+    srcSet: "/images/editorial/home-kantoor-20261206-900.webp 900w, /images/editorial/home-kantoor-20261206.webp 1800w",
+    alt: "Overleg in een lichte kantoorruimte met glazen wanden",
+    width: 1800, height: 1200, position: "55% 55%", mobilePosition: "58% 50%",
+  },
   "recruitment-gesprek": {
     "src": "/images/editorial/recruitment-gesprek-20261204-v2.webp",
     "alt": "Twee professionals bespreken hun samenwerking in een moderne kantoorruimte",

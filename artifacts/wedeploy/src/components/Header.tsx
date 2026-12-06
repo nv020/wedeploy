@@ -5,8 +5,8 @@ import { BrandLogo } from "@/components/BrandLogo";
 
 const navItems = [
   { label: "Voor opdrachtgevers", href: "/opdrachtgevers" },
-  { label: "Ons netwerk", href: "/professionals" },
   { label: "Voor professionals", href: "/vacatures" },
+  { label: "Ons netwerk", href: "/professionals" },
   { label: "Expertise & diensten", href: "/expertise-diensten" },
   { label: "Over ons", href: "/over-ons" },
 ];
@@ -48,23 +48,24 @@ export function Header() {
       <div className="container mx-auto px-4 md:px-6 h-[68px] flex items-center justify-between">
         <BrandLogo />
 
-        <nav className="hidden xl:flex items-center gap-5 text-[13px] font-medium">
+        <nav aria-label="Hoofdnavigatie" className="hidden xl:flex items-center gap-5 text-[13px] font-medium">
           {navItems.map((item) => (
             <a
               key={item.label}
               href={item.href}
-              className="text-white/55 hover:text-white transition-colors duration-150"
+              aria-current={location === item.href ? "page" : undefined}
+              className="text-white/80 hover:text-white transition-colors duration-150"
             >
               {item.label}
             </a>
           ))}
-          <a href="/kennisbank" className="text-white/55 hover:text-white transition-colors duration-150">Kennisbank</a>
+          <a href="/kennisbank" className="text-white/80 hover:text-white transition-colors duration-150">Kennisbank</a>
         </nav>
 
         <div className="hidden xl:block">
           <a
             href="/contact"
-            className="action-arrow inline-flex items-center rounded-full bg-accent text-white px-6 py-2.5 text-[13px] font-bold hover:bg-accent/90 transition-colors duration-200"
+            className="action-arrow inline-flex items-center rounded-full bg-[#83caff] text-primary px-6 py-2.5 text-[13px] font-bold hover:bg-white transition-colors duration-200"
           >
             Plan een gesprek
           </a>
@@ -108,11 +109,11 @@ export function Header() {
                 <a href="tel:+31852128668" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-sm font-medium text-primary hover:text-accent">Bel 085 212 8668</a>
               </div>
             </div>
-            <a href="/contact" onClick={() => setIsOpen(false)} className="action-arrow mobile-contact-button mt-4 inline-flex items-center justify-center rounded-full bg-accent text-white px-6 min-h-12 text-sm font-bold hover:bg-accent/90">Neem contact op</a>
+            <a href="/contact" onClick={() => setIsOpen(false)} className="action-arrow mobile-contact-button mt-4 inline-flex items-center justify-center rounded-full bg-[#83caff] text-primary px-6 min-h-12 text-sm font-bold hover:bg-white">Neem contact op</a>
           </div>
           <nav aria-label="Snel regelen" className="flex flex-wrap items-center gap-x-6 gap-y-1 mt-6 pb-2">
-            <a href="/werken-via-wedeploy" onClick={() => setIsOpen(false)} aria-current={location === "/werken-via-wedeploy" ? "page" : undefined} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Werken via Wedeploy</a>
-            <a href="/vacatures?type=kandidaat#contact" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Laat je cv achter</a>
+            <a href="/werken-via-wedeploy" onClick={() => setIsOpen(false)} aria-current={location === "/werken-via-wedeploy" ? "page" : undefined} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Werken bij Wedeploy</a>
+            <a href="/vacatures?type=kandidaat#inschrijven" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Laat je cv achter</a>
             <a href="/kennisbank" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-[13px] font-medium text-muted-foreground hover:text-primary">Kennisbank</a>
             <a href="/veelgestelde-vragen" onClick={() => setIsOpen(false)} aria-current={location === "/veelgestelde-vragen" ? "page" : undefined} className={`inline-flex items-center min-h-11 text-[13px] font-medium hover:text-primary ${location === "/veelgestelde-vragen" ? "text-accent" : "text-muted-foreground"}`}>Veelgestelde vragen</a>
           </nav>

@@ -8,7 +8,7 @@ import { useLocation } from "wouter";
 import { functionPages, functionLinksByPath } from "@/data/functions";
 import { commercialLinksByPath } from "@/data/commercial";
 import { knowledgeArticles, knowledgeLinksByPath } from "@/data/knowledge";
-export const buttonClass = "action-arrow page-action inline-flex items-center justify-center gap-2 max-w-full rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white hover:bg-accent/90 transition-colors";
+export const buttonClass = "action-arrow page-action inline-flex items-center justify-center gap-2 max-w-full rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white hover:bg-primary/90 transition-colors";
 export function ActionLink({ href, children, secondary = false }: { href: string; children: ReactNode; secondary?: boolean; arrow?: boolean }) {
   return <a href={href} className={secondary ? `${href.startsWith("tel:") || href.startsWith("mailto:") ? "" : "action-arrow "}secondary-action inline-flex items-center py-3 text-sm font-semibold` : buttonClass}>{children}</a>;
 }

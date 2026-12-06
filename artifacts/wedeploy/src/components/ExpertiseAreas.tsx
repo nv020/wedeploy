@@ -15,7 +15,7 @@ export function ExpertiseAreas() {
     <div className="container mx-auto px-4 md:px-6">
       <header className="home-expertise-heading">
         <h2>Onze vakgebieden</h2>
-        <p>We zoeken professionals voor vaste functies en tijdelijke opdrachten binnen deze vakgebieden.</p>
+        <p>Hier ligt de kern van onze ervaring. Ook voor management, ondersteuning en andere functies kun je je vraag voorleggen.</p>
       </header>
       <div className="expertise-explorer">
         <div className="expertise-choices" role="group" aria-label="Kies een vakgebied">

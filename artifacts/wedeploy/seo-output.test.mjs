@@ -44,3 +44,27 @@ test('function guides link to matching recruitment services and hiring pages ren
   assert(html.get('/werving-selectie-vastgoed').includes('Wanneer we kunnen helpen'));
   assert(html.get('/werving-selectie-amsterdam').includes('recruitmentbureau in Amsterdam'));
 });
+
+test('internal page links and fragment destinations exist across the generated site', () => {
+  for (const [route, body] of html) {
+    for (const [, href] of body.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)) {
+      const target = new URL(href.replaceAll('&amp;', '&'), `https://www.wedeploy.nl${route}`);
+      if (target.origin !== 'https://www.wedeploy.nl') continue;
+      const destination = target.pathname.replace(/\/+$/, '') || '/';
+      assert(html.has(destination), `${route} links to missing page ${href}`);
+      if (target.hash) assert(html.get(destination).includes(`id="${decodeURIComponent(target.hash.slice(1))}"`), `${route} links to missing fragment ${href}`);
+    }
+  }
+});
+
+test('the employee page and its search data describe employment, without stale ZZP FAQ schema', () => {
+  const body = html.get('/werken-via-wedeploy');
+  assert.match(body, /<h1[^>]*>Werken bij Wedeploy<\/h1>/);
+  assert.match(body, /<title>Werken bij Wedeploy \| Detachering &amp; detavast<\/title>/);
+  const main = body.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+  assert.doesNotMatch(main, /zzp|ABU|urenregistratie|ziekmeld|verlof aanvraag/i);
+  const graph = [...body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .flatMap(match => JSON.parse(match[1])['@graph'] ?? []);
+  assert(!graph.some(item => item['@type'] === 'FAQPage'));
+  assert.doesNotMatch(graph.find(item => item['@type'] === 'WebPage').description, /zzp/i);
+});

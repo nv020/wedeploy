@@ -22,11 +22,11 @@ async function submitForm(data: FormData): Promise<void> {
 }
 
 const inputCls =
-  "w-full rounded-[10px] border border-primary/10 bg-[#FEFDF9] px-3.5 py-2.5 text-base text-primary placeholder:text-primary/30 outline-none focus:border-accent focus:ring-2 focus:ring-accent/15 transition-all duration-200";
+  "w-full rounded-[10px] border border-primary/10 bg-[#FEFDF9] px-3.5 py-2.5 text-base text-primary placeholder:text-primary/60 outline-none focus:border-accent focus:ring-2 focus:ring-accent/15 transition-colors duration-200";
 
 const selectCls = inputCls.replace("text-base", "text-sm");
 
-const labelCls = "block text-[11px] font-bold text-primary mb-1.5 tracking-wide uppercase";
+const labelCls = "block text-sm font-semibold text-primary mb-1.5";
 
 function CompensationPreference({ freelance = false }: { freelance?: boolean }) {
   const [later, setLater] = useState(false);
@@ -66,9 +66,9 @@ function CandidatePreferences() {
           <span className={caption}>Waar sta je voor open?</span>
           <select name="candidateEngagement" className={selectCls} value={engagement} onChange={event => setEngagement(event.target.value)}>
             <option value="">Maak een keuze</option>
-            <option value="permanent">Vaste baan</option>
+            <option value="permanent">Loondienst (vast of detachering)</option>
             <option value="freelance">Zzp-opdracht</option>
-            <option value="both">Geen voorkeur (beide)</option>
+            <option value="both">Loondienst of zzp</option>
           </select>
         </label>
         <label className="block min-w-0">
@@ -179,7 +179,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
           <div>
             <p className="eyebrow">Contact</p>
             <h2 className="text-[clamp(1.85rem,6vw,2.8rem)] font-extrabold text-primary tracking-tight leading-[1.06]">
-              {heading ?? "Laten we kennismaken."}
+              {heading ?? "Laten we kennismaken"}
             </h2>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">{description ?? (role === "kandidaat" ? "Laat jouw cv achter. In een persoonlijke kennismaking bespreken we jouw ervaring, wensen en volgende stap." : "Een vacature, tijdelijke versterking of een samenwerking bespreken? Vertel ons waar je naar zoekt.")}</p>
           </div>
@@ -209,10 +209,10 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   onClick={() => handleRoleSwitch(opt.key)}
                   aria-pressed={role === opt.key}
                   disabled={loading}
-                  className={`flex-1 rounded-[10px] py-3 text-[12.5px] font-bold transition-all duration-200 ${
+                  className={`flex-1 rounded-[10px] py-3 text-[12.5px] font-bold transition-colors duration-200 ${
                     role === opt.key
                       ? "bg-primary text-white shadow-sm"
-                      : "text-primary/40 hover:text-primary/70"
+                      : "text-primary/70 hover:text-primary"
                   }`}
                 >
                   {opt.label}
@@ -259,11 +259,11 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="contact-naam" className={labelCls}>Naam <span className="text-accent">*</span></label>
-                      <input required id="contact-naam" type="text" name="naam" placeholder="Volledige naam" className={inputCls} />
+                      <input required id="contact-naam" type="text" autoComplete="name" name="naam" placeholder="Volledige naam" className={inputCls} />
                     </div>
                     <div>
                       <label htmlFor="contact-email" className={labelCls}>E-mail <span className="text-accent">*</span></label>
-                      <input required id="contact-email" type="email" name="email" placeholder="jouw@email.nl" className={inputCls} />
+                      <input required id="contact-email" type="email" autoComplete="email" name="email" placeholder="jouw@email.nl" className={inputCls} />
                     </div>
                   </div>
 
@@ -271,9 +271,9 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   <div>
                     <label htmlFor="contact-telefoon" className={labelCls}>
                       Telefoon{" "}
-                      <span className="text-primary/30 font-normal normal-case">(optioneel)</span>
+                      <span className="text-muted-foreground font-normal normal-case">(optioneel)</span>
                     </label>
-                    <input id="contact-telefoon" type="tel" name="telefoon" placeholder="+31 6 ..." className={inputCls} />
+                    <input id="contact-telefoon" type="tel" autoComplete="tel" name="telefoon" placeholder="+31 6 ..." className={inputCls} />
                   </div>
 
                   {role === "opdrachtgever" && (
@@ -296,7 +296,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                       >
                         <label htmlFor="contact-cv" className={labelCls}>
                           CV uploaden{" "}
-                          <span className="text-primary/30 font-normal normal-case">(optioneel · PDF, Word · max. 3 MB)</span>
+                          <span className="text-muted-foreground font-normal normal-case">(optioneel · PDF, Word · max. 3 MB)</span>
                         </label>
                         <input
                           ref={fileInputRef}
@@ -322,8 +322,9 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                             <span className="text-[13px] font-medium text-primary flex-1 truncate">{cvFile.name}</span>
                             <button
                               type="button"
+                              aria-label="Cv verwijderen"
                               onClick={() => { setCvFile(null); if (fileInputRef.current) fileInputRef.current.value = ""; }}
-                              className="text-primary/30 hover:text-primary transition-colors"
+                              className="text-muted-foreground hover:text-primary transition-colors"
                             >
                               <X className="w-4 h-4" />
                             </button>
@@ -332,10 +333,10 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                           <button
                             type="button"
                             onClick={() => fileInputRef.current?.click()}
-                            className="w-full rounded-xl border-2 border-dashed border-primary/10 hover:border-accent/40 bg-background hover:bg-accent/5 transition-all duration-200 py-4 px-4 flex items-center justify-center gap-2.5 group"
+                            className="w-full rounded-xl border-2 border-dashed border-primary/10 hover:border-accent/40 bg-background hover:bg-accent/5 transition-colors duration-200 py-4 px-4 flex items-center justify-center gap-2.5 group"
                           >
-                            <Paperclip className="w-4 h-4 text-primary/30 group-hover:text-accent transition-colors" />
-                            <span className="text-[13px] text-primary/30 group-hover:text-primary transition-colors">
+                            <Paperclip className="w-4 h-4 text-muted-foreground group-hover:text-accent transition-colors" />
+                            <span className="text-[13px] text-muted-foreground group-hover:text-primary transition-colors">
                               Kies jouw cv
                             </span>
                           </button>
@@ -345,11 +346,11 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   </AnimatePresence>
 
                   {role === "kandidaat" && <>
-                    <CandidatePreferences key={activeVacancyId} />
+                    <details className="candidate-preferences"><summary>Werkvoorkeuren (optioneel)</summary><CandidatePreferences key={activeVacancyId} /></details>
                     <div>
                       <label htmlFor="contact-opmerkingen" className={labelCls}>
                         Opmerkingen{" "}
-                        {cvFile ? <span className="text-primary/30 font-normal normal-case">(optioneel)</span> : <span className="text-accent">*</span>}
+                        {cvFile ? <span className="text-muted-foreground font-normal normal-case">(optioneel)</span> : <span className="text-accent">*</span>}
                       </label>
                       <textarea required={!cvFile} rows={3} id="contact-opmerkingen" name="bericht" placeholder="Wil je nog iets toelichten?" className={`${inputCls} resize-none`} />
                       {!cvFile && <p className="mt-1.5 text-xs text-muted-foreground">Stuur je geen cv mee? Geef dan kort een toelichting.</p>}
@@ -358,7 +359,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
 
                   {/* Error */}
                   {error && (
-                    <div className="flex items-start gap-3 rounded-xl bg-red-50 border border-red-100 p-4 text-[13.5px] text-red-700">
+                    <div role="alert" className="flex items-start gap-3 rounded-xl bg-red-50 border border-red-100 p-4 text-[13.5px] text-red-700">
                       <AlertCircle className="w-4 h-4 flex-shrink-0 mt-0.5" />
                       {error}
                     </div>
@@ -375,8 +376,6 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   <motion.button
                     type="submit"
                     disabled={loading}
-                    whileHover={!loading ? { y: -2, boxShadow: "0 10px 32px hsl(220 50% 18% / 0.28)" } : {}}
-                    whileTap={!loading ? { y: 0 } : {}}
                     transition={{ duration: 0.18 }}
                     className="self-start inline-flex items-center justify-center min-h-12 rounded-full bg-primary text-white px-7 py-3 text-[14px] font-bold disabled:opacity-60 disabled:cursor-not-allowed transition-opacity mt-1 tracking-[-0.2px]"
                   >

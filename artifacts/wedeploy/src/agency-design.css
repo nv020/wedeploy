@@ -148,3 +148,34 @@
   .page-shell .knowledge-index-list article:first-child img { height: 100%; min-height: 20rem; }
   .page-shell .knowledge-index-list article:first-child > div { padding: 2rem 2rem 2rem 0; }
 }
+
+/* Site review, December 2026: retain the navy, sky blue and Jakarta type.
+   Give both audiences a clear next step and keep controls readable. */
+.home-hero-photo { position: absolute; inset: 0 0 0 25%; }
+.home-hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+.home-hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, hsl(220 50% 18%) 20%, hsl(220 50% 18% / .94) 32%, hsl(220 50% 18% / .45) 58%, hsl(220 50% 18% / .1) 100%); }
+.home-shell .section-title { font-weight: 650; }
+header a[aria-current="page"] { color: white; text-decoration: underline; text-underline-offset: .4em; }
+:where(a, button, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+main .text-accent { color: var(--agency-blue); }
+main .section-navy .text-accent { color: var(--agency-sky); }
+.home-shell .eyebrow { font-size: .875rem; font-weight: 500; text-transform: none; letter-spacing: 0; }
+:is(.home-shell, .page-shell) .contact-form label { text-transform: none; letter-spacing: 0; }
+.candidate-routes { display: grid; gap: 1.5rem 2rem; margin-top: 2rem; }
+.candidate-routes article { display: flex; flex-direction: column; min-width: 0; border-top: 1px solid var(--design-rule); padding-top: 1.25rem; }
+.candidate-routes h3 { font-size: 1.25rem; font-weight: 600; }
+.candidate-routes p { margin-block: .75rem; max-width: 48ch; color: hsl(var(--muted-foreground)); line-height: 1.75; }
+.candidate-routes a { align-self: start; display: inline-flex; align-items: center; min-height: 44px; margin-top: auto; font-size: .9375rem; font-weight: 600; color: var(--agency-blue); }
+.candidate-preferences { border-block: 1px solid hsl(var(--primary) / .16); }
+.candidate-preferences summary { min-height: 48px; display: list-item; padding-block: .75rem; cursor: pointer; font-size: .9375rem; font-weight: 600; color: hsl(var(--primary)); }
+.candidate-preferences > fieldset { margin-block: .5rem 1rem; }
+@media (min-width: 768px) {
+  .candidate-routes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+  .home-hero-photo { inset-inline-start: 0; }
+  .home-hero-shade { background: linear-gradient(90deg, hsl(220 50% 18% / .97), hsl(220 50% 18% / .7)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.home-shell, .page-shell) *, :is(.home-shell, .page-shell) *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
+}

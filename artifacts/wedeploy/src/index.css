@@ -1037,7 +1037,7 @@ main a, main button { text-wrap: balance; }
 .recruit-facility .agency-intro .hero-media { border-radius: 5rem .5rem .5rem .5rem; }
 .recruit-property .agency-intro { background: #f0eee7; color: var(--recruit-ink); }
 .recruit-property .agency-intro .hero-media { border-radius: 0; }
-.recruit-projects .agency-intro { background: radial-gradient(circle at 10% 90%, #22456b, var(--recruit-ink) 60%); }
+.recruit-projects .agency-intro { background: var(--recruit-ink); }
 .recruit-projects .agency-intro .hero-media { border-radius: .5rem; }
 .recruit-city .agency-intro { background: #203653; }
 .recruit-city .agency-intro .hero-media { border-radius: .5rem .5rem 4rem .5rem; }

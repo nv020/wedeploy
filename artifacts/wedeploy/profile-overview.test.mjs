@@ -1,47 +1,47 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { matchingProfessionals } from './src/data/profileOverview.ts';
-import { validateOpportunities } from './src/data/publication.ts';
+import { isProfessionalPublic, validateOpportunities } from './src/data/publication.ts';
 import { readFileSync } from 'node:fs';
 
-const { professionals } = JSON.parse(readFileSync(new URL('./src/content/opportunities.json', import.meta.url), 'utf8'));
-test('employment and self-employed filters preserve the two possible forms for the senior manager', () => {
-  assert.deepEqual(matchingProfessionals(professionals, '', 'loondienst').map(p => p.reference), ['WD-P006', 'WD-P005', 'WD-P001', 'WD-P004']);
-  assert.deepEqual(matchingProfessionals(professionals, '', 'zzp').map(p => p.reference), ['WD-P005', 'WD-P002', 'WD-P003', 'WD-P004']);
+// Availability and the catalogue change independently of the filter behavior.
+const base = { reference: 'TEST-01', status: 'available', approvedForPublication: true, title: 'Test professional', sector: 'projecten', summary: 'Test ervaring', experience: ['Test project'], hours: '32 uur', region: 'Amsterdam', contract: 'Loondienst', preview: 'Test profiel', language: 'nl', engagementTypes: ['loondienst'] };
+const profiles = [base,
+  { ...base, reference: 'TEST-02', sector: 'facility', engagementTypes: ['zzp'] },
+  { ...base, reference: 'TEST-03', engagementTypes: ['loondienst', 'zzp'] },
+];
+const refs = items => items.map(profile => profile.reference);
+
+test('a professional open to both forms appears in both engagement filters', () => {
+  assert.deepEqual(refs(matchingProfessionals(profiles, '', 'loondienst')), ['TEST-01', 'TEST-03']);
+  assert.deepEqual(refs(matchingProfessionals(profiles, '', 'zzp')), ['TEST-02', 'TEST-03']);
 });
 test('combined filters exclude unrelated profiles and permit an empty result', () => {
-  assert.deepEqual(matchingProfessionals(professionals, 'projecten', 'zzp').map(p => p.reference), ['WD-P002']);
-  assert.deepEqual(matchingProfessionals(professionals, 'techniek', 'loondienst').map(p => p.reference), ['WD-P006']);
-  assert.deepEqual(matchingProfessionals(professionals, '', ''), professionals);
+  assert.deepEqual(refs(matchingProfessionals(profiles, 'projecten', 'zzp')), ['TEST-03']);
+  assert.deepEqual(matchingProfessionals(profiles, 'techniek', 'loondienst'), []);
+  assert.deepEqual(matchingProfessionals(profiles, '', ''), profiles);
 });
 test('a larger catalogue keeps all matching content available without truncation', () => {
-  const projectProfile = professionals.find(profile => profile.reference === 'WD-P001');
-  const larger = Array.from({ length: 13 }, (_, i) => ({ ...projectProfile, reference: 'TEST-' + i }));
+  const larger = Array.from({ length: 13 }, (_, i) => ({ ...base, reference: 'TEST-' + i }));
   const results = matchingProfessionals(larger, 'projecten', 'loondienst');
   assert.equal(results.length, 13);
-  assert.equal(new Set(results.map(p => p.reference)).size, 13);
-  assert.equal(results.slice(6, 12).length, 6);
+  assert.equal(new Set(refs(results)).size, 13);
 });
-test('publication validates optional preview and engagement categories', () => {
+test('public profiles reject empty previews, unknown engagement types and unknown languages', () => {
+  assert.doesNotThrow(() => validateOpportunities([], profiles));
+  assert.throws(() => validateOpportunities([], [{ ...base, preview: '' }]), /empty preview/);
+  assert.throws(() => validateOpportunities([], [{ ...base, engagementTypes: ['unknown'] }]), /engagement type/);
+  assert.throws(() => validateOpportunities([], [{ ...base, language: 'unknown' }]), /invalid language/);
+  assert.doesNotThrow(() => validateOpportunities([], [{ ...base, language: 'en' }]));
+});
+test('the maintained catalogue is valid and draft profiles do not become public', () => {
+  const { professionals } = JSON.parse(readFileSync(new URL('./src/content/opportunities.json', import.meta.url), 'utf8'));
   assert.doesNotThrow(() => validateOpportunities([], professionals));
-  assert.throws(() => validateOpportunities([], [{ ...professionals[0], preview: '' }]), /empty preview/);
-  assert.throws(() => validateOpportunities([], [{ ...professionals[0], engagementTypes: ['unknown'] }]), /engagement type/);
-});
-test('English HR profile appears in both engagement filters and validates its language', () => {
-  for (const engagement of ['loondienst', 'zzp']) {
-    assert.deepEqual(matchingProfessionals(professionals, 'hr', engagement).map(p => p.reference), ['WD-P005']);
+  const visible = professionals.filter(isProfessionalPublic);
+  for (const profile of professionals.filter(profile => profile.status === 'draft' || !profile.approvedForPublication)) {
+    assert(!visible.includes(profile));
   }
-  assert.throws(() => validateOpportunities([], [{ ...professionals[0], language: 'unknown' }]), /invalid language/);
-});
-test('civil engineer uses the existing anonymous profile format and only the employment filter', () => {
-  const profile = professionals.find(item => item.reference === 'WD-P006');
-  assert.ok(profile);
-  assert.equal(profile.availabilityLabel, 'Op korte termijn');
-  assert.equal(profile.hours, 'Fulltime');
-  assert.deepEqual(profile.engagementTypes, ['loondienst']);
-  assert.equal(matchingProfessionals([profile], '', 'zzp').length, 0);
-  assert.equal(profile.labels.length, 3);
-  assert.ok(profile.preview && profile.summary && profile.experience.length);
-  assert.doesNotMatch(JSON.stringify(profile), /mehtap|izmir|sakarya|@|https?:/i);
-  assert.match(profile.summary, /Verdiept zich in de Nederlandse RAW-systematiek/);
+  assert.equal(isProfessionalPublic({ ...base, status: 'draft' }), false);
+  assert.equal(isProfessionalPublic({ ...base, status: 'unavailable' }), false);
+  assert.equal(isProfessionalPublic({ ...base, approvedForPublication: false }), false);
 });

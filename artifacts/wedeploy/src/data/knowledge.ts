@@ -140,7 +140,7 @@ export const knowledgeArticles: KnowledgeArticle[] = [
       { question: 'Wat gebeurt er als mijn opdracht stopt?', answer: 'Dat hangt af van jouw arbeidsovereenkomst, de toepasselijke regels en de afspraken over de opdracht. Vraag vóór de start hoe dit is geregeld; een opdracht en een dienstverband zijn niet hetzelfde.' },
       { question: 'Kan ik ook zonder vacature kennismaken?', answer: 'Ja. Laat jouw cv achter en vertel welk werk je zoekt. We nemen contact op om een persoonlijke kennismaking te plannen.' },
     ], sources: [detacheringSource], related: ['wat-is-detavast', 'zzper-worden'],
-    cta: { title: 'Hoe gaat dat bij Wedeploy?', text: 'Lees hoe kennismaking, jouw persoonlijke voorstel, arbeidsvoorwaarden en begeleiding bij Wedeploy worden geregeld.', label: 'Werken via Wedeploy', href: '/werken-via-wedeploy' },
+    cta: { title: 'Hoe gaat dat bij Wedeploy?', text: 'Lees hoe kennismaking, jouw persoonlijke voorstel, arbeidsvoorwaarden en begeleiding bij Wedeploy worden geregeld.', label: 'Werken bij Wedeploy', href: '/werken-via-wedeploy' },
   },
   {
     slug: 'zzper-worden', label: 'Zzp’er worden', title: 'Zzp’er worden: wat moet je regelen?',

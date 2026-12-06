@@ -93,3 +93,7 @@ The article and index templates now use these six distinct, subject-specific sto
 ## Site-wide editorial photo review — 2 December 2026
 
 Current reviewed images are in `editorial/`. Each source, photographer and licence is recorded in `src/content/editorial-photo-sources.json`. These photographs illustrate the page subject; they are not portraits of Wedeploy staff or photographs of its premises or clients. The homepage hero and the real founder portrait are unchanged. Earlier inventory sections describe the legacy selection. Old files are retained for history; the source manifest records the current selection and deliberately retained images.
+
+## Homepage review — 6 December 2026
+
+`editorial/home-kantoor-20261206.webp` and its 900px version use the already licensed source `https://images.unsplash.com/photo-1606836591695-4d58a73eba1e`, re-exported at 1800 × 1200 and 900 × 600. A small meeting within a glass-walled workspace replaces the staged, close-up conversation. This photograph is illustrative and does not depict Wedeploy employees, premises or clients. The source and Unsplash License remain recorded in the editorial manifest. The earlier recruitment photograph is still used on the recruitment page.

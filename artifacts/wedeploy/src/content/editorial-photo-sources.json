@@ -1,7 +1,18 @@
 {
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-06",
   "usage": "Illustrative stock photos; not Wedeploy staff, clients or premises. Reviewed for contemporary, understated work contexts and mobile crops. Responsive exports are stored locally.",
   "images": [
+    {
+      "key": "home-kantoor",
+      "src": "/images/editorial/home-kantoor-20261206.webp",
+      "srcSet": "/images/editorial/home-kantoor-20261206-900.webp 900w, /images/editorial/home-kantoor-20261206.webp 1800w",
+      "alt": "Overleg in een lichte kantoorruimte met glazen wanden",
+      "width": 1800,
+      "height": 1200,
+      "source": "https://images.unsplash.com/photo-1606836591695-4d58a73eba1e",
+      "license": "https://unsplash.com/license",
+      "note": "Existing licensed source from ASSETS.md, re-exported at 1800 and 900 pixels for the homepage. Illustrative workplace, not Wedeploy staff or premises."
+    },
     {
       "key": "recruitment-gesprek",
       "src": "/images/editorial/recruitment-gesprek-20261204-v2.webp",

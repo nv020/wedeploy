@@ -5,7 +5,7 @@ export const hiringGuides: KnowledgeArticle[] = [
   {
     "slug": "projectmanager-werven",
     "label": "Een projectmanager werven",
-    "title": "Een projectmanager werven: welke ervaring heb je nodig?",
+    "title": "Een projectmanager werven: welke ervaring zoek je?",
     "description": "Een vaste projectmanager aannemen? Lees hoe je het werk afbakent, relevante ervaring beoordeelt en met een werving-en-selectiebureau gericht zoekt.",
     "intro": "De vacature heet projectmanager, maar wie je nodig hebt hangt af van de projecten. Iemand die verbouwingen begeleidt doet ander werk dan iemand die een nieuwe werkwijze invoert. Zo maak je de zoektocht concreet.",
     "sections": [
@@ -115,7 +115,7 @@ export const hiringGuides: KnowledgeArticle[] = [
   {
     "slug": "vastgoedbeheerder-werven",
     "label": "Een vastgoedbeheerder werven",
-    "title": "Een vastgoedbeheerder werven: begin bij de portefeuille",
+    "title": "Vastgoedbeheerder werven: begin bij de portefeuille",
     "description": "Een vastgoedbeheerder aannemen? Lees hoe je technisch, commercieel en administratief beheer afbakent en kandidaten gericht beoordeelt voor jouw portefeuille.",
     "intro": "Een vastgoedbeheerder kan onderhoud organiseren, huurders te woord staan of financiële afspraken bewaken. Soms hoort dat allemaal bij één functie. Voor een goede selectie moet duidelijk zijn welk deel van het beheer bij jouw nieuwe collega komt te liggen.",
     "sections": [

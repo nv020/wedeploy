@@ -6,9 +6,9 @@ import { commercialSitePages } from "./commercial";
 
 type SearchCopy = { title: string; description: string };
 const entries: [string, string, string][] = [
-  ['/', 'Wedeploy | Werving & selectie, detachering en interim', 'Een vaste collega of tijdelijke versterking nodig? Wedeploy bemiddelt in projectmanagement, Facility Management en vastgoed. Vanuit Amsterdam, landelijk actief.'],
+  ['/', 'Wedeploy | Werving & selectie, detachering en interim', 'Een vaste collega of tijdelijke versterking nodig? Bespreek jouw vraag met Wedeploy. Ervaring in projectmanagement, facilitair management en vastgoed.'],
   ['/opdrachtgevers', 'Personeel gezocht? Kies werving of tijdelijke inzet | Wedeploy', 'Een vaste collega aannemen of jouw team tijdelijk versterken? Bekijk hoe Wedeploy helpt met werving & selectie, detachering en interim. Bespreek jouw vraag.'],
-  ['/professionals', 'Beschikbare professionals | Vraag een profiel op | Wedeploy', 'Bekijk professionals uit ons netwerk voor vaste functies en zzp-opdrachten. Ontdek hun ervaring en beschikbaarheid en vraag het volledige profiel bij ons op.'],
+  ['/professionals', 'Beschikbare professionals | Vraag een profiel op | Wedeploy', 'Bekijk professionals uit ons netwerk voor vaste functies en tijdelijke opdrachten. Ontdek hun ervaring en bespreek een kennismaking of vraag een profiel op.'],
   ['/vacatures', 'Vacatures & opdrachten | Zet jouw volgende stap | Wedeploy', 'Op zoek naar een vaste baan of tijdelijke opdracht? Bekijk de mogelijkheden en laat je cv achter. We plannen een intake om jouw ervaring en wensen te bespreken.'],
   ['/expertise-diensten', 'Expertise & diensten | Vind passende versterking | Wedeploy', 'Van projectmanagement en facilitair management tot vastgoed en technisch beheer. Ontdek onze vakgebieden en bespreek een vaste functie of tijdelijke opdracht.'],
   ['/over-ons', 'Over Wedeploy | Leer ons recruitmentbureau kennen', 'Wedeploy is een recruitment- en detacheringsbureau in Amsterdam. We leren organisaties én professionals persoonlijk kennen. Ontdek onze aanpak en maak kennis.'],
@@ -20,7 +20,7 @@ const entries: [string, string, string][] = [
   ['/vastgoed', 'Vastgoed & huisvesting | Vind jouw professional | Wedeploy', 'Een professional nodig voor vastgoedbeheer, property management of huisvestingsprojecten? Ontdek ons netwerk en bespreek vaste of tijdelijke versterking.'],
   ['/technisch-beheer', 'Technisch beheer | Vind technische versterking | Wedeploy', 'Zoek je een technisch beheerder, coördinator of installatieverantwoordelijke? Wedeploy helpt bij vaste en tijdelijke inzet. Bespreek de rol en jouw wensen.'],
   ['/werken-in-projectmanagement', 'Werken in projectmanagement & PMO | Deel jouw cv | Wedeploy', 'Toe aan een volgende stap in projectmanagement of PMO? Ontdek functies en mogelijkheden voor vast of tijdelijk werk. Deel jouw cv en plan een intake met ons.'],
-  ['/werken-in-facility-management', 'Werken in Facility Management | Deel jouw cv | Wedeploy', 'Een volgende stap in Facility Management, workplace of hospitality? Ontdek vaste functies en tijdelijke opdrachten. Laat je cv achter voor een persoonlijke kennismaking.'],
+  ['/werken-in-facility-management', 'Werken in Facility Management | Deel jouw cv | Wedeploy', 'Een volgende stap in Facility Management, workplace of hospitality? Ontdek vaste functies en tijdelijke opdrachten. Deel jouw cv en maak kennis met ons.'],
   ['/werken-in-vastgoed', 'Werken in vastgoed & huisvesting | Deel jouw cv | Wedeploy', 'Op zoek naar werk in vastgoedbeheer, property management of huisvesting? Ontdek de mogelijkheden en deel jouw cv. In een intake bespreken we wat bij jou past.'],
   ['/werving-selectie', 'Werving & selectie bureau | Een vaste collega vinden | Wedeploy', 'Jouw werving uitbesteden? Wedeploy zoekt en spreekt kandidaten voor projectmanagement, facilitair management en vastgoed. Bespreek jouw vacature en de aanpak.'],
   ['/detachering', 'Detachering & detavast | Versterk jouw team | Wedeploy', 'Tijdelijk een professional inzetten of toewerken naar een vaste aanstelling? Ontdek detachering en detavast via Wedeploy en bespreek wat bij jouw vraag past.'],

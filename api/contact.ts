@@ -26,9 +26,9 @@ function candidatePreferenceLines(fields: Record<string, string[] | undefined>) 
   };
   const lines: string[] = [];
   const engagement = get("candidateEngagement");
-  if (engagement === "permanent") lines.push("Type werk: Vaste baan");
+  if (engagement === "permanent") lines.push("Type werk: Loondienst (vast of detachering)");
   if (engagement === "freelance") lines.push("Type werk: Zzp-opdracht");
-  if (engagement === "both") lines.push("Type werk: Geen voorkeur (beide)");
+  if (engagement === "both") lines.push("Type werk: Loondienst of zzp");
   const availability = get("candidateAvailability");
   if (availability === "now") lines.push("Beschikbaarheid: Per direct");
   if (availability === "discuss") lines.push("Beschikbaarheid: In overleg");

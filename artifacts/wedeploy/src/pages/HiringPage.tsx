@@ -80,7 +80,7 @@ export function HiringLanding() {
     <Section id="vakgebieden" tone="white" className="recruit-directory">
       <h2>In welk vakgebied zoek je iemand?</h2>
       <nav aria-label="Werving en selectie per vakgebied"><ul>
-        {hiringPages.map((item) => <li key={item.slug}>
+        {hiringPages.filter(item => item.sector).map((item) => <li key={item.slug}>
           <a href={'/' + item.slug}>
             <strong>{directions[item.sector ?? 'city'].label}</strong>
             <span>{directions[item.sector ?? 'city'].roles}</span>

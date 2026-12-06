@@ -34,7 +34,7 @@ export const diensten = {
     decisionTitle: 'Van detachering naar een vaste baan',
     decision: 'Wil je een collega uiteindelijk zelf in dienst nemen? Dan kan detavast een route zijn. De professional begint via Wedeploy, met de bedoeling later over te stappen naar jouw organisatie. We kijken vanaf het begin naar de vaste functie, de arbeidsvoorwaarden en de verwachtingen van beide partijen.',
     agreements: 'We leggen vooraf vast hoe lang de detachering duurt en onder welke voorwaarden de professional kan overstappen. Een overstap gaat door als de professional en jouw organisatie het daarover eens zijn.',
-    candidateTitle: 'Werken via Wedeploy.',
+    candidateTitle: 'Werken bij Wedeploy',
     candidate: 'Je bent in dienst bij Wedeploy en werkt bij een opdrachtgever. We bespreken de functie, het team, de locatie en de arbeidsvoorwaarden voordat je een keuze maakt. Bij detavast bespreken we ook de beoogde overstap. Je hoort vooraf welke afspraken worden voorgesteld en wie jouw aanspreekpunt is.',
     faq: [{ question: 'Wat is het verschil met werving & selectie?', answer: 'Bij werving & selectie komt de professional rechtstreeks bij de opdrachtgever in dienst. Bij detachering is Wedeploy de werkgever en werkt de professional bij de opdrachtgever. Bij detavast is een latere overstap het doel.' }, { question: 'Voor welke periode kan ik iemand inzetten?', answer: 'We bespreken de periode aan de hand van het werk, beschikbaarheid en de gewenste samenwerking. Uren, looptijd en voorwaarden leggen we vóór de start vast.' }]
   },
@@ -61,7 +61,7 @@ export const diensten = {
 } as const;
 export type DienstKey = keyof typeof diensten;
 const serviceDescriptions: Record<string, string> = {
-  '/werving-selectie': 'Een vaste collega nodig? Wedeploy zoekt professionals, voert persoonlijke kennismakings en begeleidt de selectie. Bespreek jouw vacature en onze aanpak.',
+  '/werving-selectie': 'Een vaste collega nodig? Wedeploy zoekt professionals, voert persoonlijke gesprekken en begeleidt de selectie. Bespreek jouw vacature en onze aanpak.',
   '/detachering': 'Tijdelijke versterking via detachering, of een start met uitzicht op vast werk via detavast. Lees hoe het werkt voor organisaties en professionals.',
   '/interim-zzp': 'Een interim professional of zzp’er nodig? Wedeploy zoekt passende ervaring voor tijdelijke opdrachten. Bespreek de opdracht of deel jouw beschikbaarheid.',
 };

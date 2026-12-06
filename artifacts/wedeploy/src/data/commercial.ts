@@ -205,9 +205,9 @@ export const commercialSitePages = commercialPages.map(({ path, label, title, de
 
 // Each page links to the next useful commercial step, not to every service.
 export const commercialLinksByPath: Record<string, CommercialLink[]> = {
-  '/': [{ href: '/werving-selectie', label: 'Werving & selectie' }, { href: '/werving-selectie-amsterdam', label: 'Een recruitmentbureau in Amsterdam' }],
+  '/': [{ href: '/werving-selectie', label: 'Werving & selectie' }, { href: '/opdrachtgevers', label: 'Onze aanpak voor opdrachtgevers' }],
   '/opdrachtgevers': [{ href: '/werving-selectie', label: 'Een vaste collega werven' }, { href: '/kosten-werving-selectie', label: 'Kosten en afspraken' }, { href: '/interim-zzp', label: 'Een zzp’er of interim professional inhuren' }],
-  '/werving-selectie': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/werving-selectie-amsterdam', label: 'Werving & selectie Amsterdam' }],
+  '/werving-selectie': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/opdrachtgevers', label: 'Samenwerken met Wedeploy' }],
   '/werving-selectie-amsterdam': [{ href: '/werving-selectie-projectmanagement', label: 'Werving projectmanagement & PMO' }, { href: '/werving-selectie-facility-management', label: 'Werving Facility Management' }, { href: '/werving-selectie-vastgoed', label: 'Werving vastgoed' }, { href: '/kosten-werving-selectie', label: 'Kosten en afspraken' }],
   '/werving-selectie-facility-management': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/interim-facilitair-manager', label: 'Tijdelijk een facilitair manager inzetten' }],
   '/werving-selectie-projectmanagement': [{ href: '/kosten-werving-selectie', label: 'Kosten werving & selectie' }, { href: '/interim-projectmanager', label: 'Een interim projectmanager inhuren' }, { href: '/interim-pmo', label: 'Tijdelijke PMO-ondersteuning' }],
