@@ -2,50 +2,50 @@ import type { PageImage } from './page-images';
 
 // Reviewed editorial stock photos; illustrative, not Wedeploy employees or premises.
 export const sitePhotography: Record<string, PageImage> = {
-  "home-kantoor": {
-    src: "/images/editorial/home-kantoor-20261206.webp",
-    srcSet: "/images/editorial/home-kantoor-20261206-900.webp 900w, /images/editorial/home-kantoor-20261206.webp 1800w",
-    alt: "Overleg in een lichte kantoorruimte met glazen wanden",
-    width: 1800, height: 1200, position: "55% 55%", mobilePosition: "58% 50%",
-  },
   "recruitment-gesprek": {
-    "src": "/images/editorial/recruitment-gesprek-20261204-v2.webp",
-    "alt": "Twee professionals bespreken hun samenwerking in een moderne kantoorruimte",
-    "width": 1600,
+    "src": "/images/editorial/recruitment-gesprek-20261206.webp",
+    "alt": "Twee professionals bespreken hun werk in een lichte kantoorruimte",
+    "width": 1400,
     "height": 1000,
-    "position": "50% 40%",
-    "mobilePosition": "50% 30%",
-    "srcSet": "/images/editorial/recruitment-gesprek-20261204-v2-800.webp 800w, /images/editorial/recruitment-gesprek-20261204-v2.webp 1600w"
+    "position": "50% 45%",
+    "mobilePosition": "58% 45%",
+    "srcSet": "/images/editorial/recruitment-gesprek-20261206-800.webp 800w, /images/editorial/recruitment-gesprek-20261206.webp 1400w"
   },
   "recruitment-advies": {
-    "src": "/images/editorial/recruitment-advies-20261204.webp",
-    "alt": "Twee collega’s overleggen met een laptop in een lichte gedeelde werkruimte",
+    "src": "/images/editorial/recruitment-advies-20261206.webp",
+    "alt": "Twee collega’s bespreken documenten en een laptop aan een werktafel",
     "width": 1400,
     "height": 1000,
-    "position": "50% 45%",
-    "mobilePosition": "50% 45%",
-    "srcSet": "/images/editorial/recruitment-advies-20261204-800.webp 800w, /images/editorial/recruitment-advies-20261204.webp 1400w"
+    "position": "50% 42%",
+    "mobilePosition": "55% 40%",
+    "srcSet": "/images/editorial/recruitment-advies-20261206-800.webp 800w, /images/editorial/recruitment-advies-20261206.webp 1400w"
   },
   "persoonlijk-gesprek": {
-    "src": "/images/editorial/persoonlijk-gesprek-20261202.webp",
-    "alt": "Een adviseur luistert naar een gesprekspartner aan een bureau met een laptop",
-    "width": 1400,
-    "height": 1000
-  },
-  "kandidaten-kennismaken": {
-    "src": "/images/editorial/kandidaten-kennismaken-20261202.webp",
-    "alt": "Twee professionals maken kennis in een moderne kantoorruimte",
-    "width": 1400,
-    "height": 1000
-  },
-  "teamoverleg": {
-    "src": "/images/editorial/teamoverleg-20261204.webp",
-    "alt": "Drie collega’s overleggen aan een tafel in een lichte kantoorruimte",
+    "src": "/images/editorial/persoonlijk-gesprek-20261206.webp",
+    "alt": "Twee professionals voeren een persoonlijk gesprek aan een tafel bij het raam",
     "width": 1400,
     "height": 1000,
-    "position": "50% 45%",
+    "position": "50% 25%",
+    "mobilePosition": "50% 15%",
+    "srcSet": "/images/editorial/persoonlijk-gesprek-20261206-800.webp 800w, /images/editorial/persoonlijk-gesprek-20261206.webp 1400w"
+  },
+  "kandidaten-kennismaken": {
+    "src": "/images/editorial/kandidaten-kennismaken-20261206.webp",
+    "alt": "Drie professionals overleggen samen bij een beeldscherm",
+    "width": 1400,
+    "height": 1000,
+    "position": "50% 25%",
+    "mobilePosition": "50% 15%",
+    "srcSet": "/images/editorial/kandidaten-kennismaken-20261206-800.webp 800w, /images/editorial/kandidaten-kennismaken-20261206.webp 1400w"
+  },
+  "teamoverleg": {
+    "src": "/images/editorial/teamoverleg-20261206.webp",
+    "alt": "Vier collega’s bespreken hun werk aan een tafel in een moderne vergaderruimte",
+    "width": 1400,
+    "height": 1000,
+    "position": "50% 40%",
     "mobilePosition": "50% 40%",
-    "srcSet": "/images/editorial/teamoverleg-20261204-800.webp 800w, /images/editorial/teamoverleg-20261204.webp 1400w"
+    "srcSet": "/images/editorial/teamoverleg-20261206-800.webp 800w, /images/editorial/teamoverleg-20261206.webp 1400w"
   },
   "projectplanning": {
     "src": "/images/editorial/projectplanning-20261204.webp",
@@ -63,10 +63,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "height": 1000
   },
   "projectcoordinatie": {
-    "src": "/images/editorial/projectcoordinatie-20261202.webp",
-    "alt": "Collega’s bespreken de voortgang van het werk rond een laptop",
+    "src": "/images/editorial/projectcoordinatie-20261206.webp",
+    "alt": "Een projectteam bespreekt documenten en een laptop aan een werktafel",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 25%",
+    "mobilePosition": "50% 15%",
+    "srcSet": "/images/editorial/projectcoordinatie-20261206-800.webp 800w, /images/editorial/projectcoordinatie-20261206.webp 1400w"
   },
   "projectbewaking": {
     "src": "/images/editorial/projectbewaking-20261204.webp",
@@ -87,13 +90,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "srcSet": "/images/editorial/procesanalyse-20261204-800.webp 800w, /images/editorial/procesanalyse-20261204.webp 1400w"
   },
   "veranderleiding": {
-    "src": "/images/editorial/veranderleiding-20261204-v2.webp",
-    "alt": "Collega’s bespreken samen de voortgang van een project in een moderne werkruimte",
-    "width": 1600,
+    "src": "/images/editorial/veranderleiding-20261206.webp",
+    "alt": "Vier collega’s bekijken samen een voorstel op een laptop",
+    "width": 1400,
     "height": 1000,
-    "position": "50% 35%",
+    "position": "50% 25%",
     "mobilePosition": "50% 20%",
-    "srcSet": "/images/editorial/veranderleiding-20261204-v2-800.webp 800w, /images/editorial/veranderleiding-20261204-v2.webp 1600w"
+    "srcSet": "/images/editorial/veranderleiding-20261206-800.webp 800w, /images/editorial/veranderleiding-20261206.webp 1400w"
   },
   "facilitair-management": {
     "src": "/images/editorial/facilitair-management-20261204.webp",
@@ -189,10 +192,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "srcSet": "/images/editorial/hospitality-20261204-800.webp 800w, /images/editorial/hospitality-20261204.webp 1400w"
   },
   "administratie": {
-    "src": "/images/editorial/administratie-20261202.webp",
-    "alt": "Een medewerker verwerkt informatie achter een laptop op kantoor",
+    "src": "/images/editorial/administratie-20261206.webp",
+    "alt": "Een medewerker verwerkt informatie op een laptop in een lichte kantoorruimte",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "55% 45%",
+    "mobilePosition": "55% 40%",
+    "srcSet": "/images/editorial/administratie-20261206-800.webp 800w, /images/editorial/administratie-20261206.webp 1400w"
   },
   "managementondersteuning": {
     "src": "/images/editorial/managementondersteuning-20261202.webp",
@@ -201,13 +207,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "height": 1000
   },
   "officebeheer": {
-    "src": "/images/editorial/officebeheer-20261204.webp",
-    "alt": "Een eigentijdse kantoorvloer met ingerichte werkplekken en planten",
+    "src": "/images/editorial/officebeheer-20261206.webp",
+    "alt": "Een lichte kantoorruimte met ingerichte werkplekken en hoge ramen",
     "width": 1400,
     "height": 1000,
     "position": "50% 50%",
     "mobilePosition": "50% 50%",
-    "srcSet": "/images/editorial/officebeheer-20261204-800.webp 800w, /images/editorial/officebeheer-20261204.webp 1400w"
+    "srcSet": "/images/editorial/officebeheer-20261206-800.webp 800w, /images/editorial/officebeheer-20261206.webp 1400w"
   },
   "financiele-administratie": {
     "src": "/images/editorial/financiele-administratie-20261202.webp",
@@ -240,13 +246,13 @@ export const sitePhotography: Record<string, PageImage> = {
     "height": 1000
   },
   "vacature-werkplek": {
-    "src": "/images/editorial/vacature-werkplek-20261204.webp",
-    "alt": "Een lichte werkplek bij het raam met een laptop en planten",
+    "src": "/images/editorial/vacature-werkplek-20261206.webp",
+    "alt": "Een moderne werkomgeving met werkplekken, planten en veel daglicht",
     "width": 1400,
     "height": 1000,
     "position": "50% 50%",
     "mobilePosition": "50% 50%",
-    "srcSet": "/images/editorial/vacature-werkplek-20261204-800.webp 800w, /images/editorial/vacature-werkplek-20261204.webp 1400w"
+    "srcSet": "/images/editorial/vacature-werkplek-20261206-800.webp 800w, /images/editorial/vacature-werkplek-20261206.webp 1400w"
   },
   "kennisbank": {
     "src": "/images/editorial/kennisbank-20261202.webp",

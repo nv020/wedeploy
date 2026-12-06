@@ -18,10 +18,13 @@
   },
   {
     "slug": "projectcoordinator",
-    "src": "/images/editorial/projectcoordinatie-20261202.webp",
-    "alt": "Collega’s bespreken de voortgang van het werk rond een laptop",
+    "src": "/images/editorial/projectcoordinatie-20261206.webp",
+    "alt": "Een projectteam bespreekt documenten en een laptop aan een werktafel",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 25%",
+    "mobilePosition": "50% 15%",
+    "srcSet": "/images/editorial/projectcoordinatie-20261206-800.webp 800w, /images/editorial/projectcoordinatie-20261206.webp 1400w"
   },
   {
     "slug": "pmo",
@@ -52,13 +55,13 @@
   },
   {
     "slug": "verandermanager",
-    "src": "/images/editorial/veranderleiding-20261204-v2.webp",
-    "alt": "Collega’s bespreken samen de voortgang van een project in een moderne werkruimte",
-    "width": 1600,
+    "src": "/images/editorial/veranderleiding-20261206.webp",
+    "alt": "Vier collega’s bekijken samen een voorstel op een laptop",
+    "width": 1400,
     "height": 1000,
-    "position": "50% 35%",
+    "position": "50% 25%",
     "mobilePosition": "50% 20%",
-    "srcSet": "/images/editorial/veranderleiding-20261204-v2-800.webp 800w, /images/editorial/veranderleiding-20261204-v2.webp 1600w"
+    "srcSet": "/images/editorial/veranderleiding-20261206-800.webp 800w, /images/editorial/veranderleiding-20261206.webp 1400w"
   },
   {
     "slug": "facilitair-manager",
@@ -191,20 +194,23 @@
   },
   {
     "slug": "office-manager",
-    "src": "/images/editorial/officebeheer-20261204.webp",
-    "alt": "Een eigentijdse kantoorvloer met ingerichte werkplekken en planten",
+    "src": "/images/editorial/officebeheer-20261206.webp",
+    "alt": "Een lichte kantoorruimte met ingerichte werkplekken en hoge ramen",
     "width": 1400,
     "height": 1000,
     "position": "50% 50%",
     "mobilePosition": "50% 50%",
-    "srcSet": "/images/editorial/officebeheer-20261204-800.webp 800w, /images/editorial/officebeheer-20261204.webp 1400w"
+    "srcSet": "/images/editorial/officebeheer-20261206-800.webp 800w, /images/editorial/officebeheer-20261206.webp 1400w"
   },
   {
     "slug": "administratief-medewerker",
-    "src": "/images/editorial/administratie-20261202.webp",
-    "alt": "Een medewerker verwerkt informatie achter een laptop op kantoor",
+    "src": "/images/editorial/administratie-20261206.webp",
+    "alt": "Een medewerker verwerkt informatie op een laptop in een lichte kantoorruimte",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "55% 45%",
+    "mobilePosition": "55% 40%",
+    "srcSet": "/images/editorial/administratie-20261206-800.webp 800w, /images/editorial/administratie-20261206.webp 1400w"
   },
   {
     "slug": "financieel-medewerker",
@@ -215,19 +221,22 @@
   },
   {
     "slug": "manager-bedrijfsvoering",
-    "src": "/images/editorial/teamoverleg-20261204.webp",
-    "alt": "Drie collega’s overleggen aan een tafel in een lichte kantoorruimte",
+    "src": "/images/editorial/teamoverleg-20261206.webp",
+    "alt": "Vier collega’s bespreken hun werk aan een tafel in een moderne vergaderruimte",
     "width": 1400,
     "height": 1000,
-    "position": "50% 45%",
+    "position": "50% 40%",
     "mobilePosition": "50% 40%",
-    "srcSet": "/images/editorial/teamoverleg-20261204-800.webp 800w, /images/editorial/teamoverleg-20261204.webp 1400w"
+    "srcSet": "/images/editorial/teamoverleg-20261206-800.webp 800w, /images/editorial/teamoverleg-20261206.webp 1400w"
   },
   {
     "slug": "overzicht",
-    "src": "/images/editorial/kandidaten-kennismaken-20261202.webp",
-    "alt": "Twee professionals maken kennis in een moderne kantoorruimte",
+    "src": "/images/editorial/kandidaten-kennismaken-20261206.webp",
+    "alt": "Drie professionals overleggen samen bij een beeldscherm",
     "width": 1400,
-    "height": 1000
+    "height": 1000,
+    "position": "50% 25%",
+    "mobilePosition": "50% 15%",
+    "srcSet": "/images/editorial/kandidaten-kennismaken-20261206-800.webp 800w, /images/editorial/kandidaten-kennismaken-20261206.webp 1400w"
   }
 ]

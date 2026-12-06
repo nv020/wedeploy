@@ -92,8 +92,10 @@ The article and index templates now use these six distinct, subject-specific sto
 
 ## Site-wide editorial photo review — 2 December 2026
 
-Current reviewed images are in `editorial/`. Each source, photographer and licence is recorded in `src/content/editorial-photo-sources.json`. These photographs illustrate the page subject; they are not portraits of Wedeploy staff or photographs of its premises or clients. The homepage hero and the real founder portrait are unchanged. Earlier inventory sections describe the legacy selection. Old files are retained for history; the source manifest records the current selection and deliberately retained images.
+Current reviewed images are in `editorial/`. Each source, photographer and licence is recorded in `src/content/editorial-photo-sources.json`. These photographs illustrate the page subject; they are not portraits of Wedeploy staff or photographs of its premises or clients. The homepage hero and the real founder portrait are unchanged. Earlier inventory sections describe the legacy selection. The source manifest records the current selection and deliberately retained images. Superseded public files may be removed after a subsequent review; Git retains their history.
 
-## Homepage review — 6 December 2026
+## Photo review — 6 December 2026
 
-`editorial/home-kantoor-20261206.webp` and its 900px version use the already licensed source `https://images.unsplash.com/photo-1606836591695-4d58a73eba1e`, re-exported at 1800 × 1200 and 900 × 600. A small meeting within a glass-walled workspace replaces the staged, close-up conversation. This photograph is illustrative and does not depict Wedeploy employees, premises or clients. The source and Unsplash License remain recorded in the editorial manifest. The earlier recruitment photograph is still used on the recruitment page.
+The homepage hero is restored to the original `attached_assets/hero-professionals.webp`. The photo below the homepage hero and the employer-page photograph have been replaced. Eight further conversation, team and workplace photographs have been updated after a visual review of all currently used website images.
+
+The current selection and exact sources are in `src/content/editorial-photo-sources.json`. New 1400 × 1000 and 800 × 571 WebP exports are in `editorial/`. Alternative desktop and mobile object positions preserve faces. The superseded conversation and team photographs have been removed from the public files, including the rejected two-person lounge photograph. The actual founder portrait and appropriate technical, property and workplace photographs are retained. Stock and generated photographs remain illustrative; they do not represent Wedeploy staff, clients or premises.

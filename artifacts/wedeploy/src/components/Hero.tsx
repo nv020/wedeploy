@@ -1,9 +1,18 @@
 import { EditorialPhoto } from './EditorialPhoto';
-import { sitePhotography } from '@/data/editorial-images';
+import heroImg from '@assets/hero-professionals.webp';
+
+const originalHero = {
+  src: heroImg,
+  alt: 'Twee professionals bespreken hun werk aan een tafel',
+  width: 900,
+  height: 600,
+  position: 'center top',
+  mobilePosition: 'center top',
+};
 
 export function Hero() {
   return <section id="home" className="home-hero bg-primary overflow-hidden relative min-h-[calc(100svh-68px)] flex flex-col">
-    <div className="home-hero-photo" aria-hidden="true"><EditorialPhoto photo={sitePhotography['home-kantoor']} priority decorative sizes="(min-width: 768px) 75vw, 100vw" /></div>
+    <div className="home-hero-photo" aria-hidden="true"><EditorialPhoto photo={originalHero} priority decorative sizes="(min-width: 768px) 75vw, 100vw" /></div>
     <div className="home-hero-shade" aria-hidden="true" />
     <div className="flex-1 flex items-center relative z-10 pb-8 pt-10 w-full">
       <div className="container mx-auto px-4 md:px-6 w-full">
