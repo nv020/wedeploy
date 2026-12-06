@@ -1,41 +1,27 @@
-import { PageLayout, Section, ActionLink, FAQ, ClosingCTA } from '@/components/PageLayout';
+import { PageLayout, Section, ClosingCTA } from '@/components/PageLayout';
 import { NumberedSection } from '@/components/PageSections';
-import { workingViaPage, workingViaRoutes, workingViaSteps, workingViaTerms, workingViaZzpTerms, workingViaPractical, workingViaFAQ } from '@/data/working-via';
 import '@/working-via.css';
 
-const contact = '/contact?type=kandidaat&onderwerp=Werken%20via%20Wedeploy#contact';
-
+const contact = '/contact?type=kandidaat&onderwerp=Werken%20bij%20Wedeploy#contact';
+const terms = [
+  { title: 'Salaris & arbeidsvoorwaarden', text: 'Je ontvangt gelijkwaardige arbeidsvoorwaarden, passend bij je functie en opdrachtgever.' },
+  { title: 'Pensioen', text: 'Je bouwt pensioen op via StiPP.' },
+  { title: 'Vakantie & verlof', text: 'Vakantiegeld, vakantiedagen en verlof volgens de toepasselijke arbeidsvoorwaarden.' },
+  { title: 'Persoonlijke begeleiding', text: 'Korte lijnen en een vast aanspreekpunt gedurende je opdracht.' },
+];
 export function WorkingViaWedeploy() {
-  return <PageLayout composition="direct" className="candidate-work-page" label={workingViaPage.label} title="Werken via Wedeploy"
-    intro="Via Wedeploy werk je in loondienst of als zzp’er aan een opdracht. Van de eerste kennismaking tot je start: dit kun je van ons verwachten."
-    cta="Stel jouw vraag" ctaHref={contact} secondary={{ label: 'Bekijk de stappen', href: '#zo-werkt-het' }}>
-    <nav className="work-page-links" aria-label="Op deze pagina"><div className="container mx-auto px-4 md:px-6">
-      <a href="#werkgever">Samenwerkingsvormen</a><a href="#zo-werkt-het">Van kennismaking tot start</a><a href="#arbeidsvoorwaarden">Loondienst</a><a href="#zzp">Zzp</a><a href="#praktisch">Praktische afspraken</a><a href="#vragen">Veelgestelde vragen</a>
-    </div></nav>
-
-    <Section id="werkgever" tone="white"><h2 className="section-title">Hoe werk je via Wedeploy?</h2>
-      <div className="work-routes">{workingViaRoutes.map(route => <article key={route.title}><h3>{route.title}</h3><p className="work-contract-party">{route.contract}</p><p>{route.text}</p><a className="inline-action" href={route.href}>{route.link}</a></article>)}</div>
-      <p className="work-other-routes">Bij werving & selectie kom je rechtstreeks bij de opdrachtgever in dienst. Bekijk onze <a className="inline-action" href="/vacatures">vacatures en opdrachten</a> of deel je beschikbaarheid voor <a className="inline-action" href="/zzp-opdrachten">zzp-opdrachten</a>.</p>
-    </Section>
-
-    <div id="zo-werkt-het"><NumberedSection eyebrow="Zo gaat het" title="Van kennismaking tot start" tone="wash" layout="rows"
-      items={workingViaSteps.map(step => ({ title: step.title, body: <p>{step.text}</p> }))} /></div>
-
-    <Section id="arbeidsvoorwaarden" navy><div className="work-section-heading"><h2 className="section-title">In loondienst bij Wedeploy</h2><p>Bij detachering en detavast ben je werknemer van Wedeploy. Dit regelen we voor je.</p></div>
-      <dl className="work-terms">{workingViaTerms.map(term => <div key={term.title}><dt>{term.title}</dt><dd>{term.text}{term.href && <a className="work-term-link" href={term.href}>{term.link}</a>}</dd></div>)}</dl>
-    </Section>
-
-    <Section id="zzp" tone="wash"><div className="work-section-heading"><h2 className="section-title">Werken als zzp’er</h2><p>Je contracteert rechtstreeks met de opdrachtgever of met Wedeploy. In beide gevallen leggen we deze zaken vast.</p></div>
-      <dl className="work-terms">{workingViaZzpTerms.map(term => <div key={term.title}><dt>{term.title}</dt><dd>{term.text}</dd></div>)}</dl>
-    </Section>
-
-    <Section id="praktisch" tone="white"><div className="work-practical"><header><h2 className="section-title">Tijdens je opdracht</h2><p>Je weet wie je kunt bellen en hoe je uren en kosten doorgeeft.</p></header>
-      <dl>{workingViaPractical.map(item => <div key={item.title}><dt>{item.title}</dt><dd>{item.text}</dd></div>)}</dl>
-    </div></Section>
-
-    <Section tone="wash" className="work-documents"><div><h2 className="section-title">Je persoonlijke voorwaarden en handboek</h2><p>Je persoonlijke voorwaarden staan in je voorstel en overeenkomst. Bij loondienst ontvang je waar nodig een pro-forma loonberekening, zodat je inzicht krijgt in je verwachte nettosalaris.</p><p>Het personeelshandboek is bedoeld voor medewerkers in loondienst. Als het bij jouw overeenkomst hoort, sturen we bij ondertekening de bijbehorende versie mee.</p><ActionLink secondary href={contact}>Stel je vraag over de voorwaarden</ActionLink></div></Section>
-
-    <div id="vragen"><FAQ items={workingViaFAQ} showMore={false} /></div>
-    <ClosingCTA title="Wat wordt jouw volgende stap?" text="Vertel welk werk je zoekt en wanneer je beschikbaar bent. We maken graag kennis." label="Plan een kennismaking" href={contact} />
+  return <PageLayout composition="direct" className="candidate-work-page" label="Werken bij Wedeploy" title="Jouw expertise. Nieuwe mogelijkheden."
+    intro="In dienst bij Wedeploy, aan de slag bij onze opdrachtgevers. Met heldere arbeidsvoorwaarden, persoonlijke begeleiding en ruimte voor jouw ambities."
+    cta="Bekijk onze vacatures" ctaHref="/vacatures" secondary={{ label: 'Maak kennis', href: contact }}>
+    <Section id="werkgever" tone="white"><div className="work-section-heading"><h2 className="section-title">Goed geregeld, vanaf het begin.</h2><p>Je werkt aan opdrachten die aansluiten bij jouw kennis, ervaring en ambities. Wedeploy is jouw werkgever en blijft gedurende de opdracht jouw aanspreekpunt. Bij detavast werk je bovendien met uitzicht op een overstap naar de opdrachtgever.</p></div></Section>
+    <Section id="arbeidsvoorwaarden" navy><h2 className="section-title">Wat je van ons mag verwachten</h2><dl className="work-terms">{terms.map(term => <div key={term.title}><dt>{term.title}</dt><dd>{term.text}{term.title === 'Pensioen' && <a className="work-term-link" href="https://www.stippensioen.nl/">Meer over StiPP</a>}</dd></div>)}</dl></Section>
+    <div id="zo-werkt-het"><NumberedSection eyebrow="Zo werken we samen" title="Van kennismaking tot start" tone="wash" layout="rows" items={[
+      { title: 'Kennismaking', body: <p>We leren je kennen en bespreken jouw ambities.</p> },
+      { title: 'De juiste match', body: <p>We zoeken een opdracht die bij je past.</p> },
+      { title: 'Persoonlijk voorstel', body: <p>Je ontvangt een voorstel met je arbeidsvoorwaarden.</p> },
+      { title: 'Aan de slag', body: <p>Na ondertekening start je bij de opdrachtgever.</p> },
+    ]} /></div>
+    <Section tone="white" className="work-documents"><div><h2 className="section-title">Personeelshandboek</h2><p>Voor aanvang van je dienstverband ontvang je ons personeelshandboek. Hierin vind je alle praktische informatie en afspraken rondom jouw dienstverband.</p></div></Section>
+    <ClosingCTA title="Wat wordt jouw volgende stap?" text="We maken graag kennis met je." label="Plan een kennismaking" href={contact} />
   </PageLayout>;
 }
