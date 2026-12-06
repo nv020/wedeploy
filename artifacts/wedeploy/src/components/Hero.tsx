@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-import heroImg from "@assets/hero-professionals.webp";
+const heroImg = "/images/editorial/recruitment-gesprek-20261204-v2.webp";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -27,12 +27,12 @@ export function Hero() {
       >
         <img
           src={heroImg}
-          alt="Twee mensen in gesprek aan een tafel met een laptop"
+          alt="Twee professionals in gesprek in een moderne kantoorruimte"
           className="w-full h-full object-cover"
-          style={{ objectPosition: "center top" }}
+          style={{ objectPosition: "60% 40%" }}
           loading="eager"
           fetchPriority="high"
-          width="1200" height="800"
+          width="1600" height="1000"
         />
         {/* Strong navy gradient masking left into text column */}
         <div
