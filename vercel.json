@@ -4,9 +4,15 @@
   "installCommand": "pnpm install",
   "framework": null,
   "functions": {
-    "api/kluis-test.ts": { "includeFiles": "shared/kluis-testprofiel.pdf" }
+    "api/kluis-test.ts": {
+      "includeFiles": "shared/kluis-testprofiel.pdf"
+    }
   },
   "rewrites": [
+    {
+      "source": "/kandidaatinformatie",
+      "destination": "/api/kandidaatinformatie"
+    },
     {
       "source": "/api/(.*)",
       "destination": "/api/$1"
