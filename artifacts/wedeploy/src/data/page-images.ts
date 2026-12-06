@@ -4,6 +4,7 @@ export type PageImage = { src: string; alt: string; width: number; height: numbe
 export const pageImages: Record<string, PageImage> = {
   "Opdrachtgevers": sitePhotography["teamoverleg"],
   "Vacatures & opdrachten": sitePhotography["vacature-werkplek"],
+  "Werken bij Wedeploy": sitePhotography["werken-bij-wedeploy-werkplek"],
   "Projectmanagement & PMO": sitePhotography["projectplanning"],
   "Facility Management": sitePhotography["werkomgeving"],
   "Vastgoed & huisvesting": sitePhotography["vastgoedportefeuille"],

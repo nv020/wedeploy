@@ -466,6 +466,21 @@
       "photographer": "Zulfugar Karimov",
       "photographer_url": "https://unsplash.com/@zulfugarkarimov",
       "license": "https://unsplash.com/license"
+    },
+    {
+      "key": "werken-bij-wedeploy-werkplek",
+      "src": "/images/editorial/werken-bij-wedeploy-werkplek.webp",
+      "alt": "Laptop en notitieboek op een licht bureau, met pennen en een plant",
+      "width": 1400,
+      "height": 1000,
+      "position": "50% 50%",
+      "mobilePosition": "50% 50%",
+      "srcSet": "/images/editorial/werken-bij-wedeploy-werkplek-800.webp 800w, /images/editorial/werken-bij-wedeploy-werkplek.webp 1400w",
+      "source": "https://images.unsplash.com/photo-1561746254-01c437a23518",
+      "photographer": "Monica Sauro",
+      "photographer_url": "https://unsplash.com/@monicasauro",
+      "license": "https://unsplash.com/license",
+      "note": "A people-free workspace illustration for the employee page; not an actual Wedeploy desk or workplace. Reviewed for laptop/notebook visibility in desktop and mobile crops."
     }
   ],
   "retained": [

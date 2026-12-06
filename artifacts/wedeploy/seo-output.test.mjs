@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import sharp from 'sharp';
 
 const root = fileURLToPath(new URL('./dist/public/', import.meta.url));
 const sitemap = await readFile(path.join(root, 'sitemap.xml'), 'utf8');
@@ -67,4 +68,36 @@ test('the employee page and its search data describe employment, without stale Z
     .flatMap(match => JSON.parse(match[1])['@graph'] ?? []);
   assert(!graph.some(item => item['@type'] === 'FAQPage'));
   assert.doesNotMatch(graph.find(item => item['@type'] === 'WebPage').description, /zzp/i);
+});
+
+test('page previews and image sitemap entries refer to visible photographs with accurate descriptions and dimensions', async () => {
+  const attributes = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([, key, value]) => [key, value]));
+  const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
+  const sizes = new Map();
+  for (const [route, page] of html) {
+    const graph = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .flatMap(match => JSON.parse(match[1])['@graph'] ?? []);
+    const primary = graph.find(item => item['@type'] === 'WebPage').primaryImageOfPage;
+    const main = page.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? '';
+    const photographs = [...main.matchAll(/<img\b[^>]*>/g)].map(([tag]) => attributes(tag)).filter(image => image.alt?.trim());
+    if (!photographs.length) { assert.equal(primary, undefined, route); continue; }
+    assert(primary, `No preferred image for ${route}`);
+    const photograph = photographs.find(image => `https://www.wedeploy.nl${decode(image.src)}` === primary.contentUrl);
+    assert(photograph, `Preview is absent from page content: ${route}`);
+    assert.equal(primary.description, decode(photograph.alt), route);
+    if (!sizes.has(primary.contentUrl)) sizes.set(primary.contentUrl, await sharp(path.join(root, new URL(primary.contentUrl).pathname.slice(1))).metadata());
+    const dimensions = sizes.get(primary.contentUrl);
+    assert.equal(primary.width, dimensions.width, route);
+    assert.equal(primary.height, dimensions.height, route);
+    const metadata = new Map([...page.matchAll(/<meta\b[^>]*>/g)].map(([tag]) => {
+      const values = attributes(tag); return [values.property ?? values.name, decode(values.content ?? '')];
+    }));
+    for (const name of ['og:image', 'og:image:secure_url', 'twitter:image']) assert.equal(metadata.get(name), primary.contentUrl, `${route}: ${name}`);
+    for (const name of ['og:image:alt', 'twitter:image:alt']) assert.equal(metadata.get(name), primary.description, `${route}: ${name}`);
+    assert.equal(Number(metadata.get('og:image:width')), dimensions.width, route);
+    assert.equal(Number(metadata.get('og:image:height')), dimensions.height, route);
+    assert.equal(metadata.get('og:image:type'), `image/${dimensions.format === 'jpeg' ? 'jpeg' : dimensions.format}`, route);
+    const entry = sitemap.match(new RegExp(`<url><loc>https://www\\.wedeploy\\.nl${route.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>([\\s\\S]*?)</url>`))?.[1];
+    assert(entry?.includes(`<image:loc>${primary.contentUrl}</image:loc>`), `Image missing from sitemap: ${route}`);
+  }
 });

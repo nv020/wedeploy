@@ -99,3 +99,9 @@ Current reviewed images are in `editorial/`. Each source, photographer and licen
 The homepage hero is restored to the original `attached_assets/hero-professionals.webp`. The photo below the homepage hero and the employer-page photograph have been replaced. Eight further conversation, team and workplace photographs have been updated after a visual review of all currently used website images.
 
 The current selection and exact sources are in `src/content/editorial-photo-sources.json`. New 1400 × 1000 and 800 × 571 WebP exports are in `editorial/`. Alternative desktop and mobile object positions preserve faces. The superseded conversation and team photographs have been removed from the public files, including the rejected two-person lounge photograph. The actual founder portrait and appropriate technical, property and workplace photographs are retained. Stock and generated photographs remain illustrative; they do not represent Wedeploy staff, clients or premises.
+
+## Employee page and image metadata — 6 December 2026
+
+`editorial/werken-bij-wedeploy-werkplek.webp` and its 800px version use Monica Sauro’s photograph: https://images.unsplash.com/photo-1561746254-01c437a23518, under the Unsplash License. It shows a laptop and notebook on a light desk without people. It illustrates the employee page and does not depict a Wedeploy workplace.
+
+The other public pages have been checked for photography. FAQ and privacy pages remain text focused. The homepage hero and approved photography are retained. Informative photographs have visual descriptions; repeated decorative thumbnails keep empty alt text for accessibility. Generated page previews, primary-image schema and image sitemap entries now use photographs actually present in each page’s main content, with their real dimensions and descriptions.

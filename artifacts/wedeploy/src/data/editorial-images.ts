@@ -286,5 +286,14 @@ export const sitePhotography: Record<string, PageImage> = {
     "position": "50% 45%",
     "mobilePosition": "50% 40%",
     "srcSet": "/images/editorial/agendabeheer-20261204-800.webp 800w, /images/editorial/agendabeheer-20261204.webp 1400w"
+  },
+  "werken-bij-wedeploy-werkplek": {
+    "src": "/images/editorial/werken-bij-wedeploy-werkplek.webp",
+    "alt": "Laptop en notitieboek op een licht bureau, met pennen en een plant",
+    "width": 1400,
+    "height": 1000,
+    "position": "50% 50%",
+    "mobilePosition": "50% 50%",
+    "srcSet": "/images/editorial/werken-bij-wedeploy-werkplek-800.webp 800w, /images/editorial/werken-bij-wedeploy-werkplek.webp 1400w"
   }
 };
