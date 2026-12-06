@@ -8,7 +8,7 @@ process.env.NODE_ENV = 'production';
 await rm(path.join(root, 'dist/public'), { recursive: true, force: true });
 await build({ configFile: path.join(root, 'vite.config.ts') });
 await build({ configFile: path.join(root, 'vite.config.ts'), build: { ssr: path.join(root, 'src/entry-server.tsx'), outDir: path.join(root, 'dist/server'), emptyOutDir: true } });
-const { render, pages, siteUrl, vacancies, publicVacancies, diensten, faqItems, knowledgeArticles, functionPages, hiringPages, commercialPages, workingViaPage, workingViaFAQ } = await import(pathToFileURL(path.join(root, 'dist/server/entry-server.js')).href);
+const { render, pages, siteUrl, vacancies, publicVacancies, diensten, faqItems, knowledgeArticles, functionPages, hiringPages, commercialPages } = await import(pathToFileURL(path.join(root, 'dist/server/entry-server.js')).href);
 const output = path.join(root, 'dist/public');
 const template = await readFile(path.join(output, 'index.html'), 'utf8');
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
@@ -29,7 +29,6 @@ for (const page of pages) {
   const graph = [{ '@type': 'WebPage', '@id': url + '#webpage', url, name: page.title, description: page.description, inLanguage: 'nl-NL', isPartOf: { '@id': siteUrl + '/#website' }, about: { '@id': siteUrl + '/#organization' } }];
   if (page.path !== '/') graph.push({ '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl + '/' }, ...((article || role || hiring || commercial) ? [{ '@type': 'ListItem', position: 2, name: commercial ? commercial.parent.label : article ? 'Kennisbank' : role ? 'Functies' : 'Werving & selectie', item: siteUrl + (commercial ? commercial.parent.href : article ? '/kennisbank' : role ? '/functies' : '/werving-selectie') }] : []), { '@type': 'ListItem', position: (article || role || hiring || commercial) ? 3 : 2, name: page.label, item: url }] });
   if (page.path === '/veelgestelde-vragen') graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: faqItems.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });
-  if (page.path === workingViaPage.path) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: workingViaFAQ.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });
   if (article) {
     graph.push({ '@type': 'Article', '@id': url + '#article', headline: article.title, description: article.description, image: [siteUrl + article.image.src], datePublished: article.updated + 'T09:00:00+02:00', dateModified: article.updated + 'T09:00:00+02:00', inLanguage: 'nl-NL', author: { '@type': 'Organization', name: 'Wedeploy', url: siteUrl + '/over-ons' }, publisher: { '@id': siteUrl + '/#organization' }, mainEntityOfPage: { '@id': url + '#webpage' } });
     if (article.faq.length) graph.push({ '@type': 'FAQPage', '@id': url + '#faq', mainEntity: article.faq.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) });

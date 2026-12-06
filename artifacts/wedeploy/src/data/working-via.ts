@@ -1,8 +1,8 @@
 export const workingViaPage = {
   path: '/werken-via-wedeploy',
   label: 'Werken via Wedeploy',
-  title: 'Werken via Wedeploy | Loondienst en zzp',
-  description: 'Werken via Wedeploy in loondienst of als zzp’er. Lees hoe de kennismaking, je overeenkomst, salaris of tarief, StiPP-pensioen en begeleiding zijn geregeld.',
+  title: 'Werken via Wedeploy | Detachering en detavast',
+  description: 'In dienst bij Wedeploy en aan de slag bij een opdrachtgever. Lees meer over je arbeidsvoorwaarden, StiPP-pensioen en het traject naar je eerste werkdag.',
 };
 
 export const workingViaRoutes = [
