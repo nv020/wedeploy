@@ -12,7 +12,7 @@
       "destination": "/api/$1"
     }
   ],
-  "cleanUrls": false,
+  "cleanUrls": true,
   "redirects": [
     {
       "source": "/facility-recruitment",
