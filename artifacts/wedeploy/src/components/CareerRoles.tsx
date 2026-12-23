@@ -7,7 +7,7 @@ const roles = [
   { title: "Workplace manager", text: "Organiseer een werkomgeving die past bij de mensen die er werken. Je verbindt gebruikerswensen, werkplekken en facilitaire dienstverlening." },
   { title: "Hospitality", text: "Zorg voor een gastvrije ontvangst en goede service op locatie. We maken kennis met hospitality managers, receptiemedewerkers en frontoffice-professionals." },
   { title: "Administratie & support", text: "Ondersteun een team met overzicht en nauwkeurigheid. Voor administratief medewerkers, office managers, managementassistenten en projectassistenten." },
-  { title: "Management & leiding", text: "Geef richting aan een team of afdeling. Deel jouw ervaring als teamleider, operations manager of interim manager en vertel welke opgave bij je past." },
+  { title: "Management en ondersteuning", text: "Geef richting aan een team of afdeling. Deel jouw ervaring als teamleider, operations manager of interim manager en vertel welke opgave bij je past." },
   { title: "Vastgoedbeheerder", text: "Beheer gebouwen en onderhoud. Je houdt overzicht op de portefeuille, leveranciers en gebruikersvragen. Ook voor property managers." },
   { title: "Projectleider huisvesting", text: "Organiseer een renovatie, verhuizing of nieuwe werkplek. Je vertaalt gebruikerswensen naar een uitvoerbaar plan en begeleidt de uitvoering." },
   { title: "Contractmanager facilitaire diensten", text: "Maak afspraken met dienstverleners en houd grip op kwaliteit en prestaties. Voor professionals met ervaring in facilitaire contracten en leveranciersregie." },

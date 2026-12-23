@@ -6,7 +6,7 @@ export const serviceDetails: Record<string, { employer: string; professional: st
     employerPath: "/werving-selectie", candidatePath: "/vacatures?type=kandidaat&onderwerp=Vaste%20functie#inschrijven",
   },
   interim: {
-    employer: "Voor tijdelijke leiding, een project of specialistische kennis. We brengen het resultaat, de verantwoordelijkheden en de looptijd in kaart. Vervolgens zoeken we een zelfstandige professional met passende ervaring en beschikbaarheid.",
+    employer: "Voor tijdelijk management, een project of specialistische kennis. We brengen het resultaat, de verantwoordelijkheden en de looptijd in kaart. Vervolgens zoeken we een zelfstandige professional met passende ervaring en beschikbaarheid.",
     professional: "Als zzp’er deel je jouw expertise, relevante opdrachten en beschikbaarheid. We bespreken de inhoud en voorwaarden voordat we je voorstellen. Je bepaalt zelf of de opdracht bij je past.",
     agreements: "Opdracht, inzet, tarief en verantwoordelijkheden. We bekijken per situatie of zelfstandige inzet past.",
     employerPath: "/interim-zzp", candidatePath: "/zzp-opdrachten",

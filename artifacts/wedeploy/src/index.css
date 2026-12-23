@@ -279,7 +279,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 
 /* Editorial rhythm, with small screens as the starting point. */
 .page-title { font-size: clamp(2rem, 6vw, 4.25rem); text-wrap: balance; }
-h1, h2, h3 { text-wrap: balance; overflow-wrap: normal; word-break: normal; hyphens: none; }
+h1, h2, h3 { text-wrap: balance; overflow-wrap: normal; word-break: normal; hyphens: auto; }
 main, .grid > *, .flex > * { min-width: 0; }
 input, textarea, select { font-size: 16px; }
 a[href^="mailto:"] { overflow-wrap: anywhere; }
@@ -1030,7 +1030,7 @@ main a, main button { text-wrap: balance; }
 /* Recruitment pages: a shared visual language, different compositions per audience. */
 .recruit-page { --recruit-ink: #172641; --recruit-rule: #d6dce4; }
 .recruit-page .agency-intro { padding-bottom: clamp(2.5rem, 6vw, 6rem); }
-.recruit-page .intro-content .page-title { font-size: clamp(2.2rem, 5.5vw, 5.3rem); letter-spacing: -.065em; line-height: 1.02; max-width: 15ch; overflow-wrap: anywhere; }
+.recruit-page .intro-content .page-title { font-size: clamp(2.2rem, 5.5vw, 5.3rem); letter-spacing: -.065em; line-height: 1.02; max-width: 100%; overflow-wrap: normal; }
 .recruit-page .agency-intro .hero-media { border-radius: 1rem; max-height: none; }
 .recruit-main .agency-intro .hero-media { border-radius: .5rem 5rem .5rem .5rem; }
 .recruit-facility .agency-intro { background: #eaf3f5; color: var(--recruit-ink); }
@@ -1052,7 +1052,7 @@ main a, main button { text-wrap: balance; }
 .recruit-roles li { border-top: 1px solid var(--recruit-rule); }
 .recruit-roles li:last-child { border-bottom: 1px solid var(--recruit-rule); }
 .recruit-roles a { min-height: 4rem; display: grid; align-items: baseline; grid-template-columns: minmax(0,1fr) auto; gap: .5rem; padding: 1rem .2rem; }
-.recruit-roles strong { display: block; font-size: clamp(1.05rem, 2vw, 1.5rem); letter-spacing: -.025em; hyphens: auto; overflow-wrap: anywhere; }
+.recruit-roles strong { display: block; font-size: clamp(1.05rem, 2vw, 1.5rem); letter-spacing: -.025em; hyphens: auto; overflow-wrap: normal; }
 .recruit-roles a span span { display: block; color: hsl(var(--muted-foreground)); font-size: .9rem; line-height: 1.6; margin-top: .25rem; }
 .recruit-roles a:hover strong, .recruit-directory a:hover strong { text-decoration: underline; text-underline-offset: .24em; }
 .recruit-selection ul { margin: 0; padding: 0; list-style: none; }

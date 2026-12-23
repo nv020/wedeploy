@@ -18,7 +18,7 @@
   --brand-inset:max(var(--brand-gutter),calc((100% - var(--brand-frame))/2 + var(--brand-gutter)));
   --brand-section:clamp(2.5rem,5vw,4.75rem);
   --brand-h1:clamp(2.5rem,4.9vw,4.8rem);
-  --brand-h2:clamp(2rem,3.8vw,3.55rem);
+  --brand-h2:clamp(1.95rem,3.8vw,3.25rem);
   --brand-h3:clamp(1.2rem,1.8vw,1.6rem);
   --layout-max:var(--brand-frame);
   --layout-gutter:var(--brand-gutter);
@@ -43,8 +43,8 @@
 }
 .brand-site .container {width:100%;max-width:var(--brand-frame);margin-inline:auto;padding-inline:var(--brand-gutter);box-sizing:border-box;}
 .brand-site main {font-size:1rem;line-height:1.65;}
-.brand-site main :is(h1,h2,h3) {font-family:'Plus Jakarta Sans',sans-serif;overflow-wrap:break-word;}
-.brand-site main h2 {font-weight:800;line-height:1.08;letter-spacing:-.05em;text-wrap:pretty;}
+.brand-site main :is(h1,h2,h3) {font-family:'Plus Jakarta Sans',sans-serif;overflow-wrap:normal;word-break:normal;hyphens:auto;}
+.brand-site main h2 {font-weight:800;line-height:1.08;letter-spacing:-.05em;text-wrap:balance;}
 .brand-site main h3 {font-weight:750;line-height:1.23;letter-spacing:-.025em;}
 .brand-site main p {text-wrap:pretty;}
 .brand-site main .eyebrow {color:var(--brand-blue);font-size:.875rem;letter-spacing:0;font-weight:650;text-transform:none;}
@@ -87,7 +87,7 @@
 .brand-site.page-shell .agency-intro {background:var(--brand-paper);color:var(--brand-navy);padding-block:1.25rem clamp(2.4rem,4.5vw,4.5rem);border-bottom:1px solid var(--brand-rule);}
 .brand-site.page-shell .intro-breadcrumb {font-size:.8rem;color:var(--brand-muted);opacity:1;margin-bottom:clamp(1rem,2vw,2rem);}
 .brand-site.page-shell .agency-intro .intro-content .page-title {
-  color:var(--brand-navy);font-size:var(--brand-h1);line-height:1.045;font-weight:800;letter-spacing:-.055em;max-width:18ch;margin-bottom:1rem;text-align:left;text-wrap:pretty;overflow-wrap:break-word;
+  color:var(--brand-navy);font-size:var(--brand-h1);line-height:1.045;font-weight:800;letter-spacing:-.055em;max-width:100%;margin-bottom:1rem;text-align:left;text-wrap:balance;overflow-wrap:normal;
 }
 .brand-site.page-shell.composition-reading .agency-intro .intro-content .page-title {font-size:clamp(2.25rem,4vw,3.8rem);max-width:24ch;}
 .brand-site.page-shell.composition-direct .agency-intro .intro-content .page-title {font-size:clamp(2.3rem,4vw,4rem);}
@@ -104,7 +104,7 @@
 .brand-site.page-shell main .section-wash {background:var(--brand-wash);}
 .brand-site.page-shell main .section-navy {background:var(--brand-navy);color:white;}
 .brand-site.page-shell main .agency-section :is(.section-title,.editorial-composition h2,.numbered-composition h2,.statement-composition h2,.recruit-split h2,.commercial-composition h2,.scenario-composition h2,.faq-title) {
-  font-size:var(--brand-h2);font-weight:800;line-height:1.08;letter-spacing:-.048em;text-align:left;text-wrap:pretty;
+  font-size:var(--brand-h2);font-weight:800;line-height:1.08;letter-spacing:-.048em;text-align:left;text-wrap:balance;
 }
 .brand-site.page-shell.composition-reading main .agency-section :is(h2,.section-title) {font-size:clamp(1.6rem,2.5vw,2.3rem);line-height:1.2;letter-spacing:-.035em;}
 .brand-site.page-shell .section-navy :is(h2,h3,.section-title,.eyebrow) {color:white;}
@@ -113,14 +113,14 @@
 .brand-site.page-shell .agency-section :is(.editorial-body,.numbered-copy,.commercial-copy,.recruit-copy) {line-height:1.7;}
 .brand-site.page-shell .agency-section :is(.editorial-composition,.numbered-composition,.statement-composition,.commercial-composition,.recruit-split) {min-width:0;}
 .brand-site.page-shell .agency-section :is(.editorial-offset,.sector-intro .editorial-body,.commercial-opening .commercial-copy) {margin-inline-start:0;}
-.brand-site.page-shell .agency-closing {background:var(--brand-navy);color:white;padding-block:clamp(2rem,4vw,3.5rem);}
-.brand-site.page-shell .agency-closing h2 {color:white;font-size:clamp(2rem,3.5vw,3.2rem);font-weight:800;line-height:1.1;letter-spacing:-.045em;}
-.brand-site.page-shell .agency-closing p {color:#dfe8f3;}
-.brand-site.page-shell .agency-closing .secondary-action {color:var(--brand-sky);}
-.brand-site.page-shell .agency-closing .page-action {color:var(--brand-navy);background:var(--brand-sky);}
-.brand-site.page-shell .agency-closing .page-action:hover {color:var(--brand-navy);background:white;}
-.brand-site.page-shell .closing-portrait figcaption {color:white;}
-.brand-site.page-shell .closing-portrait figcaption span {color:#c1d9ed;}
+.brand-site.page-shell .agency-closing {background:var(--brand-sky);color:var(--brand-navy);padding-block:clamp(2rem,4vw,3.5rem);}
+.brand-site.page-shell .agency-closing h2 {color:var(--brand-navy);font-size:clamp(2rem,3.5vw,3.2rem);font-weight:800;line-height:1.1;letter-spacing:-.045em;}
+.brand-site.page-shell .agency-closing p {color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing .secondary-action {color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing .page-action {color:white;background:var(--brand-navy);border-color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing .page-action:hover {color:var(--brand-navy);background:white;border-color:white;}
+.brand-site.page-shell .closing-portrait figcaption {color:var(--brand-navy);}
+.brand-site.page-shell .closing-portrait figcaption span {color:var(--brand-body);}
 .brand-site.page-shell .closing-portrait img {border-radius:var(--brand-radius);}
 .brand-site.page-shell .next-reading {padding-block:clamp(1.8rem,3vw,2.75rem);}
 .brand-site.page-shell .next-reading h2 {font-size:clamp(1.5rem,2.4vw,2rem);}
@@ -425,7 +425,7 @@
 .brand-site.page-shell main .agency-section > .container > h2 {font-size:var(--brand-h2);font-weight:800;line-height:1.08;letter-spacing:-.048em;}
 .brand-site.page-shell.composition-reading main .agency-section > .container > h2 {font-size:clamp(1.6rem,2.5vw,2.3rem);}
 .brand-site.page-shell .agency-section .role-directory :is(.directory-item h3,.vacancy-directory h3) {font-size:var(--brand-h3);}
-.brand-site.page-shell .agency-closing .closing-actions .secondary-action {color:var(--brand-sky);}
+.brand-site.page-shell .agency-closing .closing-actions .secondary-action {color:var(--brand-navy);}
 .brand-site.page-shell .agency-closing .closing-composition.closing-with-portrait {align-items:center;}
 .brand-site.page-shell .agency-intro.hero-contact {padding-bottom:2.5rem;}
 .brand-site.home-shell main > .brand-services .brand-services-heading h2,.brand-site.home-shell main > .brand-vision h2 {font-size:var(--brand-h2);}
@@ -486,3 +486,66 @@
   .brand-footer-about p {max-width:44ch;}
   .brand-footer-contact {border-top:1px solid rgba(255,255,255,.15);padding-top:1.5rem;}
 }
+
+
+/* Final typographic pass: headings wrap on words, not arbitrary letters.
+   Narrow editorial columns use their own width instead of the viewport. */
+.brand-site main :is(h1,h2,h3,h4),
+.brand-site.page-shell .agency-intro .intro-content .page-title,
+.brand-site.page-shell main .agency-section :is(h2,h3),
+.brand-site main .available-profile h3 {
+  overflow-wrap:normal;word-break:normal;hyphens:auto;text-wrap:balance;
+}
+.brand-site.page-shell .agency-intro .intro-content .page-title {max-width:100%;}
+.brand-site.page-shell .agency-intro:not(.hero-with-image) .intro-content .page-title {max-width:min(24ch,100%);}
+.brand-site.page-shell .agency-section :is(.editorial-composition,.numbered-composition,.commercial-composition,.scenario-composition,.recruit-split) {align-items:start;}
+.brand-site.page-shell .agency-section :is(.editorial-body,.numbered-copy,.commercial-copy,.recruit-copy) {align-content:start;align-self:start;}
+.brand-site.page-shell .editorial-body {gap:.9rem;}
+.brand-site.page-shell .editorial-body > p {margin-block:0;}
+.brand-site.page-shell .editorial-body > a {margin-top:.25rem;}
+.brand-site.page-shell .statement-body {align-content:start;}
+.brand-site main .page-faq .faq-composition header {min-width:0;}
+.brand-site main .page-faq .faq-title {max-width:100%;font-size:clamp(1.9rem,3.25vw,3.15rem);}
+.brand-site main .page-faq .faq-item summary {overflow-wrap:normal;word-break:normal;hyphens:auto;}
+.brand-site main .role-directory :is(h3,strong),.brand-site .brand-footer-nav a {overflow-wrap:normal;word-break:normal;hyphens:auto;}
+.brand-site.page-shell .agency-closing :is(.secondary-action,.inline-action) {color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing :is(a,button):focus-visible {outline-color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing .closing-composition p {color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing .closing-portrait figcaption :is(span,strong) {color:var(--brand-navy);}
+.brand-site.page-shell .agency-closing .closing-actions {align-items:center;}
+.brand-site.page-shell .agency-closing .closing-actions .secondary-action:hover {color:var(--brand-navy);text-decoration:underline;}
+.brand-site.home-shell .brand-registration {align-items:center;}
+.brand-site.home-shell .brand-hero-copy h1 {hyphens:none;text-wrap:normal;}
+@media(min-width:768px){
+  .brand-site main .page-faq .faq-composition {grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(1.5rem,4vw,4rem);}
+}
+@media(min-width:768px) and (max-width:1000px){
+  .brand-site.page-shell .agency-section :is(.editorial-composition,.numbered-composition,.commercial-composition,.scenario-composition,.recruit-split) {grid-template-columns:minmax(0,1fr);}
+}
+@supports(font-size:1cqi){
+  .brand-site.page-shell .agency-intro .intro-content,
+  .brand-site.page-shell .agency-section :is(.editorial-composition,.numbered-composition,.statement-composition,.commercial-composition,.scenario-composition,.recruit-split) > header,
+  .brand-site main .page-faq .faq-composition > header,
+  .brand-site main .role-directory.available-directory > .available-profile {container-type:inline-size;}
+  .brand-site.page-shell .agency-intro.hero-with-image .intro-content .page-title {font-size:min(var(--brand-h1),10cqi);}
+  .brand-site.page-shell.composition-reading .agency-intro.hero-with-image .intro-content .page-title {font-size:min(clamp(2.05rem,4vw,3.8rem),10cqi);}
+  .brand-site.page-shell .agency-section :is(.editorial-composition,.numbered-composition,.statement-composition,.commercial-composition,.scenario-composition,.recruit-split) > header h2 {font-size:min(var(--brand-h2),10cqi);}
+  .brand-site main .page-faq .faq-composition > header .faq-title {font-size:min(clamp(1.9rem,3.5vw,3.2rem),12cqi);}
+  .brand-site main .role-directory.available-directory > .available-profile h3 {font-size:min(clamp(1.1rem,1.65vw,1.45rem),7.5cqi);}
+}
+@media(max-width:767px){
+  .brand-site.page-shell .agency-intro .intro-content .page-title {font-size:clamp(1.95rem,7.4vw,3.55rem);}
+  .brand-site.page-shell.composition-reading .agency-intro .intro-content .page-title {font-size:clamp(1.95rem,6.6vw,3rem);}
+  .brand-site.page-shell .agency-section :is(.editorial-composition,.numbered-composition,.statement-composition,.commercial-composition,.scenario-composition,.recruit-split) > header h2 {font-size:clamp(1.9rem,6.6vw,2.7rem);}
+  .brand-site main .page-faq .faq-composition > header .faq-title {font-size:clamp(1.9rem,6.6vw,2.7rem);}
+  .brand-site.page-shell .agency-closing .closing-actions {gap:.5rem 1rem;flex-wrap:wrap;}
+  .brand-site.page-shell .agency-closing .closing-composition {gap:1.25rem;}
+}
+@media(max-width:380px){
+  .brand-site.page-shell .agency-intro .intro-content .page-title {font-size:clamp(1.75rem,8vw,2rem);}
+  .brand-site main .page-faq .faq-composition > header .faq-title {font-size:clamp(1.75rem,8vw,2rem);}
+}
+
+/* After fonts load, the longest unbreakable word is fitted if required. */
+.brand-site main :is(h1,h2,h3)[data-words-fit] {hyphens:none!important;word-break:normal!important;overflow-wrap:normal!important;}
+.brand-site main :is(h1,h2,h3)[data-heading-fitted] {font-size:var(--fitted-heading-size)!important;}
