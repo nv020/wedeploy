@@ -21,8 +21,7 @@ export function Home() {
         <ProfessionalPreview />
         <VacaturePreview />
         <FAQ items={homeFAQ} />
-        <section className="brand-contact-band"><div className="container mx-auto"><h2>Laten we kennismaken.</h2><p>Vertel ons wat je zoekt. We denken graag met je mee.</p><a className="brand-button brand-button-primary" href="#contact">Neem contact op</a></div></section>
-        <ContactSection showProfile heading="Hoe kunnen we je helpen?" />
+        <ContactSection showProfile heading="Laten we kennismaken." />
       </main>
       <Footer />
     </div>

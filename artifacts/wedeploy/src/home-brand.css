@@ -232,3 +232,172 @@
   .home-shell .brand-hero-copy h1 { font-size: 2.55rem; }
   .home-shell .brand-hero-actions { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); }
 }
+
+/* Carry the visual language through profiles, vacancies, FAQ and the existing
+   interactive contact form. Form state and submission are unchanged. */
+.home-shell main > :is(.network-preview,.vacancy-preview,.page-faq,#contact) {
+  padding-block: clamp(2.9rem, 5vw, 4.7rem);
+}
+.home-shell .network-preview { background: white; }
+.home-shell .network-preview-heading,
+.home-shell .vacancy-preview .preview-heading {
+  margin-bottom: clamp(1.5rem,3vw,2.4rem);
+}
+.home-shell main > :is(.network-preview,.vacancy-preview,.page-faq,#contact) h2 {
+  font-size: clamp(2rem,4vw,3.55rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  text-align: left;
+  text-wrap: pretty;
+}
+.home-shell .network-preview-heading .eyebrow,
+.home-shell .vacancy-preview .preview-heading .eyebrow,
+.home-shell #contact .contact-heading .eyebrow {
+  font-size:.84rem; font-weight:700; color:#075b88; letter-spacing:0; text-transform:none;
+}
+.home-shell .network-preview-heading .section-title { max-width: 20ch; }
+.home-shell .network-preview-heading > div { color:#43536a; line-height:1.65; }
+.home-shell .home-profile-track { margin-inline:0; padding-inline:0; }
+.home-shell .home-profile-track .role-directory.available-directory { gap:1rem; }
+.home-shell .home-profile-track .role-directory.available-directory > .available-profile {
+  border:1px solid var(--brand-rule);
+  border-top:3px solid var(--brand-blue);
+  border-radius:.55rem;
+  padding:clamp(1.1rem,2vw,1.6rem);
+  box-shadow:none;
+  min-width:0;
+}
+.home-shell .home-profile-track .available-profile h3 { font-weight:750; line-height:1.2; color:var(--brand-navy); }
+.home-shell .home-profile-track .profile-labels li { background:#f0f3f6; color:var(--brand-navy); border-radius:.25rem; }
+.home-shell .home-profile-track .profile-labels li:first-child { background:#e2f1fb; }
+.home-shell .home-profile-track .profile-details summary,
+.home-shell .home-profile-track .profile-request { color:#075b88; }
+.home-shell .home-profile-controls button {
+  border-radius:.5rem;
+  min-height:44px;
+}
+.home-shell .home-preview-actions { border-top:1px solid var(--brand-rule); }
+.home-shell .home-preview-actions > a {
+  background:var(--brand-blue);
+  border:1px solid var(--brand-blue);
+  color:white;
+  padding:.8rem 1.15rem;
+  border-radius:.6rem;
+  min-height:48px;
+  font-weight:700;
+}
+.home-shell .home-preview-actions > a:hover { background:#075b88; color:white; }
+.home-shell .vacancy-preview { background:var(--brand-navy); color:white; }
+.home-shell .vacancy-preview .preview-heading .eyebrow { color:var(--brand-sky); }
+.home-shell .vacancy-preview .preview-heading .section-title { color:white; }
+.home-shell .vacancy-preview .open-application {
+  border:1px solid rgba(255,255,255,.25); background:#203654; border-radius:.55rem;
+  padding:clamp(1.25rem,3vw,2rem); align-items:center;
+}
+.home-shell .vacancy-preview .open-application > a {
+  border-radius:.6rem; background:var(--brand-sky); color:var(--brand-navy);
+  min-height:48px;
+}
+.home-shell .vacancy-preview .vacancy-directory > article { border-color:rgba(255,255,255,.22); }
+.home-shell .vacancy-preview .home-preview-actions { border-color:rgba(255,255,255,.2); }
+.home-shell .vacancy-preview .home-preview-actions > a {
+  background:var(--brand-sky); border-color:var(--brand-sky); color:var(--brand-navy);
+}
+.home-shell .vacancy-preview .home-preview-actions > a:hover { background:white; border-color:white; }
+.home-shell .page-faq { background:var(--brand-paper); }
+.home-shell .page-faq .faq-composition { align-items:start; }
+.home-shell .page-faq .faq-composition header { max-width:100%; }
+.home-shell .page-faq .faq-title { color:var(--brand-navy); }
+.home-shell .page-faq .faq-title::after,
+.home-shell #contact .contact-heading h2::after,
+.home-shell .network-preview-heading .section-title::after {
+  content:""; display:block; width:3.5rem; height:.25rem;
+  background:var(--brand-blue); border-radius:999px; margin-top:1.1rem;
+}
+.home-shell .page-faq .faq-item { padding-block:1.1rem; border-color:#d5d9de; }
+.home-shell .page-faq .faq-item summary { color:var(--brand-navy); font-weight:650; gap:1rem; }
+.home-shell .page-faq .faq-item > p { color:#43536a; }
+.home-shell #contact { background:white; }
+.home-shell #contact .contact-heading { margin-bottom:clamp(1.6rem,3vw,2.5rem); }
+.home-shell #contact .contact-heading p:not(.eyebrow) {
+  margin-top:1rem;
+  color:#43536a;
+  font-size:1.02rem;
+  line-height:1.6;
+  max-width:64ch;
+}
+.home-shell #contact .contact-composition { gap:clamp(1.25rem,2.7vw,2.5rem); align-items:start; }
+.home-shell #contact .contact-form-card {
+  min-width:0; border:1px solid var(--brand-rule); background:#fff;
+  border-radius:.7rem;
+  padding:clamp(1.1rem,2.6vw,2.2rem);
+  box-shadow:none;
+}
+.home-shell #contact .contact-role-switch { padding:.35rem; background:#edf2f6; border-radius:.6rem; }
+.home-shell #contact .contact-role-switch button {
+  min-width:0; min-height:48px; padding:.7rem .45rem; border-radius:.4rem;
+  font-size:.87rem; font-weight:700; line-height:1.3;
+}
+.home-shell #contact .contact-role-switch button[aria-pressed="true"] { background:var(--brand-blue); color:white; box-shadow:none; }
+.home-shell #contact .contact-role-switch button:not([aria-pressed="true"]) { color:var(--brand-navy); }
+.home-shell #contact .contact-form { gap:1.1rem; }
+.home-shell #contact .contact-form label { color:var(--brand-navy); line-height:1.4; font-weight:650; }
+.home-shell #contact .contact-form input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="file"]),
+.home-shell #contact .contact-form textarea,
+.home-shell #contact .contact-form select {
+  max-width:100%; min-width:0; background:#f8fafc; border:1px solid #cbd4de;
+  border-radius:.45rem; color:var(--brand-navy);
+}
+.home-shell #contact .contact-form input:not([type="hidden"]):focus-visible,
+.home-shell #contact .contact-form textarea:focus-visible,
+.home-shell #contact .contact-form select:focus-visible,
+.home-shell #contact .contact-form button:focus-visible {
+  outline:2px solid #087fba; outline-offset:3px;
+}
+.home-shell #contact .contact-form button[type="submit"] {
+  margin-top:.4rem; width:auto; max-width:100%;
+  border-radius:.6rem; min-height:48px;
+  background:var(--brand-blue); color:white; font-weight:700;
+}
+.home-shell #contact .contact-form button[type="submit"]:hover:not(:disabled) { background:#075b88; }
+.home-shell #contact .contact-aside { padding:0; min-width:0; gap:0; }
+.home-shell #contact .contact-note {
+  padding:clamp(1.3rem,3vw,2.5rem);
+  border-radius:.65rem 2.4rem .65rem .65rem;
+  background:var(--brand-navy); color:white;
+}
+.home-shell #contact .contact-person-profile { gap:1.2rem; margin-bottom:1.5rem; align-items:center; }
+.home-shell #contact .contact-person-profile img {
+  width:clamp(5.5rem,9vw,8rem); height:clamp(5.5rem,9vw,8rem);
+  border-radius:.5rem 1.75rem .5rem .5rem;
+  border:2px solid rgba(255,255,255,.25);
+}
+.home-shell #contact .contact-person-profile h3 { font-size:1.4rem; font-weight:750; color:white; }
+.home-shell #contact .contact-person-profile p { color:#bcd8ec; }
+.home-shell #contact .contact-invitation p { color:#e2eaf2; font-size:1rem; line-height:1.7; max-width:42ch; }
+.home-shell #contact .contact-invitation .contact-call { color:var(--brand-sky); font-weight:700; }
+.home-shell #contact .contact-channels { display:grid; gap:0; margin-top:.75rem; }
+.home-shell #contact .contact-direct-link { border-top:1px solid var(--brand-rule); padding:1rem .1rem; min-width:0; }
+.home-shell #contact .contact-direct-link > div:first-child {
+  font-size:.8rem; color:#43536a; letter-spacing:0; text-transform:none; font-weight:600;
+}
+.home-shell #contact .contact-direct-link > div:last-child { font-size:1rem; color:var(--brand-navy); overflow-wrap:anywhere; }
+.home-shell #contact .contact-direct-link:hover > div:last-child { color:#075b88; }
+.home-shell #contact .contact-form .talentpool-consent { min-width:0; }
+.home-shell > footer { background:var(--brand-navy); padding-top:clamp(2.3rem,4vw,3.7rem); }
+.home-shell > footer .footer-functions h2,.home-shell > footer .footer-contact h2 { font-size:1rem; font-weight:700; }
+.home-shell > footer .footer-top > div:first-child a[href="/contact"] { border-radius:.6rem; }
+.home-shell > header a[href="/contact"] { border-radius:.6rem; }
+@media(min-width:1024px){
+  .home-shell #contact .contact-composition { grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr); }
+  .home-shell #contact .contact-form-card { grid-column:1; grid-row:1; }
+  .home-shell #contact .contact-aside { grid-column:2; grid-row:1; }
+}
+@media(max-width:767px){
+  .home-shell .home-profile-track .role-directory.available-directory { grid-auto-columns:min(92%,24rem); }
+  .home-shell #contact .contact-form-card { padding:1.15rem; }
+  .home-shell #contact .contact-role-switch button { font-size:.82rem; }
+  .home-shell .home-preview-actions > a { white-space:normal; }
+  .home-shell .network-preview .home-profile-track { margin-inline:0; padding-inline:0; }
+}
