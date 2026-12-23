@@ -70,34 +70,54 @@ test('the employee page and its search data describe employment, without stale Z
   assert.doesNotMatch(graph.find(item => item['@type'] === 'WebPage').description, /zzp/i);
 });
 
-test('page previews and image sitemap entries refer to visible photographs with accurate descriptions and dimensions', async () => {
+test('every page uses the branded share image and indexes all visible photographs with accurate alt text and dimensions', async () => {
   const attributes = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([, key, value]) => [key, value]));
   const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
-  const sizes = new Map();
+  const sizes = new Map(), descriptions = new Set();
+  const brandUrl = 'https://www.wedeploy.nl/og-wedeploy-20261223.jpg';
+  const brand = await sharp(path.join(root, new URL(brandUrl).pathname.slice(1))).metadata();
+  assert.equal(brand.format, 'jpeg');
+  assert.equal(brand.width, 1200);
+  assert.equal(brand.height, 630);
   for (const [route, page] of html) {
     const graph = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
       .flatMap(match => JSON.parse(match[1])['@graph'] ?? []);
     const primary = graph.find(item => item['@type'] === 'WebPage').primaryImageOfPage;
     const main = page.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? '';
-    const photographs = [...main.matchAll(/<img\b[^>]*>/g)].map(([tag]) => attributes(tag)).filter(image => image.alt?.trim());
+    const photographs = [...main.matchAll(/<img\b[^>]*>/g)].map(([tag]) => attributes(tag));
+    for (const photo of photographs) assert(photo.alt?.trim(), 'Missing alt: ' + route + ' ' + photo.src);
+    const metadata = new Map([...page.matchAll(/<meta\b[^>]*>/g)].map(([tag]) => {
+      const values = attributes(tag); return [values.property ?? values.name, decode(values.content ?? '')];
+    }));
+    assert(metadata.get('description') && !descriptions.has(metadata.get('description')), 'Duplicate description: ' + route);
+    descriptions.add(metadata.get('description'));
+    for (const name of ['og:image', 'og:image:secure_url', 'twitter:image']) assert.equal(metadata.get(name), brandUrl, route + ': ' + name);
+    for (const name of ['og:image:alt', 'twitter:image:alt']) assert(metadata.get(name)?.includes('Wij verbinden organisaties met de juiste mensen'), route + ': ' + name);
+    assert.equal(Number(metadata.get('og:image:width')), 1200);
+    assert.equal(Number(metadata.get('og:image:height')), 630);
+    assert.equal(metadata.get('og:image:type'), 'image/jpeg');
+    assert.equal(metadata.get('og:url'), 'https://www.wedeploy.nl' + route);
+    const entry = sitemap.match(new RegExp('<url><loc>https://www\\.wedeploy\\.nl' + route.replace(/[.*+?^\$\{\}()|[\]\\]/g, '\\$&') + '</loc>([\\s\\S]*?)</url>'))?.[1];
     if (!photographs.length) { assert.equal(primary, undefined, route); continue; }
-    assert(primary, `No preferred image for ${route}`);
-    const photograph = photographs.find(image => `https://www.wedeploy.nl${decode(image.src)}` === primary.contentUrl);
-    assert(photograph, `Preview is absent from page content: ${route}`);
+    assert(primary, 'No preferred photo: ' + route);
+    const photograph = photographs.find(image => 'https://www.wedeploy.nl' + decode(image.src) === primary.contentUrl);
+    assert(photograph, 'Preferred photo absent: ' + route);
     assert.equal(primary.description, decode(photograph.alt), route);
     if (!sizes.has(primary.contentUrl)) sizes.set(primary.contentUrl, await sharp(path.join(root, new URL(primary.contentUrl).pathname.slice(1))).metadata());
     const dimensions = sizes.get(primary.contentUrl);
     assert.equal(primary.width, dimensions.width, route);
     assert.equal(primary.height, dimensions.height, route);
-    const metadata = new Map([...page.matchAll(/<meta\b[^>]*>/g)].map(([tag]) => {
-      const values = attributes(tag); return [values.property ?? values.name, decode(values.content ?? '')];
-    }));
-    for (const name of ['og:image', 'og:image:secure_url', 'twitter:image']) assert.equal(metadata.get(name), primary.contentUrl, `${route}: ${name}`);
-    for (const name of ['og:image:alt', 'twitter:image:alt']) assert.equal(metadata.get(name), primary.description, `${route}: ${name}`);
-    assert.equal(Number(metadata.get('og:image:width')), dimensions.width, route);
-    assert.equal(Number(metadata.get('og:image:height')), dimensions.height, route);
-    assert.equal(metadata.get('og:image:type'), `image/${dimensions.format === 'jpeg' ? 'jpeg' : dimensions.format}`, route);
-    const entry = sitemap.match(new RegExp(`<url><loc>https://www\\.wedeploy\\.nl${route.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</loc>([\\s\\S]*?)</url>`))?.[1];
-    assert(entry?.includes(`<image:loc>${primary.contentUrl}</image:loc>`), `Image missing from sitemap: ${route}`);
+    for (const image of photographs) assert(entry?.includes('<image:loc>https://www.wedeploy.nl' + decode(image.src) + '</image:loc>'), 'Image missing from sitemap: ' + route);
+  }
+});
+
+test('FAQ schema is based on visible FAQ items and sector pages have service data', () => {
+  for (const [route, page] of html) {
+    const graph = [...page.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .flatMap(match => JSON.parse(match[1])['@graph'] ?? []);
+    const count = [...page.matchAll(/<details\b[^>]*class="[^"]*\bfaq-item\b[^"]*"/g)].length;
+    const faq = graph.find(item => item['@type'] === 'FAQPage');
+    assert.equal(faq?.mainEntity?.length ?? 0, count, route);
+    if (['/projectmanagement','/facility-management','/vastgoed','/technisch-beheer','/opdrachtgevers'].includes(route)) assert(graph.some(item => item['@type'] === 'Service'), route);
   }
 });

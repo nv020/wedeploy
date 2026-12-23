@@ -13,7 +13,7 @@ export const sitePhotography: Record<string, PageImage> = {
   },
   "recruitment-advies": {
     "src": "/images/editorial/recruitment-advies-20261206.webp",
-    "alt": "Twee collega’s bespreken documenten en een laptop aan een werktafel",
+    "alt": "Twee professionals bekijken samen projectdocumenten en een laptop in een lichte werkruimte",
     "width": 1400,
     "height": 1000,
     "position": "50% 42%",
@@ -58,7 +58,7 @@ export const sitePhotography: Record<string, PageImage> = {
   },
   "projectuitvoering": {
     "src": "/images/editorial/projectuitvoering-20261202.webp",
-    "alt": "Twee professionals bespreken technische tekeningen voor een project",
+    "alt": "Twee professionals bekijken een technische projecttekening op locatie",
     "width": 1400,
     "height": 1000
   },
@@ -229,7 +229,7 @@ export const sitePhotography: Record<string, PageImage> = {
   },
   "dienstverband": {
     "src": "/images/editorial/dienstverband-20261202.webp",
-    "alt": "Twee mensen leggen afspraken vast op papier aan een lichte tafel",
+    "alt": "Twee professionals ondertekenen documenten aan een tafel",
     "width": 1400,
     "height": 1000
   },

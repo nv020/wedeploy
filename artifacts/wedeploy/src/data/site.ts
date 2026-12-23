@@ -2,7 +2,7 @@ import { functionSitePages } from "./functions";
 import { knowledgePages } from "./knowledge";
 import { candidateSectorPages } from "./vakgebieden";
 import { servicePages } from "./diensten";
-import { publicVacancies } from "./opportunities";
+import { publicVacancies, vacancies as openVacancies } from "./opportunities";
 export { vacancies } from "./opportunities";
 export type { Vacancy } from "./publication";
 import { sectorPages } from "./sectors";
@@ -52,6 +52,13 @@ export const services = [
   { id: "detavast", title: "Detavast", description: "Je wilt toewerken naar een vaste aanstelling. De professional begint via Wedeploy. We spreken vooraf af wanneer en onder welke voorwaarden een overstap mogelijk is.", audience: "Voor professionals: een start via Wedeploy met uitzicht op een baan bij de opdrachtgever." },
 ];
 // Closed vacancies retain an informative page, without a live application form.
-for (const job of publicVacancies) pages.push({ path: `/vacatures/${job.slug}`, label: job.title, title: `${job.title} in ${job.location} | Wedeploy`, description: job.intro });
+for (const job of publicVacancies) {
+  const open = openVacancies.some(item => item.slug === job.slug);
+  pages.push({
+    path: `/vacatures/${job.slug}`, label: job.title,
+    title: open ? `${job.title} in ${job.location} | Wedeploy` : `${job.title} (gesloten) | Wedeploy`,
+    description: open ? job.intro : `Deze vacature in ${job.location} is gesloten. Bekijk actuele vacatures en opdrachten bij Wedeploy of laat je cv achter voor een volgende mogelijkheid.`,
+  });
+}
 // One source for generated HTML, social previews and WebPage schema.
 for (const page of pages) Object.assign(page, searchCopy[page.path] ?? {});

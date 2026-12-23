@@ -33,8 +33,8 @@ export function WaaromWedeploy() {
         </header>
         <div className="brand-service-grid">
           {services.map(service => <article key={service.href}>
-            <a href={service.href} className="brand-service-card">
-              <EditorialPhoto photo={service.photo} decorative sizes="(min-width: 900px) 30vw, 100vw" />
+            <a href={service.href} aria-label={service.title} className="brand-service-card">
+              <EditorialPhoto photo={service.photo} sizes="(min-width: 900px) 30vw, 100vw" />
               <div className="brand-service-caption"><h3>{service.title}</h3><ArrowRight size={25} aria-hidden="true" /></div>
             </a>
             <p>{service.description}</p>
