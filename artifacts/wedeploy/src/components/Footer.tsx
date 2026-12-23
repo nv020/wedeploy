@@ -28,15 +28,6 @@ export function Footer() {
   return (
     <footer className="bg-primary text-white relative overflow-hidden pt-10 md:pt-20 pb-8">
 
-      {/* Dot grid */}
-      <div
-        className="absolute inset-0 pointer-events-none opacity-[0.025]"
-        style={{
-          backgroundImage: "radial-gradient(rgba(255,255,255,1) 1px, transparent 1px)",
-          backgroundSize: "32px 32px",
-        }}
-      />
-
       <div className="container mx-auto px-4 md:px-6 relative z-10">
 
         {/* Shared employer navigation; compact disclosure on mobile. */}
@@ -44,7 +35,7 @@ export function Footer() {
           <div>
             <BrandLogo className="mb-4" />
             <p className="text-sm font-bold leading-relaxed text-white max-w-xs mb-2">
-              We zoeken mensen die teams en projecten vooruithelpen.
+              Goed werk begint bij de juiste mensen.
             </p>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-5">
               <a href="/contact" className="action-arrow inline-flex items-center justify-center min-h-11 px-4 rounded-full bg-[#83caff] text-primary text-[13px] font-semibold hover:bg-white">Neem contact op</a>

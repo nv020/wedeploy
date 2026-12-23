@@ -1,6 +1,19 @@
-import { ActionText } from "./ActionText";
-
 import { VacancyCards } from "./VacancyCards";
+import { vacancies } from "@/data/opportunities";
+import { isVacancyOpen } from "@/data/publication";
+
 export function VacaturePreview() {
-  return <section id="vacatures" className="vacancy-preview py-14 md:py-20 bg-primary text-white"><div className="container mx-auto px-4 md:px-6"><div className="preview-heading flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8"><div><p className="eyebrow">Voor professionals</p><h2 className="section-title">Toe aan een volgende stap?</h2><p className="text-white/75 leading-relaxed mt-4 max-w-xl"><ActionText text="Bekijk onze mogelijkheden of laat ons weten welke functie of opdracht bij jou past." /></p></div></div><VacancyCards limit={3} /><div className="home-preview-actions"><a href="/vacatures" className="action-arrow home-preview-more">Bekijk alle vacatures & opdrachten</a><p><span className="home-preview-prompt">Een vacature invullen?</span><a className="action-arrow" href="/contact?type=opdrachtgever#contact">Bespreek jouw vraag met ons</a></p></div></div></section>;
+  const hasVacancies = vacancies.some(job => isVacancyOpen(job));
+  return <section id="vacatures" className={`vacancy-preview ${hasVacancies ? "has-vacancies" : "open-registration"}`}>
+    <div className="container mx-auto">
+      {hasVacancies ? <>
+        <header className="brand-split-heading"><h2 className="section-title">Vacatures & opdrachten</h2><p>Bekijk de mogelijkheden voor een volgende stap.</p></header>
+        <VacancyCards limit={3} />
+        <div className="home-preview-actions"><a className="brand-button brand-button-primary" href="/vacatures">Bekijk alle vacatures</a></div>
+      </> : <div className="brand-registration">
+        <div><h2 className="section-title">Toe aan een volgende stap?</h2><p>Vertel welk werk je zoekt. We bespreken jouw ervaring en wensen, ook als er nu geen passende vacature is.</p></div>
+        <a className="brand-button brand-button-primary" href="/vacatures#inschrijven">Laat je cv achter</a>
+      </div>}
+    </div>
+  </section>;
 }

@@ -8,7 +8,7 @@ import { useLocation } from "wouter";
 import { functionPages, functionLinksByPath } from "@/data/functions";
 import { commercialLinksByPath } from "@/data/commercial";
 import { knowledgeArticles, knowledgeLinksByPath } from "@/data/knowledge";
-export const buttonClass = "action-arrow page-action inline-flex items-center justify-center gap-2 max-w-full rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white hover:bg-primary/90 transition-colors";
+export const buttonClass = "action-arrow page-action inline-flex items-center justify-center gap-2 max-w-full rounded-lg px-6 py-3 text-sm font-bold transition-colors";
 export function ActionLink({ href, children, secondary = false }: { href: string; children: ReactNode; secondary?: boolean; arrow?: boolean }) {
   return <a href={href} className={secondary ? `${href.startsWith("tel:") || href.startsWith("mailto:") ? "" : "action-arrow "}secondary-action inline-flex items-center py-3 text-sm font-semibold` : buttonClass}>{children}</a>;
 }
@@ -16,12 +16,12 @@ type PageComposition = "feature" | "directory" | "reading" | "direct";
 type IntroVariant = "editorial" | "split" | "quiet" | "navy";
 export function PageLayout({ label, title, intro, children, cta, ctaHref = "/contact", secondary, variant = "editorial", hero = "type", photo: customPhoto, breadcrumbs = [], className = "", composition = "feature" }: { label: string; title: string; intro: string; children: ReactNode; cta?: string; ctaHref?: string; secondary?: { label: string; href: string }; photo?: PageImage; breadcrumbs?: { label: string; href: string }[]; variant?: IntroVariant; hero?: "type" | "graphic" | "paper" | "line" | "contact"; className?: string; composition?: PageComposition }) {
   const photo = customPhoto ?? pageImages[label];
-  return <div className={`page-shell page-${variant} composition-${composition} min-h-screen bg-background ${className}`}><Header /><main id="main-content">
+  return <div className={`brand-site page-shell page-${variant} composition-${composition} min-h-screen bg-background ${className}`}><Header /><main id="main-content">
     <section className={`agency-intro hero-${hero}${photo ? " hero-with-image" : ""}`}>
       <div className="container mx-auto px-4 md:px-6">
         <nav aria-label="Broodkruimel" className="intro-breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>{breadcrumbs.map(crumb => <span key={crumb.href}><a href={crumb.href}>{crumb.label}</a><span aria-hidden="true">/</span></span>)}<span aria-current="page">{label}</span></nav>
         <div className="intro-editorial-grid">
-          <div className="intro-content"><h1 className="page-title">{title}</h1><p className="intro-description"><ActionText text={intro} contactHref={ctaHref} /></p>{cta && <div className="intro-actions"><ActionLink href={ctaHref}>{cta}</ActionLink>{secondary && <ActionLink href={secondary.href} secondary>{secondary.label}</ActionLink>}</div>}</div>
+          <div className="intro-content"><h1 className="page-title">{title}</h1>{composition === "feature" && <div className="brand-heading-rule" aria-hidden="true" />}<p className="intro-description"><ActionText text={intro} contactHref={ctaHref} /></p>{cta && <div className="intro-actions"><ActionLink href={ctaHref}>{cta}</ActionLink>{secondary && <ActionLink href={secondary.href} secondary>{secondary.label}</ActionLink>}</div>}</div>
           {photo && <div className="hero-media"><EditorialPhoto photo={photo} priority /></div>}
         </div>
       </div>

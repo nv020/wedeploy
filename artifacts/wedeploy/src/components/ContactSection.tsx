@@ -177,7 +177,6 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
           className={`contact-heading mb-8 md:mb-10 ${compact ? "max-w-3xl mx-auto" : ""}`}
         >
           <div>
-            <p className="eyebrow">Contact</p>
             <h2 className="text-[clamp(1.85rem,6vw,2.8rem)] font-extrabold text-primary tracking-tight leading-[1.06]">
               {heading ?? "Laten we kennismaken"}
             </h2>
@@ -259,7 +258,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="contact-naam" className={labelCls}>Naam <span className="text-accent">*</span></label>
-                      <input required id="contact-naam" type="text" autoComplete="name" name="naam" placeholder="Volledige naam" className={inputCls} />
+                      <input required id="contact-naam" type="text" autoComplete="name" name="naam" placeholder="Naam" className={inputCls} />
                     </div>
                     <div>
                       <label htmlFor="contact-email" className={labelCls}>E-mail <span className="text-accent">*</span></label>
@@ -278,7 +277,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
 
                   {role === "opdrachtgever" && (
                     <div>
-                      <label htmlFor="contact-bericht" className={labelCls}>Omschrijving <span className="text-accent">*</span></label>
+                      <label htmlFor="contact-bericht" className={labelCls}>Wat zoek je? <span className="text-accent">*</span></label>
                       <textarea required rows={4} id="contact-bericht" name="bericht" placeholder="Vertel welke professional je zoekt en wat diegene moet doen..." className={`${inputCls} resize-none`} />
                     </div>
                   )}

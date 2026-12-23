@@ -3,11 +3,12 @@ import { serviceDetails } from "@/data/service-details";
 import { vakgebieden, candidateSectorPages } from "@/data/vakgebieden";
 import { AvailableProfessionals } from "@/components/AvailableProfessionals";
 import { availableProfessionals } from "@/data/opportunities";
-import { isProfessionalPublic } from "@/data/publication";
+import { isProfessionalPublic, isVacancyOpen } from "@/data/publication";
 import { PageLayout, Section, ClosingCTA, ActionLink, FAQ, RelatedLinks } from "@/components/PageLayout";
 import { ContactSection } from "@/components/ContactSection";
 import { VacancyCards } from "@/components/VacancyCards";
-import { services, vacancies } from "@/data/site";
+import { services } from "@/data/site";
+import { vacancies } from "@/data/opportunities";
 import { aboutFAQ, candidateFAQ, contactFAQ, networkFAQ } from "@/data/page-faqs";
 import { DirectoryItem, EditorialSection, NumberedSection } from "@/components/PageSections";
 import { HiringLinks } from "@/components/HiringSections";
@@ -18,7 +19,7 @@ const employerFAQ = [
   { question: "Kunnen jullie onze werving overnemen?", answer: "Ja. We bespreken het functieprofiel, de werving die al loopt en de taken die je wilt uitbesteden. Daarna maken we afspraken over het zoeken, de selectie en het begeleiden van gesprekken. Exclusief samenwerken is mogelijk, voor een vooraf afgesproken periode." },
 ];
 export function Employers() {
-  return <PageLayout variant="split" hero="line" label="Opdrachtgevers" title="Versterking die past bij jouw team." intro="Niet twintig cv’s, maar een gerichte zoektocht. We leren jouw organisatie kennen, benutten ons netwerk en stellen mensen voor die we persoonlijk hebben gesproken. Voor een vaste collega of tijdelijke versterking." cta="Bespreek jouw vacature" ctaHref="/contact?type=opdrachtgever&onderwerp=Vacature%20bespreken#contact" secondary={{ label: "Bekijk ons netwerk", href: "/professionals" }}>
+  return <PageLayout variant="split" hero="line" label="Opdrachtgevers" title="Versterking die past bij jouw team." intro="We leren jouw organisatie kennen, zoeken gericht in ons netwerk en stellen professionals voor die we persoonlijk hebben gesproken. Voor een vaste collega of tijdelijke versterking." cta="Bespreek jouw vacature" ctaHref="/contact?type=opdrachtgever&onderwerp=Vacature%20bespreken#contact" secondary={{ label: "Bekijk ons netwerk", href: "/professionals" }}>
     <Section tone="white"><header className="employer-section-heading"><h2 className="section-title">Hoe kunnen we je helpen?</h2></header>
       <div className="employer-needs">{[
         { title: "Een vaste collega", text: "We zoeken en selecteren kandidaten die rechtstreeks bij jouw organisatie in dienst komen.", href: "/werving-selectie", label: "Meer over werving & selectie" },
@@ -49,8 +50,9 @@ export function Professionals() {
   </PageLayout>;
 }
 export function Vacancies() {
-  return <PageLayout composition="directory" label="Vacatures & opdrachten" title="Vacatures & opdrachten" intro="Je bent meer dan je cv. Vertel ons welk werk je graag doet, waar je naartoe wilt en wat je belangrijk vindt. Samen verkennen we passende vaste functies, detachering en zzp-opdrachten." cta={vacancies.length ? "Bekijk vacatures" : "Laat jouw cv achter"} ctaHref={vacancies.length ? "#actueel" : "#inschrijven"} secondary={{label:"Werken bij Wedeploy",href:"/werken-via-wedeploy"}}>
-    <Section id="actueel" tone="white"><p className="eyebrow">Nu te bekijken</p><h2 className="section-title mb-3">Actuele vacatures & opdrachten</h2><VacancyCards emptyVariant="listing" /></Section>
+  const hasVacancies = vacancies.some(job => isVacancyOpen(job));
+  return <PageLayout composition="directory" label="Vacatures & opdrachten" title="Vacatures & opdrachten" intro="Vertel ons welk werk je zoekt en wat je belangrijk vindt. Samen bespreken we mogelijkheden voor een vaste baan, detachering of een zzp-opdracht." cta={hasVacancies ? "Bekijk vacatures" : "Laat jouw cv achter"} ctaHref={hasVacancies ? "#actueel" : "#inschrijven"} secondary={{label:"Werken bij Wedeploy",href:"/werken-via-wedeploy"}}>
+    {hasVacancies && <Section id="actueel" tone="white"><h2 className="section-title mb-3">Actuele vacatures & opdrachten</h2><VacancyCards emptyVariant="listing" /></Section>}{!hasVacancies && <Section id="actueel" tone="wash" className="empty-vacancies"><p>Momenteel zijn er geen openstaande vacatures gepubliceerd. Je kunt je wel vrijblijvend inschrijven.</p><ActionLink href="#inschrijven">Laat je cv achter</ActionLink></Section>}
     <Section tone="wash" className="candidate-route-section"><h2 className="section-title">Hoe wil jij werken?</h2><nav className="candidate-routes" aria-label="Kies jouw manier van werken">{[
       { title: "Een vaste baan", text: "Je komt rechtstreeks bij de opdrachtgever in dienst. Wij helpen je bij de kennismaking en selectie.", href: "#inschrijven", link: "Vertel welk werk je zoekt" },
       { title: "Detachering & detavast", text: "Je bent in dienst bij Wedeploy en werkt bij een opdrachtgever. Bij detavast is een latere overstap het doel.", href: "/werken-via-wedeploy", link: "Werken bij Wedeploy" },
@@ -72,16 +74,15 @@ export function ExpertiseServices() {
   </PageLayout>;
 }
 export function About() {
-  return <PageLayout className="about-page" variant="split" label="Over Wedeploy" title="Recruitment draait om mensen kennen." intro="Wedeploy is een recruitment- en detacheringsbureau uit Amsterdam. Wij geloven in langdurige relaties, een sterk netwerk en aandacht voor wat organisaties en professionals echt nodig hebben." cta="Bespreek jouw vraag" ctaHref="/contact">
+  return <PageLayout className="about-page" variant="split" label="Over Wedeploy" title="Recruitment begint met mensen kennen" intro="Wedeploy is een recruitment- en detacheringsbureau uit Amsterdam. Wij geloven in langdurige relaties, een sterk netwerk en aandacht voor wat organisaties en professionals echt nodig hebben." cta="Bespreek jouw vraag" ctaHref="/contact">
 <Section><div className="about-story"><h2 className="section-title">Recruitment vanuit de praktijk</h2><div className="mt-6 space-y-4 text-muted-foreground leading-relaxed"><p>Wedeploy is ontstaan vanuit ervaring in facilitair management, vastgoed en projectmanagement. We kennen de praktijk van organisaties, teams en projecten. Die ervaring nemen we mee in gesprekken met opdrachtgevers en kandidaten.</p><p>We spreken kandidaten over hun ervaring, wat ze zoeken en in welk team ze graag werken.</p><p>We willen mensen kennen voordat er een vacature is. Daarom onderhouden we ons netwerk doorlopend en blijven we ook na een introductie betrokken.</p></div></div></Section>
     <EditorialSection eyebrow="Onze achtergrond" title="We hebben zelf aan de opdrachtgeverskant gezeten" tone="wash"><p>We hebben gewerkt in facility management, vastgoedbeheer en huisvestingsprojecten. Daarbij werkten we samen met gebruikers, leveranciers, management en projectteams, in Nederlandse en internationale werkomgevingen.</p><p>Daardoor kunnen we doorvragen over het werk en beoordelen welke ervaring een kandidaat meebrengt.</p><div className="text-link-list"><a className="action-arrow" href="/opdrachtgevers">Samenwerken als opdrachtgever</a><a className="action-arrow" href="/vacatures#inschrijven">Kennismaken als professional</a></div></EditorialSection>
-    <EditorialSection eyebrow="Samenwerken met Wedeploy" title="Een match van beide kanten" tone="white"><p>Voor organisaties gaat het om de juiste ervaring en een goede aanvulling op het team. Voor professionals om een plek waar hun kennis, motivatie en ambities tot hun recht komen.</p><p>Die twee brengen we samen. Voor een vaste baan, tijdelijke versterking of een nieuwe opdracht.</p></EditorialSection><RelatedLinks /><FAQ items={aboutFAQ} /><ClosingCTA text="Een professional nodig of zelf toe aan een volgende stap? Vertel ons wat je zoekt. We bespreken graag de mogelijkheden." />
+    <EditorialSection eyebrow="Samenwerken met Wedeploy" title="Een match van beide kanten" tone="white"><p>Voor organisaties gaat het om de juiste ervaring en een goede aanvulling op het team. Voor professionals om een plek waar hun kennis, motivatie en ambities tot hun recht komen.</p><p>Die twee brengen we samen. Voor een vaste baan, tijdelijke versterking of een nieuwe opdracht.</p></EditorialSection><RelatedLinks /><FAQ items={aboutFAQ} /><ClosingCTA text="Een professional nodig of zelf toe aan een volgende stap? Vertel ons wat je zoekt." portrait={{src:"/nicky-verkooij.webp",alt:"Nicky Verkooij, consultant bij Wedeploy",name:"Nicky Verkooij",role:"Consultant"}} />
   </PageLayout>;
 }
 export function Contact() {
-  return <PageLayout composition="direct" variant="quiet" hero="contact" label="Contact" title="Contact met Wedeploy" intro="Een professional nodig of toe aan een volgende stap? Neem vrijblijvend contact op met ons." cta="Stuur jouw bericht" ctaHref="#contact" secondary={{label:"Bel 085 212 8668",href:"tel:+31852128668"}}>
-    <Section className="contact-direct"><div><a href="tel:+31852128668">085 212 8668</a><a href="mailto:info@wedeploy.nl">info@wedeploy.nl</a></div></Section>
-    <ContactSection compact heading="Stuur jouw bericht" description="Vertel welke professional je zoekt, welk werk je wilt doen of waarover je wilt samenwerken. We nemen contact op om jouw vraag te bespreken." readQuery />
+  return <PageLayout composition="direct" variant="quiet" hero="contact" label="Contact" title="Laten we kennismaken" intro="Vertel wat je zoekt. We bespreken jouw vacature, opdracht of volgende stap.">
+    <ContactSection showProfile heading="Stuur je bericht" description="We nemen contact met je op om jouw vraag te bespreken." readQuery />
     <EditorialSection eyebrow="Samenwerken" title="Ook voor bureaus en dienstverleners" tone="wash"><p>Zoek je een kandidaat voor een vacature of opdracht bij jouw klant? Ook dan kun je ons benaderen.</p><p>We maken vooraf afspraken over het contact met de klant, de werkzaamheden en de vergoeding.</p><a href="/contact?type=opdrachtgever&onderwerp=Samenwerking%20tussen%20bureaus#contact" className="action-arrow text-accent font-semibold">Bespreek een samenwerking</a></EditorialSection>
     <RelatedLinks /><FAQ items={contactFAQ} />
   </PageLayout>;
