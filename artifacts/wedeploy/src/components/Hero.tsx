@@ -1,12 +1,13 @@
 import { EditorialPhoto } from './EditorialPhoto';
+import heroImg from '@assets/hero-professionals.webp';
 
 const heroPhoto = {
-  src: '/images/editorial/homepage-hero-20261223.webp',
-  alt: 'Twee professionals lopen in gesprek door een moderne werkomgeving',
-  width: 1536,
-  height: 1024,
-  position: '62% 48%',
-  mobilePosition: 'center 45%',
+  src: heroImg,
+  alt: 'Twee professionals bespreken hun werk aan een tafel',
+  width: 900,
+  height: 600,
+  position: 'center top',
+  mobilePosition: 'center top',
 };
 
 export function Hero() {
@@ -15,9 +16,9 @@ export function Hero() {
     <div className="brand-hero-angle" aria-hidden="true" />
     <div className="container mx-auto relative brand-hero-grid">
       <div className="brand-hero-copy">
-        <h1>Goed werk begint bij de juiste mensen<span>.</span></h1>
+        <h1>Goed werk<br className="brand-hero-break" /> begint bij de<br className="brand-hero-break" /> juiste mensen<span>.</span></h1>
         <div className="brand-heading-rule" aria-hidden="true" />
-        <p>Met een sterk netwerk, kennis van de praktijk en persoonlijke aandacht verbinden we organisaties en professionals. Voor werving &amp; selectie, detachering en interim.</p>
+        <p>Vanuit ons netwerk en kennis van de praktijk vinden we professionals die bij jouw organisatie passen. Voor werving &amp; selectie, detachering en interim.</p>
         <div className="brand-hero-actions">
           <a href="/opdrachtgevers" className="brand-button brand-button-primary">Ik zoek versterking</a>
           <a href="/vacatures" className="brand-button brand-button-outline">Ik zoek werk</a>

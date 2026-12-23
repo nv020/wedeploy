@@ -3,10 +3,10 @@ import { sitePhotography } from '@/data/editorial-images';
 import { EditorialPhoto } from './EditorialPhoto';
 
 const benefits = [
-  { title: 'Sterk netwerk', text: 'Ook buiten de actieve arbeidsmarkt.', icon: UsersRound },
+  { title: 'Sterk netwerk', text: 'Ook professionals die niet actief solliciteren.', icon: UsersRound },
   { title: 'Kennis van de praktijk', text: 'We kennen het werk waarvoor we zoeken.', icon: Layers },
-  { title: 'Persoonlijk contact', text: 'We luisteren naar beide kanten.', icon: MessageCircle },
-  { title: 'Gericht voorstellen', text: 'Kwaliteit boven een stapel cv’s.', icon: Target },
+  { title: 'Persoonlijk contact', text: 'We spreken opdrachtgevers en kandidaten persoonlijk.', icon: MessageCircle },
+  { title: 'Gericht voorstellen', text: 'We leggen uit waarom iemand past.', icon: Target },
 ];
 
 const services = [
@@ -28,8 +28,8 @@ export function WaaromWedeploy() {
     <section id="diensten" className="brand-services">
       <div className="container mx-auto">
         <header className="brand-services-heading">
-          <h2>Versterking op de manier die bij jou past.</h2>
-          <p>Een vaste collega, tijdelijke versterking of specialistische expertise voor een project? We bespreken wat jouw organisatie nodig heeft en zoeken gericht naar de juiste professional.</p>
+          <h2>Een vaste collega of tijdelijke versterking.</h2>
+          <p>We bespreken met je welke inzet nodig is. Of het nu om een vacature, een tijdelijke rol of een specifieke opdracht gaat.</p>
         </header>
         <div className="brand-service-grid">
           {services.map(service => <article key={service.href}>
@@ -50,8 +50,8 @@ export function HomeVision() {
     <div className="brand-vision-image"><EditorialPhoto photo={sitePhotography['facilitair-management']} sizes="(min-width: 900px) 50vw, 100vw" /></div>
     <div className="container mx-auto brand-vision-grid">
       <div className="brand-vision-copy"><div className="brand-heading-rule" aria-hidden="true" />
-        <h2 id="brand-vision-title">Een match die verder gaat dan het cv.</h2>
-        <p>We leren jouw organisatie en de professional kennen. We kijken naar ervaring, motivatie en wat iemand nodig heeft om goed te kunnen werken. Zo bouwen we aan relaties die ook na de start blijven werken.</p>
+        <h2 id="brand-vision-title">Een goede match gaat verder dan het cv.</h2>
+        <p>We kijken niet alleen naar werkervaring, maar ook naar motivatie, het team en de werkomgeving. We spreken kandidaten persoonlijk, lichten onze introducties toe en blijven ook na de start betrokken.</p>
         <a className="brand-text-link" href="/over-ons">Leer Wedeploy kennen <ArrowRight size={18} aria-hidden="true" /></a>
       </div>
     </div>
