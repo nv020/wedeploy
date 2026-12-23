@@ -4,6 +4,7 @@ import "./index.css";
 import "./page-design.css";
 import "./agency-design.css";
 import "./interior-design.css";
+import "./home-brand.css";
 import { installContactClickTracking } from "./lib/lead-events";
 installContactClickTracking();
 const root = document.getElementById("root")!;

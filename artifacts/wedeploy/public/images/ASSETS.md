@@ -105,3 +105,7 @@ The current selection and exact sources are in `src/content/editorial-photo-sour
 `editorial/werken-bij-wedeploy-werkplek.webp` and its 800px version use Monica Sauro’s photograph: https://images.unsplash.com/photo-1561746254-01c437a23518, under the Unsplash License. It shows a laptop and notebook on a light desk without people. It illustrates the employee page and does not depict a Wedeploy workplace.
 
 The other public pages have been checked for photography. FAQ and privacy pages remain text focused. The homepage hero and approved photography are retained. Informative photographs have visual descriptions; repeated decorative thumbnails keep empty alt text for accessibility. Generated page previews, primary-image schema and image sitemap entries now use photographs actually present in each page’s main content, with their real dimensions and descriptions.
+
+
+### Homepage hero – 23 december 2026
+- `editorial/homepage-hero-20261223.webp` (1536 × 1024): AI-gegenereerde illustratieve fotografie volgens de goedgekeurde homepage-mockup. De afgebeelde personen en locatie zijn fictief; geen medewerkers of kantoor van Wedeploy.

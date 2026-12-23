@@ -1,18 +1,59 @@
-const principles = [
-  { title: "We luisteren eerst", text: "Wat moet de nieuwe collega kunnen, hoe werkt het team en wat wil iemand zelf bereiken? We beginnen met die vragen." },
-  { title: "We kennen de mensen", text: "We onderhouden ons netwerk ook als er geen vacature is. Zo bereiken we professionals die niet actief solliciteren." },
-  { title: "We stellen gericht voor", text: "Geen stapel cv’s. We spreken kandidaten persoonlijk en leggen uit waarom we een kennismaking voorstellen." },
-  { title: "We blijven betrokken", text: "We houden contact tijdens de zoektocht, de gesprekken en rond de start. Ook als een volgende vraag pas later komt." },
+import { ArrowRight, UsersRound, Layers, MessageCircle, Target } from 'lucide-react';
+import { sitePhotography } from '@/data/editorial-images';
+import { EditorialPhoto } from './EditorialPhoto';
+
+const benefits = [
+  { title: 'Sterk netwerk', text: 'Ook buiten de actieve arbeidsmarkt.', icon: UsersRound },
+  { title: 'Kennis van de praktijk', text: 'We kennen het werk waarvoor we zoeken.', icon: Layers },
+  { title: 'Persoonlijk contact', text: 'We luisteren naar beide kanten.', icon: MessageCircle },
+  { title: 'Gericht voorstellen', text: 'Kwaliteit boven een stapel cv’s.', icon: Target },
 ];
+
+const services = [
+  { title: 'Werving & selectie', href: '/werving-selectie', photo: sitePhotography['persoonlijk-gesprek'], description: 'Een vaste collega die past bij jouw organisatie.' },
+  { title: 'Detachering', href: '/detachering', photo: sitePhotography['werkomgeving'], description: 'Flexibele versterking voor jouw team.' },
+  { title: 'Interim & zzp', href: '/interim-zzp', photo: sitePhotography['zelfstandig-werken'], description: 'Specialistische expertise voor jouw opdracht.' },
+];
+
 export function WaaromWedeploy() {
-  return <section id="aanpak" className="practice-section"><div className="container mx-auto px-4 md:px-6">
-    <div className="practice-intro grid md:grid-cols-2 gap-8">
-      <div className="practice-heading"><h2 className="section-title">Een goede match begint met elkaar begrijpen.</h2><p className="practice-lead">Wij willen een recruitmentpartner zijn die jouw organisatie kent, niet alleen jouw vacature.</p><a href="/contact?type=opdrachtgever#contact" className="action-arrow practice-service-link">Bespreek wie je zoekt</a></div>
-      <div className="promise-principles">{principles.map(({title,text}) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
+  return <>
+    <section id="aanpak" className="brand-benefits" aria-label="Waarom Wedeploy">
+      <div className="container mx-auto brand-benefit-grid">
+        {benefits.map(({ title, text, icon: Icon }) => <article key={title} className="brand-benefit">
+          <Icon aria-hidden="true" strokeWidth={1.7} size={36} />
+          <div><h3>{title}</h3><p>{text}</p></div>
+        </article>)}
+      </div>
+    </section>
+    <section id="diensten" className="brand-services">
+      <div className="container mx-auto">
+        <header className="brand-services-heading">
+          <h2>Versterking op de manier die bij jou past.</h2>
+          <p>Een vaste collega, tijdelijke versterking of specialistische expertise voor een project? We bespreken wat jouw organisatie nodig heeft en zoeken gericht naar de juiste professional.</p>
+        </header>
+        <div className="brand-service-grid">
+          {services.map(service => <article key={service.href}>
+            <a href={service.href} className="brand-service-card">
+              <EditorialPhoto photo={service.photo} decorative sizes="(min-width: 900px) 30vw, 100vw" />
+              <div className="brand-service-caption"><h3>{service.title}</h3><ArrowRight size={25} aria-hidden="true" /></div>
+            </a>
+            <p>{service.description}</p>
+          </article>)}
+        </div>
+      </div>
+    </section>
+  </>;
+}
+
+export function HomeVision() {
+  return <section className="brand-vision" aria-labelledby="brand-vision-title">
+    <div className="brand-vision-image"><EditorialPhoto photo={sitePhotography['facilitair-management']} sizes="(min-width: 900px) 50vw, 100vw" /></div>
+    <div className="container mx-auto brand-vision-grid">
+      <div className="brand-vision-copy"><div className="brand-heading-rule" aria-hidden="true" />
+        <h2 id="brand-vision-title">Een match die verder gaat dan het cv.</h2>
+        <p>We leren jouw organisatie en de professional kennen. We kijken naar ervaring, motivatie en wat iemand nodig heeft om goed te kunnen werken. Zo bouwen we aan relaties die ook na de start blijven werken.</p>
+        <a className="brand-text-link" href="/over-ons">Leer Wedeploy kennen <ArrowRight size={18} aria-hidden="true" /></a>
+      </div>
     </div>
-    <nav className="audience-routes" aria-label="Versterking voor jouw organisatie">
-      <article><p className="route-caption">Een vaste collega</p><h3>Werving &amp; selectie</h3><p>We zoeken en spreken kandidaten voor een functie bij jouw organisatie. Je krijgt een gerichte introductie, met onze toelichting.</p><a href="/werving-selectie" className="action-arrow">Meer over werving &amp; selectie</a></article>
-      <article><p className="route-caption">Tijdelijke inzet</p><h3>Interim &amp; detachering</h3><p>Voor vervanging, extra capaciteit of een project bespreken we welke expertise nodig is en zoeken we in ons netwerk.</p><a href="/interim-zzp" className="action-arrow mr-5">Bekijk interim &amp; zzp</a><a href="/detachering" className="action-arrow">Bekijk detachering</a></article>
-    </nav>
-  </div></section>;
+  </section>;
 }
