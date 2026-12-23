@@ -177,7 +177,6 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
           className={`contact-heading mb-8 md:mb-10 ${compact ? "max-w-3xl mx-auto" : ""}`}
         >
           <div>
-            <p className="eyebrow">Contact</p>
             <h2 className="text-[clamp(1.85rem,6vw,2.8rem)] font-extrabold text-primary tracking-tight leading-[1.06]">
               {heading ?? "Laten we kennismaken"}
             </h2>
@@ -195,10 +194,10 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.1, ease: [0.25, 0.1, 0.25, 1] as const }}
-            className={compact ? "landing-form" : "bg-white rounded-[22px] p-5 sm:p-9 shadow-[0_4px_40px_hsl(220_50%_18%/0.07)] border border-primary/5"}
+            className={compact ? "landing-form" : "contact-form-card bg-white rounded-[22px] p-5 sm:p-9 shadow-[0_4px_40px_hsl(220_50%_18%/0.07)] border border-primary/5"}
           >
             {/* Role toggle — pill bar */}
-            {!lockRole && (<div className="flex gap-1.5 mb-7 bg-background rounded-[14px] p-1.5">
+            {!lockRole && (<div className="contact-role-switch flex gap-1.5 mb-7 bg-background rounded-[14px] p-1.5">
               {([
                 { key: "opdrachtgever", label: "Ik zoek versterking" },
                 { key: "kandidaat",     label: "Ik ben professional" },
@@ -259,7 +258,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="contact-naam" className={labelCls}>Naam <span className="text-accent">*</span></label>
-                      <input required id="contact-naam" type="text" autoComplete="name" name="naam" placeholder="Volledige naam" className={inputCls} />
+                      <input required id="contact-naam" type="text" autoComplete="name" name="naam" placeholder="Naam" className={inputCls} />
                     </div>
                     <div>
                       <label htmlFor="contact-email" className={labelCls}>E-mail <span className="text-accent">*</span></label>
@@ -278,7 +277,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
 
                   {role === "opdrachtgever" && (
                     <div>
-                      <label htmlFor="contact-bericht" className={labelCls}>Omschrijving <span className="text-accent">*</span></label>
+                      <label htmlFor="contact-bericht" className={labelCls}>Wat zoek je? <span className="text-accent">*</span></label>
                       <textarea required rows={4} id="contact-bericht" name="bericht" placeholder="Vertel welke professional je zoekt en wat diegene moet doen..." className={`${inputCls} resize-none`} />
                     </div>
                   )}
@@ -400,7 +399,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
             <div className="contact-note">
 
               {showProfile ? (
-                <div className="flex items-center gap-4 mb-6">
+                <div className="contact-person-profile flex items-center gap-4 mb-6">
                   <img src={contactPerson.src} alt={contactPerson.alt} width="76" height="76" loading="lazy" className="w-[76px] h-[76px] shrink-0 rounded-full object-cover" style={{ objectPosition: "50% 12%" }} />
                   <div><h3 className="text-lg font-semibold text-primary">{contactPerson.name}</h3><p className="text-sm text-muted-foreground mt-1">{contactPerson.role}</p></div>
                 </div>
@@ -412,7 +411,7 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
             </div>
 
             {/* Contact pills */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="contact-channels grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
                 { label: "E-mail",    val: "info@wedeploy.nl",  href: "mailto:info@wedeploy.nl" },
                 { label: "Telefoon",  val: "085 212 8668",      href: "tel:0852128668" },

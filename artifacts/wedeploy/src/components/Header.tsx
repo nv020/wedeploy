@@ -4,10 +4,10 @@ import { useLocation } from "wouter";
 import { BrandLogo } from "@/components/BrandLogo";
 
 const navItems = [
-  { label: "Voor opdrachtgevers", href: "/opdrachtgevers" },
-  { label: "Voor professionals", href: "/vacatures" },
+  { label: "Opdrachtgevers", href: "/opdrachtgevers" },
+  { label: "Professionals", href: "/vacatures" },
   { label: "Ons netwerk", href: "/professionals" },
-  { label: "Expertise & diensten", href: "/expertise-diensten" },
+  { label: "Expertise", href: "/expertise-diensten" },
   { label: "Over ons", href: "/over-ons" },
 ];
 
@@ -59,7 +59,6 @@ export function Header() {
               {item.label}
             </a>
           ))}
-          <a href="/kennisbank" className="text-white/80 hover:text-white transition-colors duration-150">Kennisbank</a>
         </nav>
 
         <div className="hidden xl:block">
@@ -67,7 +66,7 @@ export function Header() {
             href="/contact"
             className="action-arrow inline-flex items-center rounded-full bg-[#83caff] text-primary px-6 py-2.5 text-[13px] font-bold hover:bg-white transition-colors duration-200"
           >
-            Plan een gesprek
+            Neem contact op
           </a>
         </div>
 
@@ -103,7 +102,6 @@ export function Header() {
           </ul></nav>
           <div className="mobile-menu-contact mt-8 pb-2">
             <div className="flex items-center gap-4">
-              <img src="/nicky-verkooij.webp" alt="Nicky, consultant bij Wedeploy" width="64" height="64" className="w-16 h-16 shrink-0 rounded-full object-cover" style={{ objectPosition: "50% 12%" }} />
               <div>
                 <p className="text-[19px] leading-tight font-semibold tracking-tight">Even kennismaken?</p>
                 <a href="tel:+31852128668" onClick={() => setIsOpen(false)} className="inline-flex items-center min-h-11 text-sm font-medium text-primary hover:text-accent">Bel 085 212 8668</a>

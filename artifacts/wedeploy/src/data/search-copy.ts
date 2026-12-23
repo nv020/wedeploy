@@ -6,7 +6,7 @@ import { commercialSitePages } from "./commercial";
 
 type SearchCopy = { title: string; description: string };
 const entries: [string, string, string][] = [
-  ['/', 'Wedeploy | Werving & selectie, detachering en interim', 'Een vaste collega of tijdelijke versterking nodig? Bespreek jouw vraag met Wedeploy. Ervaring in projectmanagement, facilitair management en vastgoed.'],
+  ['/', 'Wedeploy | Werving & selectie, detachering en interim', 'Wedeploy zoekt gericht vanuit ons netwerk en spreekt kandidaten persoonlijk. Werving, detachering en interim met praktijkkennis. Bespreek jouw vraag.'],
   ['/opdrachtgevers', 'Personeel gezocht? Kies werving of tijdelijke inzet | Wedeploy', 'Een vaste collega aannemen of jouw team tijdelijk versterken? Bekijk hoe Wedeploy helpt met werving & selectie, detachering en interim. Bespreek jouw vraag.'],
   ['/professionals', 'Beschikbare professionals | Vraag een profiel op | Wedeploy', 'Bekijk professionals uit ons netwerk voor vaste functies en tijdelijke opdrachten. Ontdek hun ervaring en bespreek een kennismaking of vraag een profiel op.'],
   ['/vacatures', 'Vacatures & opdrachten | Zet jouw volgende stap | Wedeploy', 'Op zoek naar een vaste baan of tijdelijke opdracht? Bekijk de mogelijkheden en laat je cv achter. We plannen een intake om jouw ervaring en wensen te bespreken.'],

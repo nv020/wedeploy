@@ -28,7 +28,7 @@ export const hiringPages: HiringPage[] = [
       ['Meer regie op dienstverlening', 'Je wilt de samenwerking met leveranciers verbeteren, afspraken beter bewaken of workplace en hospitality verder ontwikkelen. We zoeken naar ervaring met de diensten en de omgeving waarin iemand gaat werken.']
     ],
     roles: [
-      { title: 'Facilitair manager', text: 'Voor leiding aan de facilitaire organisatie, budgetten en leveranciers.', href: '/functies/facilitair-manager' },
+      { title: 'Facilitair manager', text: 'Voor het aansturen van facilitaire teams, budgetten en leveranciers.', href: '/functies/facilitair-manager' },
       { title: 'Facilitair coördinator', text: 'Voor het organiseren van onderhoud, schoonmaak, catering en andere facilitaire diensten.', href: '/functies/facilitair-coordinator' },
       { title: 'Workplace manager', text: 'Voor werkplekken, ruimtegebruik en de dienstverlening aan medewerkers.', href: '/functies/workplace-manager' },
       { title: 'Contractmanager', text: 'Voor leveranciersafspraken, prestaties en contractbeheer binnen FM.', href: '/functies/contractmanager' }

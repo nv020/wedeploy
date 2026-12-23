@@ -76,7 +76,7 @@ export function HiringPage({ slug }: { slug: string }) {
 
 export function HiringLanding() {
   const page = diensten.werving;
-  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega nodig? We zoeken, benaderen en spreken kandidaten en begeleiden de selectie tot aan de start. Onze ervaring omvat projectmanagement, facilitair management en vastgoed. Ook een andere vacature bespreken we graag." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
+  return <PageLayout className="hiring-page recruit-page recruit-main" label={page.label} title="Werving & selectie voor jouw organisatie" intro="Een vaste collega aannemen? We leren je organisatie kennen, zoeken gericht in en buiten ons netwerk en spreken kandidaten persoonlijk. Je ontvangt geen stapel cv’s, maar een onderbouwde introductie." cta="Bespreek jouw vacature" ctaHref={vacancyContact(page.label)} secondary={{ label: 'Verken de vakgebieden', href: '#vakgebieden' }}>
     <Section id="vakgebieden" tone="white" className="recruit-directory">
       <h2>In welk vakgebied zoek je iemand?</h2>
       <nav aria-label="Werving en selectie per vakgebied"><ul>

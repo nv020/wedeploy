@@ -8,7 +8,8 @@
 }
 .page-shell main h2 { text-wrap: balance; }
 .page-shell .intro-breadcrumb > span { min-width: 0; overflow-wrap: anywhere; }
-.page-shell :where(h1, h2, h3, summary, a) { overflow-wrap: break-word; }
+.page-shell :where(summary, a) { overflow-wrap: break-word; }
+.page-shell :where(h1, h2, h3) { overflow-wrap: normal; word-break: normal; hyphens: auto; }
 .page-shell .agency-intro:not(.hero-contact) .intro-actions .page-action { background: #83caff; color: var(--design-ink); }
 .page-shell .intro-actions .page-action:hover { box-shadow: 0 0 0 2px currentColor inset; }
 .page-shell .intro-actions .secondary-action { border-bottom: 0; min-height: 44px; padding-block: .45rem; }

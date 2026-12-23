@@ -179,3 +179,11 @@ main .section-navy .text-accent { color: var(--agency-sky); }
 @media (prefers-reduced-motion: reduce) {
   :is(.home-shell, .page-shell) *, :is(.home-shell, .page-shell) *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
 }
+
+/* Make the Wedeploy approach visible without more stock portraits. */
+.practice-lead { margin-top:1.25rem; color:hsl(var(--muted-foreground)); max-width:37ch; }
+.promise-principles { display:grid; gap:0 1.5rem; }
+.promise-principles article { border-top:1px solid #d5dfe8; padding:1.15rem 0; }
+.promise-principles h3 { font-weight:700; font-size:1.15rem; color:hsl(var(--primary)); margin-bottom:.45rem; }
+.promise-principles p { color:hsl(var(--muted-foreground)); }
+@media(min-width:768px) { .promise-principles { grid-template-columns:repeat(2,minmax(0,1fr)); } }

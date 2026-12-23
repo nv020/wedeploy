@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { installHeadingFit } from "./lib/heading-fit";
 import { Switch, Route, Router as WouterRouter } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -19,6 +21,10 @@ import { CommercialPage } from "@/pages/CommercialPage";
 import { WorkingViaWedeploy } from "@/pages/WorkingViaWedeploy";
 const queryClient = new QueryClient();
 function App({ ssrPath }: { ssrPath?: string }) {
+  useEffect(() => {
+    const root = document.getElementById("root");
+    if (root) return installHeadingFit(root);
+  }, []);
   return <QueryClientProvider client={queryClient}><TooltipProvider><WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")} ssrPath={ssrPath}>
     <Switch>
       <Route path="/" component={Home} />

@@ -18,7 +18,7 @@ export type FunctionContent = {
 export type FunctionPage = FunctionContent & { group: FunctionGroupKey; image: PageImage; updated: string; heading: string; path: string };
 export const functionGroups: { key: FunctionGroupKey; label: string; path: string; intro: string }[] = [
   { key: 'projecten', label: 'Projectmanagement & PMO', path: '/projectmanagement', intro: 'Projecten leiden, organiseren en verbeteren. Van verantwoordelijkheid voor het resultaat tot ondersteuning van het team.' },
-  { key: 'facility', label: 'Facility Management, workplace & hospitality', path: '/facility-management', intro: 'Dienstverlening en werkomgevingen organiseren. Met rollen voor leiding, dagelijkse coördinatie, ontvangst en leveranciersregie.' },
+  { key: 'facility', label: 'Facility Management, workplace & hospitality', path: '/facility-management', intro: 'Dienstverlening en werkomgevingen organiseren. Met rollen voor management, dagelijkse coördinatie, ontvangst en leveranciersregie.' },
   { key: 'vastgoed', label: 'Vastgoed & huisvesting', path: '/vastgoed', intro: 'Gebouwen beheren en plannen maken voor gebruik en investeringen. Met aandacht voor de portefeuille én de gebruikers.' },
   { key: 'techniek', label: 'Gebouwgebonden techniek', path: '/technisch-beheer', intro: 'Onderhoud, technische afstemming en elektrische veiligheid. Voor bestaande gebouwen en hun installaties.' },
   { key: 'ondersteuning', label: 'Administratie & ondersteuning', path: '/expertise-diensten#andere-functies', intro: 'Informatie, afspraken en administratie op orde houden. Ondersteuning die aansluit op het team en de werkzaamheden.' },

@@ -100,7 +100,7 @@ export const commercialPages: CommercialPage[] = [
         ]
       },
       {
-        "title": "Leiding, beheer of een huisvestingsproject?",
+        "title": "Vastgoedbeheer of een tijdelijk project?",
         "paragraphs": [
           "De vraag kan gaan over de hele vastgoedorganisatie, maar ook over één onderdeel. We maken onderscheid tussen management, dagelijks beheer en een project. Voor een verhuizing of renovatie kan een projectmanager passen; voor onderhoud en leveranciersafspraken kan een vastgoedbeheerder of technisch beheerder nodig zijn."
         ],
@@ -113,7 +113,7 @@ export const commercialPages: CommercialPage[] = [
         ]
       },
       {
-        "title": "Ervaring met een vergelijkbare verantwoordelijkheid",
+        "title": "Ervaring met vergelijkbaar werk",
         "paragraphs": [
           "We hebben zelf vastgoed beheerd, teams aangestuurd en huisvestingsprojecten begeleid. Bij de selectie kijken we daarom naar het werk dat iemand daadwerkelijk heeft gedaan: welke portefeuille, welke beslissingen en welk resultaat?",
           "Een kandidaat kan ervaring hebben met grote gebouwen zonder zelf verantwoordelijk te zijn geweest voor het team of budget. We vragen daarop door en lichten toe welke ervaring aansluit. Met jouw organisatie bespreekt de professional vervolgens de aanpak en verwachtingen."
@@ -166,7 +166,7 @@ export const commercialPages: CommercialPage[] = [
     title: 'Interim projectmanager inhuren | Projectmanagement | Wedeploy',
     description: 'Tijdelijk een projectmanager, projectleider of PMO-professional nodig? Wedeploy zoekt ervaring voor jouw project. Bespreek de opdracht en gewenste start.',
     heading: 'Een interim projectmanager nodig?',
-    intro: 'Een project starten, een projectmanager vervangen of een vastgelopen project verder helpen? We zoeken iemand die de leiding tijdelijk overneemt.',
+    intro: 'Een project starten, een projectmanager vervangen of een vastgelopen project verder helpen? We zoeken iemand die het project tijdelijk aanstuurt.',
     image: sitePhotography["projectuitvoering"],
     parent: { href: '/projectmanagement', label: 'Projectmanagement & PMO' },
     cta: 'Bespreek jouw project', context: 'Interim projectmanager inhuren',
@@ -183,9 +183,9 @@ export const commercialPages: CommercialPage[] = [
   {
     path: '/interim-facilitair-manager', label: 'Interim facilitair manager',
     title: 'Interim facilitair manager | Tijdelijke versterking | Wedeploy',
-    description: 'Een interim facility manager nodig voor vervanging, leiding of facilitaire regie? Wedeploy zoekt passende ervaring. Bespreek jouw tijdelijke personeelsvraag.',
+    description: 'Een interim facility manager nodig voor vervanging, management of facilitaire regie? Wedeploy zoekt passende ervaring. Bespreek jouw tijdelijke personeelsvraag.',
     heading: 'Een interim facilitair manager nodig?',
-    intro: 'Tijdelijke leiding voor de facilitaire organisatie, vervanging of extra ervaring bij een verandering. We zoeken een facility manager die past bij de dienstverlening, locaties en mensen.',
+    intro: 'Tijdelijk management voor de facilitaire organisatie, vervanging of extra ervaring bij een verandering. We zoeken een facility manager die past bij de dienstverlening, locaties en mensen.',
     image: sitePhotography["facilitair-management"],
     parent: { href: '/facility-management', label: 'Facility Management' },
     cta: 'Bespreek jouw opdracht', context: 'Interim facilitair manager',
