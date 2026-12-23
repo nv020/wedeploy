@@ -10,9 +10,9 @@ const benefits = [
 ];
 
 const services = [
-  { title: 'Werving & selectie', href: '/werving-selectie', photo: sitePhotography['recruitment-gesprek'], description: 'Een vaste collega die past bij jouw organisatie.' },
-  { title: 'Detachering', href: '/detachering', photo: sitePhotography['projectcoordinatie'], description: 'Flexibele versterking voor jouw team.' },
-  { title: 'Interim & zzp', href: '/interim-zzp', photo: sitePhotography['zelfstandig-werken'], description: 'Specialistische expertise voor jouw opdracht.' },
+  { title: 'Werving & selectie', href: '/werving-selectie', photo: sitePhotography['dienstverband'], description: 'Een vaste collega die past bij jouw organisatie.' },
+  { title: 'Detachering', href: '/detachering', photo: sitePhotography['teamoverleg'], description: 'Flexibele versterking voor jouw team.' },
+  { title: 'Interim & zzp', href: '/interim-zzp', photo: sitePhotography['projectuitvoering'], description: 'Specialistische expertise voor jouw opdracht.' },
 ];
 
 export function WaaromWedeploy() {

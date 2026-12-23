@@ -243,3 +243,33 @@ test('older single-choice forms and omitted work preferences still work', async 
   assert.equal((await submit(form())).status, 200);
   assert.doesNotMatch(delivered.at(-1).text, /Werkvorm:/);
 });
+
+test('branded HTML mail preserves details and safely escapes submitted content', async () => {
+  const body = form();
+  body.set('naam', 'Test <controle>');
+  body.set('bericht', 'Regel 1\nRegel 2 & <controle>');
+  body.set('functie', 'Projectmanager');
+  body.set('vacatureId', 'WD-TEST');
+  const response = await submit(body);
+  assert.equal(response.status, 200);
+  const email = delivered.at(-1);
+  assert.match(email.html, /Nieuwe reactie/);
+  assert.match(email.html, /Test &lt;controle&gt;/);
+  assert.match(email.html, /Regel 1<br>Regel 2 &amp; &lt;controle&gt;/);
+  assert.doesNotMatch(email.html, /<controle>/);
+  assert.match(email.html, /WD-TEST/);
+  assert.match(email.html, /Geen toestemming/);
+  assert.match(email.html, /Registratiegegevens/);
+  assert.match(email.text, /Regel 2 & <controle>/);
+  assert.equal(email.reply_to, 'kandidaat@example.com');
+});
+test('employer HTML mail omits candidate-specific sections', async () => {
+  const body = form();
+  body.set('type', 'opdrachtgever');
+  body.set('onderwerp', 'Facility management');
+  assert.equal((await submit(body)).status, 200);
+  const email = delivered.at(-1);
+  assert.match(email.html, /Nieuwe aanvraag/);
+  assert.match(email.html, /Facility management/);
+  assert.doesNotMatch(email.html, /Kandidatenpool|Werkvoorkeuren|Registratiegegevens/);
+});

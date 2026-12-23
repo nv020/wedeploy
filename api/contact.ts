@@ -1,5 +1,6 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { Resend } from "resend";
+import { renderContactEmail } from "../shared/contact-email";
 import formidable, { type File } from "formidable";
 import { readFile, rm } from "node:fs/promises";
 import { basename, extname } from "node:path";
@@ -165,6 +166,38 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       to: "info@wedeploy.nl",
       replyTo: email,
       subject: functie ? `Nieuwe reactie — ${functie}` : `Nieuwe aanvraag — ${onderwerp}`,
+      html: renderContactEmail({
+        title: functie ? "Nieuwe reactie" : isCandidate ? "Nieuwe inschrijving" : "Nieuwe aanvraag",
+        subtitle: functie || onderwerp,
+        contact: [
+          ["Naam", naam], ["E-mailadres", email], ["Telefoon", get("telefoon") || "Niet ingevuld"],
+        ],
+        details: [
+          ["Type", type],
+          ["Pagina", sourcePath ?? "Niet meegestuurd"],
+          ...(functie ? [["Functie", functie] as const] : []),
+          ["Onderwerp / profiel", onderwerp],
+          ...(openApplication && context && context !== onderwerp ? [["Context", context] as const] : []),
+          ...(referentie ? [["Vacaturereferentie", referentie] as const] : []),
+          ["CV", cv ? attachments[0].filename : "Niet meegestuurd"],
+        ],
+        preferences,
+        message: bericht,
+        ...(consentRecord ? { consent: {
+          granted: consentGranted,
+          description: consentGranted
+            ? "De kandidaat heeft toestemming gegeven voor 12 maanden bewaren en benaderen voor passende functies en opdrachten."
+            : "Geen toestemming geregistreerd voor 12 maanden bewaren. Behandel deze reactie en plan een kennismaking; vraag apart toestemming voor opname in de kandidatenpool.",
+          ...(consentRecord.expiresAt ? { expiry: consentRecord.expiresAt } : {}),
+          registration: [
+            ["Ontvangen op (UTC)", consentRecord.receivedAt] as const,
+            ["Registratie", consentRecord.recordId] as const,
+            ["Tekstversie", consentRecord.consentVersion ?? "Onbekend (bijvoorbeeld een ouder formulier)"] as const,
+            ["Privacyverklaring", consentRecord.privacyPolicyUrl] as const,
+          ],
+          note: "De getoonde keuzetekst en de vastgelegde uitkomst staan ook in de JSON-bijlage. Bewaking van de bewaartermijn gebeurt niet automatisch via dit formulier.",
+        } } : {}),
+      }),
       text: [
         "Nieuw bericht via wedeploy.nl", "",
         `Naam: ${naam}`, `E-mailadres: ${email}`,

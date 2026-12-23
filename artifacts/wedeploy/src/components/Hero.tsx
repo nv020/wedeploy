@@ -16,9 +16,9 @@ export function Hero() {
     <div className="brand-hero-angle" aria-hidden="true" />
     <div className="container mx-auto relative brand-hero-grid">
       <div className="brand-hero-copy">
-        <h1>Goed werk<br className="brand-hero-break" /> begint bij de<br className="brand-hero-break" /> juiste mensen<span>.</span></h1>
+        <h1>Wij verbinden organisaties met de juiste mensen<span>.</span></h1>
         <div className="brand-heading-rule" aria-hidden="true" />
-        <p>Vanuit ons netwerk en kennis van de praktijk vinden we professionals die bij jouw organisatie passen. Voor werving &amp; selectie, detachering en interim.</p>
+        <p>Werving &amp; selectie, detachering en interim. Met een sterk netwerk en ervaring in projectmanagement, facility management en vastgoed.</p>
         <div className="brand-hero-actions">
           <a href="/opdrachtgevers" className="brand-button brand-button-primary">Ik zoek versterking</a>
           <a href="/vacatures" className="brand-button brand-button-outline">Ik zoek werk</a>

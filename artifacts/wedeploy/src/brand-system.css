@@ -549,3 +549,6 @@
 /* After fonts load, the longest unbreakable word is fitted if required. */
 .brand-site main :is(h1,h2,h3)[data-words-fit] {hyphens:none!important;word-break:normal!important;overflow-wrap:normal!important;}
 .brand-site main :is(h1,h2,h3)[data-heading-fitted] {font-size:var(--fitted-heading-size)!important;}
+
+/* Keep the revised hero proposition together without forced line breaks. */
+.brand-site.home-shell .brand-hero-copy h1 {text-wrap:balance;}
