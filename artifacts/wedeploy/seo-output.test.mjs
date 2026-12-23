@@ -74,7 +74,7 @@ test('every page uses the branded share image and indexes all visible photograph
   const attributes = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([, key, value]) => [key, value]));
   const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
   const sizes = new Map(), descriptions = new Set();
-  const brandUrl = 'https://www.wedeploy.nl/og-wedeploy-20261223.jpg';
+  const brandUrl = 'https://www.wedeploy.nl/og-wedeploy-20261223-v2.jpg';
   const brand = await sharp(path.join(root, new URL(brandUrl).pathname.slice(1))).metadata();
   assert.equal(brand.format, 'jpeg');
   assert.equal(brand.width, 1200);
