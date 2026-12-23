@@ -1,23 +1,18 @@
-import { sitePhotography } from "@/data/editorial-images";
-import { EditorialPhoto } from "./EditorialPhoto";
-
+const principles = [
+  { title: "We luisteren eerst", text: "Wat moet de nieuwe collega kunnen, hoe werkt het team en wat wil iemand zelf bereiken? We beginnen met die vragen." },
+  { title: "We kennen de mensen", text: "We onderhouden ons netwerk ook als er geen vacature is. Zo bereiken we professionals die niet actief solliciteren." },
+  { title: "We stellen gericht voor", text: "Geen stapel cv’s. We spreken kandidaten persoonlijk en leggen uit waarom we een kennismaking voorstellen." },
+  { title: "We blijven betrokken", text: "We houden contact tijdens de zoektocht, de gesprekken en rond de start. Ook als een volgende vraag pas later komt." },
+];
 export function WaaromWedeploy() {
-  const photo = sitePhotography['recruitment-gesprek'];
   return <section id="aanpak" className="practice-section"><div className="container mx-auto px-4 md:px-6">
     <div className="practice-intro grid md:grid-cols-2 gap-8">
-      <div className="practice-heading"><h2 className="section-title">Een vaste collega of tijdelijke versterking?</h2>
-        <div className="practice-photo"><EditorialPhoto photo={photo} /></div>
-      </div>
-      <div className="practice-copy">
-        <p>Met <a className="inline-action" href="/werving-selectie">werving & selectie</a> zoeken we een nieuwe collega die bij jouw organisatie in dienst komt. Heb je tijdelijk iemand nodig? Dan helpen we je met <a className="inline-action" href="/detachering">detachering</a> of een <a className="inline-action" href="/interim-zzp">interim professional</a>.</p>
-        <p>Onze ervaring omvat facilitair management, vastgoed en projectmanagement. We zoeken ook voor andere functies en bespreken samen wie jouw team nodig heeft.</p>
-        <details className="practice-background"><summary>Recruitment vanuit de praktijk</summary><p>We hebben zelf facilitaire teams aangestuurd, vastgoed beheerd en projecten begeleid. Daardoor begrijpen we wat het werk vraagt en kunnen we gericht doorvragen bij kandidaten.</p></details>
-        <a href="/contact?type=opdrachtgever#contact" className="action-arrow practice-service-link">Bespreek wie je zoekt</a>
-      </div>
+      <div className="practice-heading"><h2 className="section-title">Een goede match begint met elkaar begrijpen.</h2><p className="practice-lead">Wij willen een recruitmentpartner zijn die jouw organisatie kent, niet alleen jouw vacature.</p><a href="/contact?type=opdrachtgever#contact" className="action-arrow practice-service-link">Bespreek wie je zoekt</a></div>
+      <div className="promise-principles">{principles.map(({title,text}) => <article key={title}><h3>{title}</h3><p>{text}</p></article>)}</div>
     </div>
     <nav className="audience-routes" aria-label="Versterking voor jouw organisatie">
-      <article><p className="route-caption">Een vaste collega</p><h3>Werving & selectie</h3><p>Vertel wie je zoekt. We bespreken de functie en benaderen geschikte kandidaten.</p><a href="/werving-selectie" className="action-arrow">Meer over werving & selectie</a></article>
-      <article><p className="route-caption">Tijdelijke inzet</p><h3>Interim & detachering</h3><p>Voor vervanging, extra werk of een project zoeken we een passende professional.</p><a href="/interim-zzp" className="action-arrow mr-5">Bekijk interim & zzp</a><a href="/detachering" className="action-arrow">Bekijk detachering</a></article>
+      <article><p className="route-caption">Een vaste collega</p><h3>Werving &amp; selectie</h3><p>We zoeken en spreken kandidaten voor een functie bij jouw organisatie. Je krijgt een gerichte introductie, met onze toelichting.</p><a href="/werving-selectie" className="action-arrow">Meer over werving &amp; selectie</a></article>
+      <article><p className="route-caption">Tijdelijke inzet</p><h3>Interim &amp; detachering</h3><p>Voor vervanging, extra capaciteit of een project bespreken we welke expertise nodig is en zoeken we in ons netwerk.</p><a href="/interim-zzp" className="action-arrow mr-5">Bekijk interim &amp; zzp</a><a href="/detachering" className="action-arrow">Bekijk detachering</a></article>
     </nav>
   </div></section>;
 }

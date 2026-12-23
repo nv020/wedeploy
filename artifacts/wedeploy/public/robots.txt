@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /werkprofiel-test
 
 Sitemap: https://www.wedeploy.nl/sitemap.xml

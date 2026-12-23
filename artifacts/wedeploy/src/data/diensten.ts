@@ -5,12 +5,12 @@ export const diensten = {
     heading: 'We kennen het werk waarvoor we werven',
     paragraphs: [
       'We hebben zelf facilitaire teams aangestuurd, vastgoed beheerd en projecten begeleid. Die ervaring helpt ons te begrijpen wat de nieuwe collega moet kunnen en wie bij jouw team past.',
-      'We zoeken en benaderen kandidaten, ook mensen die niet actief solliciteren. We spreken hen persoonlijk over hun ervaring en wat ze zoeken in een volgende baan. Geschikte kandidaten stellen we aan je voor.'
+      'We zoeken en benaderen kandidaten, ook mensen die niet actief solliciteren. We spreken hen persoonlijk over hun ervaring en wat ze zoeken in een volgende baan. We stellen alleen kandidaten voor bij wie we een concrete aanleiding zien voor een kennismaking, en lichten die toe.'
     ],
     steps: [
       ['Het zoekprofiel', 'We bepalen samen de taken, benodigde ervaring, uren en arbeidsvoorwaarden. Je ontvangt een voorstel met onze aanpak en vergoeding.'],
       ['Zoeken en kennismaken', 'We zoeken en spreken kandidaten. Je ontvangt het cv van geschikte mensen, met een toelichting op hun ervaring, motivatie en eventuele aandachtspunten.'],
-      ['Selectie en start', 'We organiseren de gesprekken met jouw organisatie en begeleiden het aanbod en de start. De nieuwe collega komt rechtstreeks bij je in dienst.']
+      ['Selectie en start', 'We organiseren de gesprekken met jouw organisatie en begeleiden het aanbod en de start. De nieuwe collega komt rechtstreeks bij je in dienst. Ook rond de start houden we contact met beide partijen.']
     ],
     decisionTitle: 'Exclusief samenwerken',
     decision: 'Bij exclusieve samenwerking verzorgt Wedeploy als enige bureau de werving voor jouw vacature. Je hebt één aanspreekpunt voor kandidaten, gesprekken en voortgang.',

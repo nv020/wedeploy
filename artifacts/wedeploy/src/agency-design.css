@@ -179,3 +179,24 @@ main .section-navy .text-accent { color: var(--agency-sky); }
 @media (prefers-reduced-motion: reduce) {
   :is(.home-shell, .page-shell) *, :is(.home-shell, .page-shell) *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
 }
+
+/* Recruiter feedback: a real introduction, precise promise and visible approach. */
+.wedeploy-promise { padding-block: clamp(2.5rem, 6vw, 6rem); background: #172f4d; }
+.promise-grid { display:grid; gap:clamp(2rem,4vw,4.5rem); align-items:center; }
+.promise-copy h1 { font-size:clamp(2.65rem,5.1vw,5.35rem); line-height:1.04; letter-spacing:-.055em; font-weight:750; max-width:16ch; }
+.promise-copy > p { font-size:clamp(1rem,1.35vw,1.2rem); max-width:49ch; line-height:1.65; margin-top:1.5rem; color:#e4edf5; }
+.promise-copy > .promise-services { font-size:.875rem; color:#b5d8f6; margin-top:1.25rem; }
+.promise-actions { display:flex; flex-wrap:wrap; gap:.75rem; margin-top:2rem; }
+.promise-actions a { display:inline-flex; align-items:center; justify-content:center; min-height:48px; border-radius:999px; padding:.85rem 1.25rem; font-size:.9rem; font-weight:650; border:1px solid #a6c5dc; color:white; }
+.promise-actions a:first-child { background:#83caff; color:#172f4d; border-color:#83caff; }
+.promise-actions a:hover { background:white;color:#172f4d; }
+.promise-image { margin:0; min-width:0; }
+.promise-image img { display:block; width:100%; aspect-ratio: 7 / 5; object-fit:cover; object-position:50% 50%; border-radius:.5rem 3.5rem .5rem .5rem; }
+.promise-image > p { margin-top:1rem; color:#d5e5f4; font-size:.875rem; line-height:1.55; }
+.practice-lead { margin-top:1.25rem; color:hsl(var(--muted-foreground)); max-width:37ch; }
+.promise-principles { display:grid; gap:0 1.5rem; }
+.promise-principles article { border-top:1px solid #d5dfe8; padding:1.15rem 0; }
+.promise-principles h3 { font-weight:700; font-size:1.15rem; color:hsl(var(--primary)); margin-bottom:.45rem; }
+.promise-principles p { color:hsl(var(--muted-foreground)); }
+@media(min-width:768px) { .promise-grid { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); } .promise-principles { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:480px) { .promise-actions { flex-direction:column; align-items:stretch; } .promise-image img { border-top-right-radius:2rem; } }

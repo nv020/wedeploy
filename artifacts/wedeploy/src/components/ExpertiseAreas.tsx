@@ -3,7 +3,7 @@ import { sitePhotography } from '@/data/editorial-images';
 import { EditorialPhoto } from './EditorialPhoto';
 
 const areas = [
-  { title: 'Projectmanagement', text: 'Projectmanagers, projectleiders en PMO’ers die projecten leiden of ondersteunen.', href: '/projectmanagement', photo: sitePhotography.projectplanning },
+  { title: 'Projectmanagement', text: 'Projectmanagers, projectleiders en PMO’ers die projecten leiden of ondersteunen.', href: '/projectmanagement', photo: sitePhotography.projectbewaking },
   { title: 'Facility Management', text: 'Mensen die facilitaire teams, leveranciers en de dagelijkse dienstverlening aansturen.', href: '/facility-management', photo: sitePhotography.werkomgeving },
   { title: 'Vastgoed & huisvesting', text: 'Professionals voor het beheren, onderhouden en verbeteren van gebouwen.', href: '/vastgoed', photo: sitePhotography.vastgoedportefeuille },
   { title: 'Technisch beheer', text: 'Technische coördinatoren en projectleiders voor onderhoud en gebouwinstallaties.', href: '/technisch-beheer', photo: sitePhotography.gebouwinstallaties },
