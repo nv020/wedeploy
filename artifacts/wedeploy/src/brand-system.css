@@ -441,3 +441,48 @@
   .brand-site.page-shell .agency-intro.hero-with-image > .container > .intro-editorial-grid {grid-template-columns:minmax(0,1fr);}
   .brand-site.page-shell .agency-intro.hero-with-image > .container > .intro-editorial-grid > :is(.intro-content,.hero-media) {grid-column:auto;grid-row:auto;}
 }
+
+
+/* Wordmark: keep the original spelling, colors and weight; allow more breathing room. */
+.brand-wordmark-text {font-size:32px;letter-spacing:.35px;white-space:nowrap;}
+@media(min-width:480px){.brand-wordmark-text {font-size:34px;}}
+@media(min-width:900px){.brand-wordmark-text {font-size:37px;letter-spacing:.45px;}}
+@media(max-width:400px){.brand-site > header > .container {gap:.6rem;}}
+.brand-site > footer.brand-footer {background:var(--brand-navy);color:white;padding-block:clamp(2.5rem,5vw,4.5rem) 1.5rem;}
+.brand-footer .brand-wordmark-text {font-size:clamp(2rem,3vw,2.7rem);letter-spacing:.45px;}
+.brand-footer-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;align-items:start;padding-bottom:2rem;}
+.brand-footer-grid > * {min-width:0;}
+.brand-footer-about p {max-width:39ch;color:#dce5f0;font-size:.95rem;line-height:1.75;margin-block:1.25rem 1rem;}
+.brand-footer-social {display:inline-flex;align-items:center;gap:.45rem;min-height:44px;font-weight:650;font-size:.9rem;color:var(--brand-sky);}
+.brand-footer h2 {font-size:.98rem;line-height:1.4;font-weight:750;margin:0 0 .85rem;color:white;letter-spacing:0;}
+.brand-footer :is(nav ul) {list-style:none;padding:0;margin:0;}
+.brand-footer-nav ul {display:grid;gap:.25rem;}
+.brand-footer :is(.brand-footer-nav a,.brand-footer-expertise nav a,.brand-footer-contact address a) {display:inline-flex;align-items:center;min-height:34px;font-size:.9rem;line-height:1.5;color:#dce5f0;text-wrap:pretty;overflow-wrap:anywhere;}
+.brand-footer a:hover {color:white;text-decoration:underline;text-underline-offset:.2em;}
+.brand-footer-contact address {display:grid;gap:.25rem;font-style:normal;}
+.brand-footer-contact address p {font-size:.9rem;line-height:1.65;color:#b9c9dc;margin-top:.4rem;}
+.brand-footer-contact .brand-footer-cta {display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:44px;margin-top:1.2rem;padding:.7rem 1rem;background:var(--brand-sky);color:var(--brand-navy);border-radius:var(--brand-radius);font-size:.88rem;font-weight:750;}
+.brand-footer-contact .brand-footer-cta:hover {background:white;color:var(--brand-navy);text-decoration:none;}
+.brand-footer-expertise {border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18);}
+.brand-footer-expertise summary {display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;cursor:pointer;min-height:52px;padding-block:.85rem;font-size:.9rem;font-weight:650;color:#dce5f0;}
+.brand-footer-expertise summary::-webkit-details-marker {display:none;}
+.brand-footer-expertise[open] summary svg {transform:rotate(180deg);}
+.brand-footer-expertise nav ul {display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem 1.5rem;padding-bottom:1.25rem;}
+.brand-footer-bottom {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.5rem;padding-top:1rem;color:#b9c9dc;font-size:.8rem;line-height:1.5;}
+.brand-footer-bottom nav {display:flex;align-items:center;flex-wrap:wrap;gap:0 1.25rem;}
+.brand-footer-bottom nav a {display:inline-flex;align-items:center;min-height:44px;}
+@media(min-width:600px){
+  .brand-footer-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem;}
+  .brand-footer-expertise nav ul {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(min-width:1024px){
+  .brand-footer-grid {grid-template-columns:minmax(0,1.52fr) minmax(0,.84fr) minmax(0,.92fr) minmax(0,1.03fr);gap:clamp(1.5rem,3vw,3rem);padding-bottom:2.75rem;}
+  .brand-footer-expertise nav ul {grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media(max-width:599px){
+  .brand-footer-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.8rem 1rem;}
+  .brand-footer-about,.brand-footer-contact {grid-column:1 / -1;}
+  .brand-footer-nav a {min-height:44px;}
+  .brand-footer-about p {max-width:44ch;}
+  .brand-footer-contact {border-top:1px solid rgba(255,255,255,.15);padding-top:1.5rem;}
+}
