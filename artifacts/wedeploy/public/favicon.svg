@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="hsl(220,50%,18%)"/>
-  <text x="4" y="23" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="14" font-weight="800" letter-spacing="-0.5">
-    <tspan fill="hsl(205,85%,53%)">W</tspan><tspan fill="white">D</tspan>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <title>Wedeploy</title>
+  <rect width="800" height="800" fill="#101a2d"/>
+  <path fill="#f6f3ea" d="M40 270H123L172 428L223 270H298L347 428L397 270H475L391 530H305L259 381L210 530H124Z"/>
+  <path fill="#527fbd" fill-rule="evenodd" d="M488 270H613C705 270 760 323 760 400S705 530 613 530H488ZM569 334V467H612C652 467 679 440 679 400S652 334 612 334Z"/>
 </svg>
