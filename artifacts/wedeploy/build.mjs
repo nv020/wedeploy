@@ -46,7 +46,7 @@ function visibleFAQs(markup) {
   }
   return [...questions.values()];
 }
-const brandPreviewPath = '/og-wedeploy-20261227.jpg';
+const brandPreviewPath = '/og-wedeploy-20261227-v2.jpg';
 const brandPreview = await sharp(path.join(output, brandPreviewPath.slice(1))).metadata();
 assert.equal(brandPreview.width, 1200);
 assert.equal(brandPreview.height, 630);
