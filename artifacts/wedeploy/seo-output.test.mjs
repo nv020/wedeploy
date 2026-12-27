@@ -74,7 +74,7 @@ test('every page uses the branded share image and indexes all visible photograph
   const attributes = tag => Object.fromEntries([...tag.matchAll(/([\w:-]+)="([^"]*)"/g)].map(([, key, value]) => [key, value]));
   const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#x27;', "'").replaceAll('&amp;', '&').replaceAll('&lt;', '<').replaceAll('&gt;', '>');
   const sizes = new Map(), descriptions = new Set();
-  const brandUrl = 'https://www.wedeploy.nl/og-wedeploy-20261223-v2.jpg';
+  const brandUrl = 'https://www.wedeploy.nl/og-wedeploy-20261227.jpg';
   const brand = await sharp(path.join(root, new URL(brandUrl).pathname.slice(1))).metadata();
   assert.equal(brand.format, 'jpeg');
   assert.equal(brand.width, 1200);
@@ -92,7 +92,7 @@ test('every page uses the branded share image and indexes all visible photograph
     assert(metadata.get('description') && !descriptions.has(metadata.get('description')), 'Duplicate description: ' + route);
     descriptions.add(metadata.get('description'));
     for (const name of ['og:image', 'og:image:secure_url', 'twitter:image']) assert.equal(metadata.get(name), brandUrl, route + ': ' + name);
-    for (const name of ['og:image:alt', 'twitter:image:alt']) assert(metadata.get(name)?.includes('Wij verbinden organisaties met de juiste mensen'), route + ': ' + name);
+    for (const name of ['og:image:alt', 'twitter:image:alt']) assert(metadata.get(name)?.includes('interim management en detachering'), route + ': ' + name);
     assert.equal(Number(metadata.get('og:image:width')), 1200);
     assert.equal(Number(metadata.get('og:image:height')), 630);
     assert.equal(metadata.get('og:image:type'), 'image/jpeg');

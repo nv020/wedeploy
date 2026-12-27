@@ -46,7 +46,7 @@ function visibleFAQs(markup) {
   }
   return [...questions.values()];
 }
-const brandPreviewPath = '/og-wedeploy-20261223-v2.jpg';
+const brandPreviewPath = '/og-wedeploy-20261227.jpg';
 const brandPreview = await sharp(path.join(output, brandPreviewPath.slice(1))).metadata();
 assert.equal(brandPreview.width, 1200);
 assert.equal(brandPreview.height, 630);
@@ -71,8 +71,8 @@ for (const page of pages) {
     .replace(/(<meta name="description" content=")[^"]*("\s*\/?>)/, `$1${escape(page.description)}$2`)
     .replace(/(<link rel="canonical" href=")[^"]*("\s*\/?>)/, `$1${url}$2`)
     .replace(/(<meta property="og:url" content=")[^"]*("\s*\/?>)/, `$1${url}$2`);
-  for (const attribute of ['property="og:title"', 'name="twitter:title"']) html = html.replace(new RegExp(`(<meta ${attribute} content=")[^"]*("\\s*\\/?>)`), `$1${escape(page.title)}$2`);
-  for (const attribute of ['property="og:description"', 'name="twitter:description"']) html = html.replace(new RegExp(`(<meta ${attribute} content=")[^"]*("\\s*\\/?>)`), `$1${escape(page.description)}$2`);
+  if (page.path !== '/') for (const attribute of ['property="og:title"', 'name="twitter:title"']) html = html.replace(new RegExp(`(<meta ${attribute} content=")[^"]*("\\s*\\/?>)`), `$1${escape(page.title)}$2`);
+  if (page.path !== '/') for (const attribute of ['property="og:description"', 'name="twitter:description"']) html = html.replace(new RegExp(`(<meta ${attribute} content=")[^"]*("\\s*\\/?>)`), `$1${escape(page.description)}$2`);
   assert(html.includes('property="og:image" content="' + siteUrl + brandPreviewPath + '"'), 'Missing branded preview: ' + page.path);
   assert(html.includes('name="twitter:image" content="' + siteUrl + brandPreviewPath + '"'), 'Missing X preview: ' + page.path);
   assert(html.includes('rel="canonical" href="' + url + '"'), 'Canonical mismatch: ' + page.path);
