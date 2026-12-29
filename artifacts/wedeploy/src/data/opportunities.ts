@@ -16,7 +16,7 @@ export function getVisibleVacancyCards(sector?: SectorKey, now = Date.now()) {
     intro: job.intro, salary: undefined as string | undefined, href: '/vacatures/' + job.slug, action: 'Bekijk de vacature & reageer'
   }));
   const partner = getOpenWerecruitReferrals(now).filter(job => !sector || job.sector === sector).map(job => ({
-    slug: 'werecruit-' + job.slug, title: job.title, contract: 'Vaste baan via Werecruit', meta: job.location,
+    slug: 'werecruit-' + job.slug, title: job.title, contract: job.contract === 'jaarcontract' ? 'Jaarcontract via Werecruit' : 'Vast contract via Werecruit', meta: job.location,
     intro: job.summary, salary: job.salary, href: job.href, action: 'Bekijk vacature bij Werecruit'
   }));
   return [...local, ...partner];
