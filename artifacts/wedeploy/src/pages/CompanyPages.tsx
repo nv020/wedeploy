@@ -4,12 +4,12 @@ import { serviceDetails } from "@/data/service-details";
 import { vakgebieden, candidateSectorPages } from "@/data/vakgebieden";
 import { AvailableProfessionals } from "@/components/AvailableProfessionals";
 import { availableProfessionals } from "@/data/opportunities";
-import { isProfessionalPublic, isVacancyOpen } from "@/data/publication";
+import { isProfessionalPublic } from "@/data/publication";
 import { PageLayout, Section, ClosingCTA, ActionLink, FAQ, RelatedLinks } from "@/components/PageLayout";
 import { ContactSection } from "@/components/ContactSection";
 import { VacancyCards } from "@/components/VacancyCards";
 import { services } from "@/data/site";
-import { vacancies } from "@/data/opportunities";
+import { getVisibleVacancyCards } from "@/data/opportunities";
 import { aboutFAQ, candidateFAQ, contactFAQ, networkFAQ } from "@/data/page-faqs";
 import { DirectoryItem, EditorialSection, NumberedSection } from "@/components/PageSections";
 import { HiringLinks } from "@/components/HiringSections";
@@ -51,7 +51,7 @@ export function Professionals() {
   </PageLayout>;
 }
 export function Vacancies() {
-  const hasVacancies = vacancies.some(job => isVacancyOpen(job));
+  const hasVacancies = getVisibleVacancyCards().length > 0;
   return <PageLayout composition="directory" label="Vacatures & opdrachten" title="Vacatures & opdrachten" intro="Vertel ons welk werk je zoekt en wat je belangrijk vindt. Samen bespreken we mogelijkheden voor een vaste baan, detachering of een zzp-opdracht." cta={hasVacancies ? "Bekijk vacatures" : "Laat jouw cv achter"} ctaHref={hasVacancies ? "#actueel" : "#inschrijven"} secondary={{label:"Werken bij Wedeploy",href:"/werken-via-wedeploy"}}>
     {hasVacancies && <Section id="actueel" tone="white"><h2 className="section-title mb-3">Actuele vacatures & opdrachten</h2><VacancyCards emptyVariant="listing" /></Section>}{!hasVacancies && <Section id="actueel" tone="wash" className="empty-vacancies"><p>Momenteel zijn er geen openstaande vacatures gepubliceerd. Je kunt je wel vrijblijvend inschrijven.</p><ActionLink href="#inschrijven">Laat je cv achter</ActionLink></Section>}
     <Section tone="wash" className="candidate-route-section"><h2 className="section-title">Hoe wil jij werken?</h2><nav className="candidate-routes" aria-label="Kies jouw manier van werken">{[

@@ -1,9 +1,8 @@
 import { VacancyCards } from "./VacancyCards";
-import { vacancies } from "@/data/opportunities";
-import { isVacancyOpen } from "@/data/publication";
+import { getVisibleVacancyCards } from "@/data/opportunities";
 
 export function VacaturePreview() {
-  const hasVacancies = vacancies.some(job => isVacancyOpen(job));
+  const hasVacancies = getVisibleVacancyCards().length > 0;
   return <section id="vacatures" className={`vacancy-preview ${hasVacancies ? "has-vacancies" : "open-registration"}`}>
     <div className="container mx-auto">
       {hasVacancies ? <>

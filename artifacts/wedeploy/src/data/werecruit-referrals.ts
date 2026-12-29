@@ -1,0 +1,26 @@
+import type { SectorKey } from './publication';
+
+// Approved public fixed-role cross-listings. Werecruit owns the vacancy text and application form.
+// Keep the publication window and reference in sync with Werecruit; remove the record when filled.
+type WerecruitReferral = {
+  slug: string; reference: string; title: string; sector: SectorKey; location: string;
+  summary: string; salary?: string; publishedAt: string; closesAt: string;
+};
+const referrals: readonly WerecruitReferral[] = [
+  {
+    "slug": "facility-property-manager-amsterdam",
+    "reference": "WR-2026-001",
+    "title": "Facility / Property Manager",
+    "sector": "facility",
+    "location": "Amsterdam",
+    "summary": "Twee vaste posities voor het technisch beheer van meerdere locaties bij een internationale hospitalityorganisatie waar overnachten, wonen en werken samenkomen.",
+    "salary": "€ 60.000 – € 84.000 bruto per jaar, exclusief bonus",
+    "publishedAt": "2026-12-29T00:00:00+01:00",
+    "closesAt": "2027-02-01T00:00:00+01:00"
+  }
+];
+
+export function getOpenWerecruitReferrals(now = Date.now(), records: readonly WerecruitReferral[] = referrals) {
+  return records.filter(job => Date.parse(job.publishedAt) <= now && now < Date.parse(job.closesAt))
+    .map(job => ({...job, href: 'https://www.werecruit.nl/vacatures/' + job.slug}));
+}
