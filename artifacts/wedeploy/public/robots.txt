@@ -1,4 +1,15 @@
 User-agent: *
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: bingbot
 Allow: /
 Disallow: /api/
 Disallow: /werkprofiel-test
