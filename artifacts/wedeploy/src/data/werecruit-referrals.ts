@@ -14,7 +14,7 @@ const referrals: readonly WerecruitReferral[] = [
     "sector": "facility",
     "location": "Amsterdam",
     "contract": "jaarcontract",
-    "summary": "Twee posities voor het technisch beheer van meerdere locaties bij een internationale hospitalityorganisatie waar overnachten, wonen en werken samenkomen.",
+    "summary": "Verantwoordelijk voor het technisch beheer en onderhoud van meerdere locaties bij een internationale hospitalityorganisatie.",
     "salary": "€ 60.000 – € 84.000 bruto per jaar, exclusief bonus",
     "publishedAt": "2026-12-29T00:00:00+01:00",
     "closesAt": "2027-02-01T00:00:00+01:00"
@@ -23,5 +23,5 @@ const referrals: readonly WerecruitReferral[] = [
 
 export function getOpenWerecruitReferrals(now = Date.now(), records: readonly WerecruitReferral[] = referrals) {
   return records.filter(job => Date.parse(job.publishedAt) <= now && now < Date.parse(job.closesAt))
-    .map(job => ({...job, href: 'https://www.werecruit.nl/vacatures/' + job.slug}));
+    .map(job => ({...job, href: 'https://www.werecruit.nl/vacatures/' + job.slug + '?utm_source=wedeploy&utm_medium=referral&utm_campaign=vacatures'}));
 }
