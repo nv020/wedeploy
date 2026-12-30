@@ -59,7 +59,7 @@ test('PDF bytes, filename, reply-to and vacancy context reach Resend', async () 
   const email = delivered.at(-1);
   assert.equal(email.to, 'info@wedeploy.nl');
   assert.equal(email.reply_to, 'kandidaat@example.com');
-  assert.match(email.subject, /Facilitator Grip op Uitval/);
+  assert.equal(email.subject, "Nieuwe reactie — Facilitator Grip op Uitval (Test kandidaat)");
   assert.match(email.text, /WD-0042/);
   assert.match(email.text, /0612345678/);
   assert.equal(email.attachments[0].filename, 'cv.pdf');
