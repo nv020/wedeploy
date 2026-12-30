@@ -1,6 +1,6 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { Resend } from "resend";
-import { renderContactEmail } from "../shared/contact-email";
+import { renderContactEmail, BRAND_LOGO } from "../shared/contact-email";
+import { renderContactEmail as renderWerecruitEmail, BRAND_LOGO as WERECRUIT_LOGO } from "../shared/werecruit-contact-email";
 import formidable, { type File } from "formidable";
 import { readFile, rm } from "node:fs/promises";
 import { basename, extname } from "node:path";
@@ -114,11 +114,20 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const receivedAt = new Date().toISOString();
     const submittedPath = get("sourcePath");
     const sourcePath = /^\/(?!\/)[a-zA-Z0-9/_-]*$/.test(submittedPath) && submittedPath.length <= 300 ? submittedPath : null;
+    const legacyWerecruit = sourcePath === "/werecruit/contact";
+    const sourceSite = legacyWerecruit ? "werecruit.nl" : "wedeploy.nl";
+    const legacyActualPath = get("werecruitSourcePath");
+    const actualPath = legacyWerecruit ? (/^\/(?!\/)[a-zA-Z0-9/_-]*$/.test(legacyActualPath) && legacyActualPath.length <= 300 ? legacyActualPath : null) : sourcePath;
+    const pageUrl = actualPath ? `https://www.${sourceSite}${actualPath}` : "Niet meegestuurd";
+    const campaign = ["utm_source","utm_medium","utm_campaign"].map(key => [key, get(key).slice(0,120)] as const).filter(([, value]) => value);
+    let referrer = "";
+    try { const url = new URL(get("sourceReferrer")); if (["https:", "http:"].includes(url.protocol)) referrer = url.origin.slice(0,300); } catch { /* optional */ }
+    const originFields: Array<readonly [string, string]> = [["Bronwebsite", sourceSite], ["Pagina", pageUrl], ...(referrer ? [["Verwijzende website", referrer] as const] : []), ...campaign];
     const consentRecord = isCandidate ? {
       recordId: randomUUID(),
       receivedAt,
-      source: "wedeploy.nl/contact-form",
-      sourcePath,
+      source: `${sourceSite}/contact-form`,
+      sourcePath: actualPath,
       name: naam,
       email,
       purpose: "future_functions_and_assignments",
@@ -127,7 +136,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       consentVersion: policy ? submittedVersion : null,
       consentText: policy?.text ?? null,
       supportingText: policy?.note ?? null,
-      privacyPolicyUrl: PRIVACY_POLICY_URL,
+      privacyPolicyUrl: legacyWerecruit ? "https://www.werecruit.nl/privacy" : PRIVACY_POLICY_URL,
       retentionMonths: consentGranted ? TALENTPOOL_RETENTION_MONTHS : null,
       expiresAt: consentGranted ? talentpoolExpiry(receivedAt) : null,
     } : null;
@@ -161,12 +170,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const onderwerp = openApplication ? "Open inschrijving" : context || (isCandidate ? "Professional" : "Opdrachtgever");
     const type = isCandidate ? "Professional" : "Opdrachtgever";
     const preferences = isCandidate ? candidatePreferenceLines(fields) : [];
-    const { error } = await new Resend(apiKey).emails.send({
-      from: "Wedeploy <no-reply@wedeploy.nl>",
-      to: "info@wedeploy.nl",
-      replyTo: email,
+    const mail = {
+      from: legacyWerecruit ? "Werecruit via Wedeploy <leads@wedeploy.nl>" : "Wedeploy <leads@wedeploy.nl>",
+      to: legacyWerecruit ? "info@werecruit.nl" : "info@wedeploy.nl",
+      reply_to: email,
       subject: functie ? `Nieuwe reactie — ${functie}${isCandidate ? ` (${naam.replace(/[\s\x00-\x1f\x7f]+/g, " ").trim()})` : ""}` : `Nieuwe aanvraag — ${onderwerp}`,
-      html: renderContactEmail({
+      html: (legacyWerecruit ? renderWerecruitEmail : renderContactEmail)({
         title: functie ? "Nieuwe reactie" : isCandidate ? "Nieuwe inschrijving" : "Nieuwe aanvraag",
         subtitle: functie || onderwerp,
         contact: [
@@ -174,7 +183,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         ],
         details: [
           ["Type", type],
-          ["Pagina", sourcePath ?? "Niet meegestuurd"],
+          ...originFields.map(([key, value]) => [key, value] as const),
           ...(functie ? [["Functie", functie] as const] : []),
           ["Onderwerp / profiel", onderwerp],
           ...(openApplication && context && context !== onderwerp ? [["Context", context] as const] : []),
@@ -199,10 +208,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         } } : {}),
       }),
       text: [
-        "Nieuw bericht via wedeploy.nl", "",
+        `Nieuw bericht via ${sourceSite}`, "",
         `Naam: ${naam}`, `E-mailadres: ${email}`,
         `Telefoon: ${get("telefoon") || "Niet ingevuld"}`, `Type: ${type}`,
-        `Pagina: ${sourcePath ?? "Niet meegestuurd"}`,
+        ...originFields.map(([key, value]) => `${key}: ${value}`),
         ...(functie ? [`Functie: ${functie}`] : []),
         `Onderwerp / profiel: ${onderwerp}`,
         ...(openApplication && context && context !== onderwerp ? [`Context: ${context}`] : []),
@@ -226,10 +235,11 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
           "De getoonde keuzetekst en de vastgelegde uitkomst staan ook in de JSON-bijlage. Bewaking van de bewaartermijn gebeurt niet automatisch via dit formulier.",
         ] : []),
       ].join("\n"),
-      attachments,
-    });
-    if (error) {
-      console.error("[contact] Resend error:", error.name);
+      attachments: [...attachments.map(item => ({ filename: item.filename, content: item.content.toString("base64"), content_type: item.contentType })), legacyWerecruit ? WERECRUIT_LOGO : BRAND_LOGO],
+    };
+    const response = await fetch("https://api.resend.com/emails", { method: "POST", headers: { Authorization: "Bearer " + apiKey, "Content-Type": "application/json" }, body: JSON.stringify(mail), signal: AbortSignal.timeout(15000) });
+    if (!response.ok) {
+      console.error("[contact] Resend error:", response.status);
       return res.status(500).json({ error: "Mail verzenden mislukt. Probeer het later opnieuw." });
     }
     return res.status(200).json({ success: true, ...(consentRecord ? { receiptId: consentRecord.recordId } : {}) });
