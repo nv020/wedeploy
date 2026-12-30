@@ -550,3 +550,30 @@
 
 /* Keep the revised hero proposition together without forced line breaks. */
 .brand-site.home-shell .brand-hero-copy h1 {text-wrap:balance;}
+
+
+/* Homepage: compact vacancy overview, aligned with the recruitment label. */
+.brand-site.home-shell .vacancy-preview.has-vacancies {padding-block:clamp(2.5rem,5vw,4.5rem);}
+.brand-site.home-shell .vacancy-home-heading {display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;margin-bottom:1.75rem;}
+.brand-site.home-shell .vacancy-home-heading h2 {margin:0;font-size:var(--brand-h2);font-weight:800;line-height:1.08;letter-spacing:-.05em;}
+.brand-site.home-shell .vacancy-home-list {display:grid;grid-template-columns:1fr;gap:.85rem;}
+.brand-site.home-shell .vacancy-home-card {position:relative;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:1.5rem clamp(1.5rem,4vw,3rem);padding:clamp(1.15rem,2.4vw,2rem);background:#fff;color:var(--brand-navy);border:1px solid var(--brand-rule);border-left:4px solid var(--brand-blue);border-radius:var(--brand-radius);min-width:0;}
+.brand-site.home-shell .vacancy-home-content,.brand-site.home-shell .vacancy-home-action {min-width:0;}
+.brand-site.home-shell .vacancy-home-meta {display:flex;align-items:center;flex-wrap:wrap;gap:.35rem 1rem;margin:0 0 .7rem;font-size:.85rem;font-weight:650;line-height:1.4;color:var(--brand-muted);}
+.brand-site.home-shell .vacancy-home-meta span+span {border-left:1px solid var(--brand-rule);padding-left:1rem;}
+.brand-site.home-shell .vacancy-home-card h3 {font-size:clamp(1.3rem,2.1vw,1.65rem);font-weight:800;line-height:1.18;letter-spacing:-.035em;color:var(--brand-navy);margin:0 0 .55rem;}
+.brand-site.home-shell .vacancy-home-card h3 a {color:inherit;text-decoration:none;}
+.brand-site.home-shell .vacancy-home-card h3 a:hover {color:var(--brand-blue);}
+.brand-site.home-shell .vacancy-home-card p {margin:0;color:var(--brand-body);max-width:64ch;line-height:1.55;font-size:.96rem;}
+.brand-site.home-shell .vacancy-home-action {display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.85rem;padding-left:clamp(1rem,2.4vw,2.4rem);border-left:1px solid var(--brand-rule);}
+.brand-site.home-shell .vacancy-home-action .vacancy-home-salary {font-weight:750;color:var(--brand-navy);font-size:.94rem;line-height:1.45;}
+.brand-site.home-shell .vacancy-home-link {display:inline-flex;align-items:center;gap:.65rem;min-height:44px;background:var(--brand-blue);color:white;padding:.7rem 1rem;border-radius:var(--brand-radius);font-size:.88rem;font-weight:750;text-decoration:none;}
+.brand-site.home-shell .vacancy-home-link:hover {background:var(--brand-blue-hover);color:white;}
+.brand-site.home-shell .vacancy-home-link svg {flex:none;}
+.brand-site.home-shell .vacancy-home-card a:focus-visible {outline:3px solid var(--brand-blue);outline-offset:4px;}
+@media (max-width:720px) {
+  .brand-site.home-shell .vacancy-home-card {grid-template-columns:1fr;gap:1.1rem;}
+  .brand-site.home-shell .vacancy-home-action {padding-left:0;padding-top:1rem;border-left:0;border-top:1px solid var(--brand-rule);}
+  .brand-site.home-shell .vacancy-home-link {justify-content:space-between;width:100%;}
+  .brand-site.home-shell .vacancy-home-heading {align-items:flex-start;margin-bottom:1.25rem;}
+}
