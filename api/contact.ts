@@ -165,7 +165,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       from: "Wedeploy <no-reply@wedeploy.nl>",
       to: "info@wedeploy.nl",
       replyTo: email,
-      subject: functie ? `Nieuwe reactie — ${functie}` : `Nieuwe aanvraag — ${onderwerp}`,
+      subject: functie ? `Nieuwe reactie — ${functie}${isCandidate ? ` (${naam.replace(/[\s\x00-\x1f\x7f]+/g, " ").trim()})` : ""}` : `Nieuwe aanvraag — ${onderwerp}`,
       html: renderContactEmail({
         title: functie ? "Nieuwe reactie" : isCandidate ? "Nieuwe inschrijving" : "Nieuwe aanvraag",
         subtitle: functie || onderwerp,
