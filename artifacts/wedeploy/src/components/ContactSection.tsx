@@ -139,6 +139,11 @@ export function ContactSection({ defaultRole = "opdrachtgever", heading, descrip
     setLoading(true);
     const fd = new FormData(e.currentTarget);
     fd.set("sourcePath", window.location.pathname);
+    try {
+      const params = new URLSearchParams(window.location.search);
+      for (const key of ["utm_source", "utm_medium", "utm_campaign"]) { const value = params.get(key); if (value) fd.set(key, value.slice(0,120)); }
+      if (document.referrer) fd.set("sourceReferrer", new URL(document.referrer).origin);
+    } catch { /* attribution is optional */ }
     if (cvFile) fd.set("cv", cvFile);
     try {
       await submitForm(fd);
