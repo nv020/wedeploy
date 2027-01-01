@@ -1,9 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { generateKeyPairSync, sign } from "node:crypto";
 import { createDagstartHandler } from "../../api/dagstart.ts";
 
-const token = "test-only-long-token-1234567890123456789";
-const env = { DAGSTART_TOKEN: token, RESEND_API_KEY_WEDEPLOY: "mock-only", DAGSTART_DAILY_ENABLED: "true", DAGSTART_RECIPIENT: "recipient@wedeploy.nl" };
+const {privateKey, publicKey} = generateKeyPairSync("ed25519");
+const key = publicKey.export({format:"der",type:"spki"}).toString("base64");
+const env = { DAGSTART_PUBLIC_KEY: key, RESEND_API_KEY_WEDEPLOY: "mock-only", DAGSTART_DAILY_ENABLED: "true", DAGSTART_RECIPIENT: "recipient@wedeploy.nl" };
 const date = "2027-01-01";
 const report = { mode:"daily", date, sections:[{ title:"Belangrijk vandaag",items:[{text:"Test <script>alert('x')</script> & meer", url:"https://example.com/a?q=1&b=2"}]}] };
 
@@ -20,7 +22,10 @@ function fixture(overrides = {}) {
   });
   async function submit(body, opts = {}) {
     const result = { statusCode:0, body:null, headers:{} };
-    await handler({method:opts.method ?? "POST", headers:{"content-type":opts.contentType ?? "application/json", authorization:opts.auth ?? "Bearer " + token}, body}, {
+    const timestamp = opts.timestamp ?? String(Math.floor(new Date(overrides.now ?? "2027-01-01T07:00:00Z").getTime()/1000));
+    const serialized = typeof body === "string" ? body : JSON.stringify(body);
+    const signature = opts.auth ?? sign(null, Buffer.from(`wedeploy-dagstart/v2\n${timestamp}\n${serialized}`,"utf8"), privateKey).toString("base64");
+    await handler({method:opts.method ?? "POST", headers:{"content-type":opts.contentType ?? "application/json", "x-dagstart-signed-at":timestamp, "x-dagstart-signature":signature}, body}, {
       setHeader(k,v){ result.headers[k]=v; }, status(c){ result.statusCode=c; return this; }, json(b){ result.body=b; return this; },
     });
     return result;
@@ -45,7 +50,7 @@ test("daily report escapes untrusted HTML, renders sections and keeps fixed reci
   assert.equal(c.opts.headers["Idempotency-Key"],"wedeploy-dagstart/daily/2027-01-01");
 });
 test("disabled or wrong authorization never sends", async () => {
-  for (const [e, auth, code] of [[{DAGSTART_TOKEN:""}, undefined,503],[{}, "Bearer wrong",401],[{DAGSTART_TOKEN:"short"},undefined,503],[{RESEND_API_KEY_WEDEPLOY:""},undefined,503],[{DAGSTART_RECIPIENT:""},undefined,503],[{DAGSTART_RECIPIENT:"recipient@wedeploy.nl,other@example.com"},undefined,503]]) {
+  for (const [e, auth, code] of [[{DAGSTART_PUBLIC_KEY:""}, undefined,503],[{}, "invalid-signature",401],[{DAGSTART_PUBLIC_KEY:"short"},undefined,503],[{RESEND_API_KEY_WEDEPLOY:""},undefined,503],[{DAGSTART_RECIPIENT:""},undefined,503],[{DAGSTART_RECIPIENT:"recipient@wedeploy.nl,other@example.com"},undefined,503]]) {
     const f=fixture({env:e}); assert.equal((await f.submit({mode:"test"},{auth})).statusCode,code); assert.equal(f.calls.length,0);
   }
 });
@@ -76,4 +81,13 @@ test("provider rejection, conflict and ambiguous acceptance do not claim deliver
   for (const [overrides, code, error] of [[{status:400},502,"resend_rejected"],[{status:409},409,"resend_rejected"],[{throw:true},502,"acceptance_unknown"],[{response:{}},502,"acceptance_unknown"]]) {
     const f=fixture(overrides); const r=await f.submit({mode:"test"}); assert.equal(r.statusCode,code); assert.equal(r.body.error,error);
   }
+});
+
+test("signatures bind the body and time; altered payload or expired signature never sends", async () => {
+  const f=fixture();
+  const timestamp=String(Math.floor(new Date("2027-01-01T07:00:00Z").getTime()/1000));
+  const signature=sign(null,Buffer.from(`wedeploy-dagstart/v2\n${timestamp}\n${JSON.stringify({mode:"test"})}`),privateKey).toString("base64");
+  assert.equal((await f.submit(report,{auth:signature,timestamp})).statusCode,401);
+  assert.equal((await f.submit({mode:"test"},{timestamp:String(Number(timestamp)-301)})).statusCode,401);
+  assert.equal(f.calls.length,0);
 });

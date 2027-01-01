@@ -7,11 +7,11 @@ This endpoint adds **one** separate Vercel function. It does not change the site
 The function is disabled by default (including previews). Set these variables only in the trusted deployment environment, never in code, browser client, prompt, or logs:
 
 - `RESEND_API_KEY_WEDEPLOY`: already used by the existing form. Do not copy, rotate or expose it.
-- `DAGSTART_TOKEN`: a separate high-entropy secret, at least 32 characters, shared only with the authorized private scheduled caller; use a secure secret manager.
+- `DAGSTART_PUBLIC_KEY`: base64 DER-encoded Ed25519 SPKI verification key. Generate a dedicated keypair in the private caller; only configure the PUBLIC key here. The private key never leaves the caller and is not committed or logged.
 - `DAGSTART_RECIPIENT`: a single authorized Wedeploy mailbox address. The caller cannot set or override it.
 - `DAGSTART_DAILY_ENABLED`: defaults to disabled; set to `true` only after a successful test, an approved daily sender, and disabling the superseded email path.
 
-Never send a real report from a public preview, commit report bodies or CVs to GitHub, or include their contents in logs. The endpoint accepts POST with JSON and a Bearer token over HTTPS; no public form or browser JavaScript may call it.
+Never send a real report from a public preview, commit report bodies or CVs to GitHub, or include their contents in logs. The endpoint accepts signed POST requests with JSON over HTTPS. Sign the UTF-8 bytes of `wedeploy-dagstart/v2\n<TIMESTAMP>\n<JSON.stringify(payload)>` using Ed25519. Send the Unix timestamp in seconds as `x-dagstart-signed-at` and base64 signature as `x-dagstart-signature`; the server verifies the exact serialized body and a five-minute timestamp window restricted to the same Amsterdam calendar date. No public form or browser JavaScript may call it.
 
 ## Test
 
@@ -19,7 +19,7 @@ Never send a real report from a public preview, commit report bodies or CVs to G
 node --test scripts/tests/dagstart.test.mjs
 ```
 
-These tests replace the Resend transport: no emails are sent. For an authorized live integration test, POST the fixed synthetic payload `{"mode":"test"}` to `/api/dagstart` with the configured Bearer token. The result `accepted` indicates provider acceptance only. Check actual delivery in the recipient mailbox and visual HTML rendering before enabling daily delivery. Do not resend a test with an unknown outcome.
+These tests replace the Resend transport: no emails are sent. For an authorized live integration test, POST the fixed synthetic payload `{"mode":"test"}` to `/api/dagstart` with the private caller generating these signed headers. The result `accepted` indicates provider acceptance only. Check actual delivery in the recipient mailbox and visual HTML rendering before enabling daily delivery. Do not resend a test with an unknown outcome.
 
 ## Daily usage
 

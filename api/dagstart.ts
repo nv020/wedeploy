@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { createHash, timingSafeEqual } from "node:crypto";
+import { createPublicKey, verify } from "node:crypto";
 
 type Item = { text: string; url?: string };
 type Section = { title: string; items: Item[] };
@@ -17,10 +17,21 @@ function localTime(now: Date) {
   return { date: `${values.year}-${values.month}-${values.day}`, hour: Number(values.hour) };
 }
 
-function authorized(header: unknown, token: string) {
-  if (typeof header !== "string" || header.length > 512 || token.length < 32) return false;
-  const digest = (s: string) => createHash("sha256").update(s).digest();
-  return timingSafeEqual(digest(header), digest("Bearer " + token));
+function publicKey(value: string) {
+  try {
+    if (!/^[A-Za-z0-9+/]{59}=$/.test(value)) return null;
+    const key = createPublicKey({ key: Buffer.from(value, "base64"), format: "der", type: "spki" });
+    return key.asymmetricKeyType === "ed25519" ? key : null;
+  } catch { return null; }
+}
+function authorized(headers: VercelRequest["headers"], key: NonNullable<ReturnType<typeof publicKey>>, serialized: string, now: Date) {
+  const timestamp = headers["x-dagstart-signed-at"];
+  const signature = headers["x-dagstart-signature"];
+  if (typeof timestamp !== "string" || !/^\d{10}$/.test(timestamp) || typeof signature !== "string" || !/^[A-Za-z0-9+/]{86}==$/.test(signature)) return false;
+  const time = new Date(Number(timestamp) * 1000);
+  if (Math.abs(now.getTime() - time.getTime()) > 300_000 || localTime(time).date !== localTime(now).date) return false;
+  try { return verify(null, Buffer.from(`wedeploy-dagstart/v2\n${timestamp}\n${serialized}`, "utf8"), key, Buffer.from(signature, "base64")); }
+  catch { return false; }
 }
 function object(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -87,16 +98,21 @@ export function createDagstartHandler(deps = {
   return async function handler(req: VercelRequest, res: VercelResponse) {
     res.setHeader("Cache-Control", "no-store");
     if (req.method !== "POST") { res.setHeader("Allow", "POST"); return res.status(405).json({ error: "method_not_allowed" }); }
-    const token = deps.env.DAGSTART_TOKEN;
+    const verificationKey = publicKey(deps.env.DAGSTART_PUBLIC_KEY ?? "");
     // Disabled by default; never authorize using the form's Resend key.
-    if (!token || token.length < 32) return res.status(503).json({ error: "dagstart_not_configured" });
-    if (!authorized(req.headers.authorization, token)) return res.status(401).json({ error: "unauthorized" });
+    if (!verificationKey) return res.status(503).json({ error: "dagstart_not_configured" });
     const contentType = req.headers["content-type"];
     if (typeof contentType !== "string" || contentType.split(";")[0].trim().toLowerCase() !== "application/json")
       return res.status(415).json({ error: "json_required" });
-    const report = parseReport(req.body);
+    let serialized: string;
+    try { serialized = typeof req.body === "string" ? req.body : JSON.stringify(req.body); }
+    catch { return res.status(400).json({ error: "invalid_report" }); }
+    if (!serialized || Buffer.byteLength(serialized, "utf8") > MAX_BYTES) return res.status(400).json({ error: "invalid_report" });
+    const now = deps.now();
+    if (!authorized(req.headers, verificationKey, serialized, now)) return res.status(401).json({ error: "unauthorized" });
+    const report = parseReport(serialized);
     if (!report) return res.status(400).json({ error: "invalid_report" });
-    const { date, hour } = localTime(deps.now());
+    const { date, hour } = localTime(now);
     if (report.mode === "daily") {
       if (deps.env.DAGSTART_DAILY_ENABLED !== "true") return res.status(503).json({ error: "daily_disabled" });
       // For each Amsterdam date all attempts happen within the provider's 24-hour
